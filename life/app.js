@@ -11,12 +11,23 @@ const view = document.getElementById("chapterView");
 const search = document.getElementById("search");
 
 function renderCards(list=chapters){
-  grid.innerHTML = list.map(c => `
-    <a class="card" href="#chapter-${c.id}">
-      <div class="num">${c.id} · ${categoryLabel[c.category]}</div>
+  grid.innerHTML = list.map(c => {
+    const meta = categoryMeta[c.category];
+    const tags = (topicTags[c.id] || []).map(t => `<span>${t}</span>`).join("");
+    return `
+    <a class="card tone-${meta.tone}" href="#chapter-${c.id}">
+      <div class="card-glow" aria-hidden="true"></div>
+      <div class="card-head">
+        <div class="num"><b>${c.id}</b> · ${categoryLabel[c.category]}</div>
+        <div class="card-icon" aria-hidden="true">${meta.icon}</div>
+      </div>
       <h3>${c.title}</h3>
-      <p>${c.body.slice(0,110)}…</p>
-    </a>`).join("");
+      <p>${c.body}</p>
+      <div class="tagrow">${tags}</div>
+      <div class="card-arrow" aria-hidden="true">→</div>
+    </a>`;
+  }).join("");
+  requestAnimationFrame(() => document.querySelectorAll(".card").forEach((el,i)=>setTimeout(()=>el.classList.add("in"),Math.min(i*22,260))));
 }
 
 function renderToc(){
