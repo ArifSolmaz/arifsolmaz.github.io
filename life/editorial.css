@@ -299,3 +299,5 @@ footer{
   footer{flex-direction:column;gap:4px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.build-mark{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
