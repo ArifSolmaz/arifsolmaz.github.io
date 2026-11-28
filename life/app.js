@@ -15,7 +15,9 @@ function renderCards(list=chapters){
     const meta = categoryMeta[c.category];
     const tags = (topicTags[c.id] || []).map(t => `<span>${t}</span>`).join("");
     return `
-    <a class="card tone-${meta.tone}" href="#chapter-${c.id}">
+    <a class="card tone-${meta.tone}" href="#chapter-${c.id}" style="--card-image:url(&quot;${chapterImages[c.id] || chapterImages["12"]}&quot;)">
+      <div class="card-image" aria-hidden="true"></div>
+      <div class="card-overlay" aria-hidden="true"></div>
       <div class="card-glow" aria-hidden="true"></div>
       <div class="card-head">
         <div class="num"><b>${c.id}</b> · ${categoryLabel[c.category]}</div>
