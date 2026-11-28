@@ -3,302 +3,304 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Astrobiyoloji ve evrende yaşam üzerine yaşayan, kaynaklı bir anlatı.">
+  <meta name="description" content="Astrobiyoloji, yaşanabilir dünyalar, biyoişaretler ve evrende yaşam üzerine yaşayan, kaynaklı bir dijital yayın.">
   <title>LIFE — Evrende Yaşam</title>
-  <link rel="stylesheet" href="life-book.css">
+  <link rel="stylesheet" href="life-atlas.css">
 </head>
 <body>
-<header class="site-header">
-  <a class="wordmark" href="#top">LIFE</a>
-  <nav class="topnav" aria-label="Ana menü">
-    <a href="#route">Rota</a>
-    <a href="#chapters">Bölümler</a>
-    <a href="#sources">Kaynaklar</a>
-    <a href="#about">Hakkında</a>
-  </nav>
-  <button id="menuButton" class="menu-button" aria-label="Bölüm menüsünü aç">12 bölüm</button>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="masthead">
+  <a class="logo" href="#top">LIFE</a>
+  <div class="masthead-note">Astrobiyoloji / Evrende Yaşam</div>
+  <button id="navToggle" class="nav-toggle" aria-controls="mobileNav" aria-expanded="false">İçindekiler</button>
 </header>
 
-<aside id="drawer" class="drawer" aria-hidden="true">
-  <button id="drawerClose" class="drawer-close" aria-label="Menüyü kapat">Kapat</button>
+<nav id="mobileNav" class="mobile-nav" aria-hidden="true">
+  <button id="navClose" class="nav-close">Kapat</button>
   <ol>
-    <li><a href="#c01">Yaşam nedir?</a></li>
-    <li><a href="#c02">Yaşam nasıl başladı?</a></li>
-    <li><a href="#c03">Dünya bize ne öğretiyor?</a></li>
-    <li><a href="#c04">Yaşanabilirlik nedir?</a></li>
-    <li><a href="#c05">Mars neden hâlâ önemli?</a></li>
-    <li><a href="#c06">Okyanus dünyaları</a></li>
-    <li><a href="#c07">Ötegezegen devrimi</a></li>
-    <li><a href="#c08">Atmosferler ve biyoişaretler</a></li>
-    <li><a href="#c09">Sinyalden keşfe</a></li>
-    <li><a href="#c10">Teknolojik yaşamı aramak</a></li>
-    <li><a href="#c11">Bulursak ne değişir?</a></li>
-    <li><a href="#c12">Kanıtı nasıl görürüz?</a></li>
+    <li><a href="#ch01"><span>01</span>Yaşam nedir?</a></li>
+    <li><a href="#ch02"><span>02</span>Kimya ne zaman biyoloji olur?</a></li>
+    <li><a href="#ch03"><span>03</span>Yaşanabilir olmak ne demek?</a></li>
+    <li><a href="#ch04"><span>04</span>Mars: kayıp bir dünya</a></li>
+    <li><a href="#ch05"><span>05</span>Buzun altında denizler</a></li>
+    <li><a href="#ch06"><span>06</span>Başka yıldızların gezegenleri</a></li>
+    <li><a href="#ch07"><span>07</span>Bir atmosferde yaşamı okumak</a></li>
+    <li><a href="#ch08"><span>08</span>Yanlış alarm anatomisi</a></li>
+    <li><a href="#ch09"><span>09</span>Zekâyı uzaktan aramak</a></li>
+    <li><a href="#ch10"><span>10</span>Bir gün bulursak...</a></li>
   </ol>
+</nav>
+
+<aside class="chapter-rail" aria-label="Bölümler">
+  <a href="#ch01" data-ch="ch01">01</a>
+  <a href="#ch02" data-ch="ch02">02</a>
+  <a href="#ch03" data-ch="ch03">03</a>
+  <a href="#ch04" data-ch="ch04">04</a>
+  <a href="#ch05" data-ch="ch05">05</a>
+  <a href="#ch06" data-ch="ch06">06</a>
+  <a href="#ch07" data-ch="ch07">07</a>
+  <a href="#ch08" data-ch="ch08">08</a>
+  <a href="#ch09" data-ch="ch09">09</a>
+  <a href="#ch10" data-ch="ch10">10</a>
 </aside>
 
 <main id="top">
-<section class="hero">
-  <div class="hero-copy">
-    <p class="kicker">Astrobiyoloji / Evrende Yaşam</p>
-    <h1>Yalnız mıyız?</h1>
-    <p class="hero-lead">Bu site cevabı bildiğini iddia etmiyor. Bunun yerine daha zor olanı yapıyor: yaşamı nasıl tanımladığımızı, hangi dünyaların gerçekten yaşanabilir olabileceğini ve bir gün gördüğümüz işaretin yaşam mı yoksa yalnızca ilginç bir kimya mı olduğunu nasıl ayırt edeceğimizi izliyor.</p>
-    <div class="hero-links">
-      <a href="#c01">Okumaya başla ↓</a>
-      <a href="#sources">Kaynak yaklaşımı</a>
-    </div>
-    <p class="update-line"><strong>Yaşayan site.</strong> Literatür ve görev sonuçları günlük olarak taranır; yalnız anlamlı değişiklikler metne işlenir. Son içerik denetimi: <time id="lastUpdated">28 Kasım 2026</time>.</p>
-  </div>
-  <figure class="hero-figure">
-    <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Earthrise_-_Apollo_8.jpg" alt="Apollo 8 görevi sırasında Ay ufku üzerinde yükselen Dünya">
-    <figcaption>Earthrise · Apollo 8 · NASA</figcaption>
+<section class="cover">
+  <figure class="cover-image">
+    <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/a/AS08-14-2383_2-1.jpg?crop=faces%2Cfocalpoint&fit=clip&h=4600&w=4400" alt="Apollo 8 tarafından çekilen Earthrise fotoğrafı">
   </figure>
+  <div class="cover-copy">
+    <p class="overline">Bir yaşayan kitap / 2026</p>
+    <h1>Yaşamı<br>evrende<br>aramak.</h1>
+    <p class="cover-deck">Ne aradığımızı tam tanımlayamıyoruz. Nerede aramamız gerektiğini yeni yeni öğreniyoruz. Bir gün güçlü bir işaret görürsek, onun yaşam olduğundan nasıl emin olacağımız ise hâlâ başlı başına bir bilim problemi.</p>
+    <a class="start-link" href="#ch01">Başla <span>↓</span></a>
+  </div>
+  <div class="cover-credit">Earthrise · Apollo 8 · Bill Anders / NASA</div>
+  <div class="living-note"><strong>Günlük izleme:</strong> yeni literatür ve görev sonuçları taranır; yalnız anlamlı değişiklikler metne işlenir.</div>
 </section>
 
-<section id="route" class="route">
-  <p class="kicker">Okuma rotası</p>
-  <div class="route-grid">
-    <a href="#c01"><span>01–03</span><strong>Önce yaşamı anlamaya çalış</strong><em>Tanım → köken → Dünya</em></a>
-    <a href="#c04"><span>04–07</span><strong>Sonra yaşanabilir dünyaları ara</strong><em>Yaşanabilirlik → Mars → okyanuslar → ötegezegenler</em></a>
-    <a href="#c08"><span>08–10</span><strong>Ardından işaretleri sınamayı öğren</strong><em>Atmosfer → biyoişaret → SETI</em></a>
-    <a href="#c11"><span>11–12</span><strong>Ve keşfin insan tarafına dön</strong><em>Etik → kültür → kanıtı anlatmak</em></a>
+<section class="manifesto">
+  <p class="manifesto-big">Bu site “uzayda yaşam var mı?” sorusuna hızlı bir cevap vermiyor.</p>
+  <p>Onun yerine üç şeyi birbirinden ayırıyor: <b>neyi gözledik</b>, <b>o gözlemden ne çıkarıyoruz</b> ve <b>henüz neyi bilmiyoruz</b>. Astrobiyoloji ancak bu üç çizgi karışmadığında güçlü.</p>
+</section>
+
+<section id="ch01" class="chapter chapter-dark" data-chapter="ch01">
+  <div class="chapter-grid">
+    <header class="chapter-head">
+      <span class="chapter-no">01</span>
+      <p class="eyebrow">Başlangıç</p>
+      <h2>Yaşam nedir?</h2>
+      <p class="chapter-deck">Bir şeyi aramadan önce neyi aradığımızı bilmek isteriz. Astrobiyolojide tam da burada sorun başlar.</p>
+    </header>
+    <div class="chapter-body">
+      <p class="lead-paragraph">Dünya’daki yaşam; enerji kullanır, kimyasal olarak örgütlenir, bilgi taşır, çoğalır ve evrimleşir. Fakat bunların hiçbiri tek başına kusursuz bir sınır çizmez. Virüsler, sporlar ve sentetik sistemler “canlı / cansız” ayrımını hemen zorlar.</p>
+      <p>Bu nedenle yaşam arama görevleri çoğu zaman “canlı mı?” diye sormaz. Daha ölçülebilir sorular sorar: sistem çevresinde kimyasal dengesizlik yaratıyor mu, moleküler örüntüler seçilimle açıklanabilir mi, enerji akışı ve örgütlenme birlikte görülüyor mu?</p>
+      <blockquote>Yaşam tek bir molekül değil; birlikte anlam kazanan süreçler bütünü.</blockquote>
+      <div class="source-line">
+        <a href="https://science.nasa.gov/astrobiology/learning-resources/alp/alive-or-not/" target="_blank" rel="noopener">NASA · What counts as alive? ↗</a>
+        <a href="https://science.nasa.gov/astrobiology/researchers/life-detection-resources/ladder-of-life-detection/" target="_blank" rel="noopener">Ladder of Life Detection ↗</a>
+      </div>
+    </div>
   </div>
 </section>
 
-<section id="chapters" class="chapters">
+<section id="ch02" class="chapter chapter-paper chapter-origin" data-chapter="ch02">
+  <div class="chapter-grid">
+    <header class="chapter-head">
+      <span class="chapter-no">02</span>
+      <p class="eyebrow">Köken</p>
+      <h2>Kimya ne zaman biyoloji olur?</h2>
+      <p class="chapter-deck">“İlk canlı” tek bir anda ortaya çıkmış bir nesne değil, birbirine bağlanan süreçlerin sonucu olabilir.</p>
+    </header>
+    <div class="origin-sequence">
+      <div><span>01</span><b>Yapıtaşları</b><p>Organik moleküller biyoloji olmadan da oluşabilir.</p></div>
+      <div><span>02</span><b>Bölmelenme</b><p>Zarlar ve mikroçevreler kimyayı yerelleştirir.</p></div>
+      <div><span>03</span><b>Kalıtım</b><p>Bilginin kopyalanması seçilimin önünü açar.</p></div>
+      <div><span>04</span><b>Seçilim</b><p>Farklar kalıcı hâle gelir ve sistem evrimleşir.</p></div>
+    </div>
+    <div class="chapter-body narrow">
+      <p>RNA-dünyası, metabolizma-önce ve hidrotermal senaryolar birbirinin zorunlu alternatifi değildir. Doğada bu süreçlerin bir kısmı aynı anda işlemiş olabilir. Asıl problem, parçaları üretmekten çok onları sürdürülebilir ve evrimleşebilir bir sisteme bağlamaktır.</p>
+      <aside class="fact-note"><b>Miller–Urey ne göstermedi?</b><br>Yaşam yaratmadı. Bazı organik yapıtaşlarının belirli koşullarda abiyotik olarak üretilebildiğini gösterdi.</aside>
+      <div class="source-line"><a href="https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-life-first-emerge-on-earth/" target="_blank" rel="noopener">NASA · Origins of life ↗</a></div>
+    </div>
+  </div>
+</section>
 
-<article id="c01" class="chapter chapter-opening">
-  <header class="chapter-title">
-    <span>01</span>
-    <div><p class="kicker">Başlangıç sorusu</p><h2>Yaşam nedir?</h2></div>
+<section id="ch03" class="chapter chapter-earth chapter-image-chapter" data-chapter="ch03">
+  <figure class="chapter-bleed">
+    <img src="https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg" alt="Dünya'nın uzaydan görünümü">
+  </figure>
+  <div class="image-panel">
+    <span class="chapter-no">03</span>
+    <p class="eyebrow">Yaşanabilirlik</p>
+    <h2>Yaşanabilir olmak ne demek?</h2>
+    <p>Dünya bildiğimiz tek yaşanabilir gezegen, ama “Dünya’ya benziyor” ile “yaşamı sürdürebilir” aynı cümle değil.</p>
+    <dl class="four-conditions">
+      <div><dt>Enerji</dt><dd>Yıldız ışığı, kimyasal gradyan ya da iç ısı.</dd></div>
+      <div><dt>Çözücü</dt><dd>Dünya yaşamı için sıvı su.</dd></div>
+      <div><dt>Kimya</dt><dd>Kullanılabilir elementler ve redoks çiftleri.</dd></div>
+      <div><dt>Süre</dt><dd>Koşulların ne kadar kararlı kaldığı.</dd></div>
+    </dl>
+    <p class="small-note">Klasik “yaşanabilir bölge” yalnız yıldızdan gelen enerjiyle yüzeyde sıvı su olasılığına ilişkin ilk filtredir. Europa ve Enceladus gibi iç okyanus dünyaları bu çerçevenin neden yetersiz olabildiğini gösterir.</p>
+    <div class="source-line"><a href="https://science.nasa.gov/exoplanets/habitable-zone/" target="_blank" rel="noopener">NASA · Habitable Zone ↗</a></div>
+  </div>
+</section>
+
+<section id="ch04" class="chapter chapter-mars chapter-paper" data-chapter="ch04">
+  <div class="mars-layout">
+    <div class="mars-copy">
+      <span class="chapter-no">04</span>
+      <p class="eyebrow">Mars</p>
+      <h2>Kayıp bir dünya mı?</h2>
+      <p class="lead-paragraph">Bugünkü Mars soğuk, kuru ve radyasyonlu. Fakat yüzeyindeki deltalar, vadiler ve suyla değişmiş mineraller daha ıslak bir geçmişin kaydını taşıyor.</p>
+      <p>Perseverance’ın Jezero Krateri’ndeki temel amacı “bir mikrop görmek” değil. Eski yaşanabilir ortamları, olası biyoişaretlerin korunabileceği malzemeleri ve bu işaretlerin jeolojik bağlamını birlikte okumak.</p>
+      <div class="mars-questions">
+        <span>Geçmişte ne kadar su vardı?</span>
+        <span>Ne kadar süre yaşanabilirdi?</span>
+        <span>Bir biyolojik iz korunmuş olabilir mi?</span>
+      </div>
+      <div class="source-line"><a href="https://science.nasa.gov/mission/mars-2020-perseverance/" target="_blank" rel="noopener">NASA · Perseverance ↗</a></div>
+    </div>
+    <figure class="mars-image">
+      <img src="https://images-assets.nasa.gov/image/PIA24430/PIA24430~orig.jpg" alt="Perseverance tarafından görüntülenen Mars yüzeyi">
+      <figcaption>Mars · Perseverance · NASA/JPL-Caltech</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="ch05" class="chapter chapter-oceans chapter-dark" data-chapter="ch05">
+  <header class="chapter-wide-head">
+    <span class="chapter-no">05</span>
+    <p class="eyebrow">Okyanus dünyaları</p>
+    <h2>Buzun altında denizler.</h2>
+    <p>Güneş ışığının zayıf olduğu yerde bile gelgit ısınması sıvı suyu milyarlarca yıl sürdürebilir.</p>
   </header>
-  <div class="chapter-prose wide-lede">
-    <p>Astrobiyolojinin ilk sorusu şaşırtıcı biçimde astronomik değildir. Bir şeyi bulmadan önce neyi aradığımızı bilmemiz gerekir. Fakat “yaşam” kelimesi; metabolizma, kalıtım, hücresel örgütlenme, enerji kullanımı ve evrim gibi özelliklerin kesişiminde durur. Virüsler ve uyku hâlindeki sporlar gibi sınır örnekler, tek cümlelik tanımların neden zorlandığını gösterir.</p>
-    <p>Bu nedenle modern yaşam arayışı çoğu zaman “canlı mı?” diye sormak yerine daha ölçülebilir sorular sorar: <em>Kimyasal sistem kendi kendini sürdürüyor mu? Bilgi taşıyor mu? Seçilim altında değişebiliyor mu? Çevresinde dengesizlik yaratıyor mu?</em></p>
-  </div>
-  <aside class="pullquote">“Yaşam” doğrudan ölçülen tek bir nicelik değil; birbiriyle uyumlu süreçlerin oluşturduğu bir örüntüdür.</aside>
-  <div class="evidence-note">
-    <strong>Yanlış kısa yol</strong>
-    <p>“Su var → yaşam olabilir → yaşam vardır” zinciri bilimsel değildir. Her ok başka bir hipotez testidir.</p>
-  </div>
-  <div class="refs-inline">
-    <a href="https://science.nasa.gov/astrobiology/learning-resources/alp/alive-or-not/" target="_blank" rel="noopener">NASA · What counts as alive? ↗</a>
-    <a href="https://science.nasa.gov/astrobiology/researchers/life-detection-resources/ladder-of-life-detection/" target="_blank" rel="noopener">NASA · Ladder of Life Detection ↗</a>
-  </div>
-</article>
-
-<article id="c02" class="chapter chapter-flow">
-  <header class="chapter-title"><span>02</span><div><p class="kicker">Kimyadan biyolojiye</p><h2>Yaşam nasıl başladı?</h2></div></header>
-  <p class="section-lede">Burada tek bir “ilk an” aramak yerine, birkaç eşik düşünmek daha yararlı.</p>
-  <div class="flowline" aria-label="Yaşamın kökeni için kavramsal akış">
-    <div><b>Kimya</b><span>organik yapıtaşları</span></div>
-    <i>→</i>
-    <div><b>Bölmelenme</b><span>zarlar ve mikroçevreler</span></div>
-    <i>→</i>
-    <div><b>Kalıtım</b><span>bilginin aktarılması</span></div>
-    <i>→</i>
-    <div><b>Seçilim</b><span>farkların birikmesi</span></div>
-  </div>
-  <div class="chapter-prose two-col">
-    <p>RNA-dünyası, metabolizma-önce ve hidrotermal sistemler gibi modeller birbirinin mutlaka rakibi değildir. Doğada bu süreçlerin bazıları aynı anda işlemiş olabilir. Asıl problem, yaşamın parçalarını ayrı ayrı üretmekten çok bunları kalıcı ve evrimleşebilir bir sisteme bağlamaktır.</p>
-    <p>Miller–Urey deneyi yaşam üretmedi. Gösterdiği daha temel bir şeydi: yaşamın bazı yapıtaşları uygun koşullarda biyoloji olmadan da oluşabilir. Astrobiyoloji açısından bu, “organik = biyolojik” eşitliğini daha en baştan bozar.</p>
-  </div>
-  <div class="refs-inline"><a href="https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-life-first-emerge-on-earth/" target="_blank" rel="noopener">NASA · Origins of life ↗</a></div>
-</article>
-
-<article id="c03" class="chapter chapter-image-split">
-  <figure>
-    <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Earth_Western_Hemisphere.jpg" alt="Dünya'nın uzaydan görünümü">
-    <figcaption>Dünya · NASA / Wikimedia Commons</figcaption>
-  </figure>
-  <div>
-    <header class="chapter-title compact"><span>03</span><div><p class="kicker">Tek örneğimiz</p><h2>Dünya bize ne öğretiyor?</h2></div></header>
-    <div class="chapter-prose">
-      <p>Dünya yaşam bildiğimiz tek gezegen. Bu yüzden en güçlü laboratuvarımız, ama aynı zamanda en büyük seçim yanlılığımız. Bugünkü oksijenli, mavi Dünya yaşamın başladığı Dünya değildi.</p>
-      <p>Gezegen ve biyosfer birlikte evrildi. Atmosfer kimyası, okyanuslar, volkanizma ve güneş ışınımı değiştikçe yaşam da değişti; yaşam değiştikçe gezegenin kimyası yeniden şekillendi. Başka dünyalarda aradığımız işaretlerin çoğu tam da bu karşılıklı etkileşimin sonucu olabilir.</p>
-    </div>
-    <aside class="margin-callout"><b>Akılda kalsın:</b> “Dünya benzeri” bir başlangıç koşulu değil, milyarlarca yıllık bir evrimsel sonuç olabilir.</aside>
-  </div>
-</article>
-
-<article id="c04" class="chapter">
-  <header class="chapter-title"><span>04</span><div><p class="kicker">Hedef seçmek</p><h2>Yaşanabilirlik nedir?</h2></div></header>
-  <p class="section-lede">Yaşanabilir bölge yalnız yıldızdan uzaklıktır. Yaşanabilirlik ise bir sistem problemidir.</p>
-  <div class="habitability">
-    <div><b>Enerji</b><p>Yıldız ışığı, kimyasal gradyanlar veya iç ısı.</p></div>
-    <div><b>Çözücü</b><p>Dünya yaşamı için sıvı su; başka kimyalar için soru açık.</p></div>
-    <div><b>Kimya</b><p>Karbon, azot, fosfor ve kullanılabilir redoks çiftleri.</p></div>
-    <div><b>Süre</b><p>Koşulların biyolojik evrim için ne kadar kalıcı olduğu.</p></div>
-  </div>
-  <div class="chapter-prose">
-    <p>Venüs, Dünya ve Mars benzer Güneş Sistemi bağlamında çok farklı iklim sonuçlarına ulaştı. Buna karşılık Europa ve Enceladus, klasik yaşanabilir bölgenin çok dışında olmalarına rağmen iç okyanusları ve gelgit ısınması nedeniyle astrobiyolojinin başlıca hedefleri arasında.</p>
-  </div>
-  <div class="refs-inline">
-    <a href="https://science.nasa.gov/exoplanets/habitable-zone/" target="_blank" rel="noopener">NASA · Habitable Zone ↗</a>
-    <a href="https://science.nasa.gov/mission/europa-clipper/why-europa-ingredients-for-life/" target="_blank" rel="noopener">Europa · Ingredients for life ↗</a>
-  </div>
-</article>
-
-<article id="c05" class="chapter chapter-mars">
-  <div class="mars-copy">
-    <header class="chapter-title compact"><span>05</span><div><p class="kicker">Bir gezegenin hafızası</p><h2>Mars neden hâlâ önemli?</h2></div></header>
-    <div class="chapter-prose">
-      <p>Mars bugün soğuk, kuru ve radyasyonlu. Fakat yüzeyindeki deltalar, vadiler ve suyla değişmiş mineraller geçmişte çok farklı çevrelerin var olduğunu gösteriyor. Bu nedenle temel soru “bugün yüzeyde canlı var mı?”dan çok “geçmiş yaşanabilir ortamların izi korunmuş olabilir mi?” sorusuna kaydı.</p>
-      <p>Perseverance'ın Jezero Krateri'ndeki görevi bu yüzden yalnız organik molekül aramak değil; olası işaretleri jeolojik bağlamıyla birlikte okumak.</p>
-    </div>
-    <div class="mission-strip">
-      <span><b>Curiosity</b><em>yaşanabilirlik</em></span>
-      <span><b>Perseverance</b><em>örnek bağlamı</em></span>
-      <span><b>Gelecek</b><em>örneklerin ayrıntılı analizi</em></span>
-    </div>
-  </div>
-  <figure>
-    <img src="https://images-assets.nasa.gov/image/PIA24430/PIA24430~orig.jpg" alt="Perseverance tarafından görüntülenen Mars yüzeyi">
-    <figcaption>Mars · Perseverance · NASA/JPL-Caltech</figcaption>
-  </figure>
-</article>
-
-<article id="c06" class="chapter">
-  <header class="chapter-title"><span>06</span><div><p class="kicker">Güneş ışığının ötesinde</p><h2>Okyanus dünyaları</h2></div></header>
-  <p class="section-lede">Buzla kaplı bir dünya, altında küresel bir okyanus saklayabilir.</p>
-  <div class="worlds">
-    <section>
+  <div class="world-triptych">
+    <article>
       <img src="https://images-assets.nasa.gov/image/PIA19048/PIA19048~orig.jpg" alt="Europa">
-      <h3>Europa</h3><p>Kalın buz kabuğunun altında tuzlu bir okyanus; temel soru su-kaya etkileşimi ve enerji.</p>
-    </section>
-    <section>
-      <img src="https://images-assets.nasa.gov/image/PIA07758/PIA07758~orig.jpg" alt="Enceladus">
-      <h3>Enceladus</h3><p>Güney kutbundaki plümler iç okyanusun kimyasını uzaya taşıyor; doğrudan örnekleme fikri bu yüzden güçlü.</p>
-    </section>
-    <section>
+      <div><span>Europa</span><p>Kalın buz kabuğunun altında küresel okyanus. Kritik soru: su-kaya etkileşimi ve kimyasal enerji.</p></div>
+    </article>
+    <article>
+      <img src="https://images-assets.nasa.gov/image/PIA12713/PIA12713~orig.jpg" alt="Enceladus">
+      <div><span>Enceladus</span><p>İç okyanusundan çıkan plümler malzemeyi uzaya taşıyor; örneklemek için okyanusa inmek gerekmeyebilir.</p></div>
+    </article>
+    <article>
       <img src="https://images-assets.nasa.gov/image/PIA06230/PIA06230~orig.jpg" alt="Titan">
-      <h3>Titan</h3><p>Yüzeyde metan-etan gölleri, atmosferde karmaşık organik kimya; “yaşam mutlaka su temelli mi?” sorusunu zorluyor.</p>
-    </section>
+      <div><span>Titan</span><p>Metan-etan gölleri ve karmaşık organik kimya, “yaşam mutlaka su temelli mi?” sorusunu zorluyor.</p></div>
+    </article>
   </div>
-  <p class="caption-note">Organik molekül yaşam değildir. Okyanus da tek başına yaşanabilirlik değildir. Su + enerji + kimya + süre birlikte düşünülür.</p>
-  <div class="refs-inline"><a href="https://science.nasa.gov/solar-system/ocean-worlds/" target="_blank" rel="noopener">NASA · Ocean Worlds ↗</a></div>
-</article>
+  <p class="ocean-rule">Organik ≠ biyolojik. Okyanus ≠ yaşanabilir. Su + enerji + kimya + süre birlikte okunur.</p>
+  <div class="source-line"><a href="https://science.nasa.gov/solar-system/ocean-worlds/" target="_blank" rel="noopener">NASA · Ocean Worlds ↗</a></div>
+</section>
 
-<article id="c07" class="chapter chapter-data">
-  <header class="chapter-title"><span>07</span><div><p class="kicker">Gezegenler istisna değil</p><h2>Ötegezegen devrimi</h2></div></header>
-  <div class="data-layout">
-    <div class="big-statement">Artık soru “başka gezegen var mı?” değil.</div>
-    <div class="chapter-prose">
-      <p>Transitler, radyal hız, mikromercekleme, doğrudan görüntüleme ve zamanlama yöntemleri gezegen sistemlerinin olağanüstü çeşitliliğini ortaya çıkardı. Şimdi problem, hangi gezegenlerin atmosferlerini gerçekten ölçebileceğimiz ve hangilerinin yaşam açısından anlamlı hedefler olduğu.</p>
-      <p>Dünya boyutunda olmak, Dünya olmak değildir. Atmosfer, yıldız etkinliği, iç yapı ve gezegenin geçmişi aynı yarıçapa sahip iki dünyayı tamamen farklı hale getirebilir.</p>
+<section id="ch06" class="chapter chapter-exoplanets chapter-paper" data-chapter="ch06">
+  <div class="chapter-grid">
+    <header class="chapter-head">
+      <span class="chapter-no">06</span>
+      <p class="eyebrow">Ötegezegenler</p>
+      <h2>Başka yıldızların gezegenleri.</h2>
+      <p class="chapter-deck">Gezegenlerin yaygın olduğunu artık biliyoruz. Şimdi soru hangilerini gerçekten tanıyabileceğimiz.</p>
+    </header>
+    <div class="exo-statement">
+      <p>Bir gezegenin <b>Dünya boyutunda</b> olması, Dünya gibi bir atmosfere, okyanusa ya da biyosfere sahip olduğu anlamına gelmez.</p>
+      <div class="methods">
+        <div><span>Transit</span><p>Yıldız ışığındaki küçük düşüş.</p></div>
+        <div><span>Radyal hız</span><p>Yıldızın gezegen nedeniyle salınımı.</p></div>
+        <div><span>Doğrudan görüntüleme</span><p>Gezegen ışığını yıldızdan ayırmak.</p></div>
+      </div>
+      <div class="source-line"><a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noopener">NASA Exoplanet Archive ↗</a></div>
     </div>
   </div>
-  <div class="method-list">
-    <span><b>Transit</b> yıldız ışığındaki küçük düşüş</span>
-    <span><b>Radyal hız</b> yıldızın ileri-geri hareketi</span>
-    <span><b>Doğrudan görüntüleme</b> gezegen ışığını ayırmak</span>
-  </div>
-  <div class="refs-inline"><a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noopener">NASA Exoplanet Archive ↗</a></div>
-</article>
+</section>
 
-<article id="c08" class="chapter chapter-spectrum">
-  <header class="chapter-title"><span>08</span><div><p class="kicker">Uzak dünyaların kimyası</p><h2>Atmosferler ve biyoişaretler</h2></div></header>
-  <div class="spectrum-line" aria-label="Basitleştirilmiş spektrum görseli"><span></span><span></span><span></span><span></span><span></span></div>
-  <div class="chapter-prose two-col">
-    <p>Transit spektroskopisinde yıldız ışığının küçük bir kısmı gezegen atmosferinden geçer. Moleküller belirli dalga boylarını soğurur; ortaya çıkan spektrum atmosferin bileşimi hakkında ipuçları taşır.</p>
-    <p>Fakat tek bir molekül “yaşam” demek değildir. Oksijen, metan veya başka bir gaz ancak yıldız, atmosfer, yüzey ve jeolojik bağlamla birlikte anlam kazanır.</p>
+<section id="ch07" class="chapter chapter-spectrum chapter-dark" data-chapter="ch07">
+  <header class="chapter-wide-head spectrum-head">
+    <span class="chapter-no">07</span>
+    <p class="eyebrow">Atmosferler / Biyoişaretler</p>
+    <h2>Bir atmosferde yaşamı okumak.</h2>
+    <p>Uzak bir gezegene dokunmadan kimyasını okumak mümkün; ama spektrum bir cevap değil, yorumlanması gereken bir ölçüm.</p>
+  </header>
+  <figure class="spectrum-figure">
+    <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2022/08/STScI-01GB31EW92W5933HYW7QSMWBQD.png?crop=faces%2Cfocalpoint&fit=clip&h=2356&w=3840" alt="WASP-39 b NIRSpec transmission spectrum">
+    <figcaption>WASP-39 b transmission spectrum · JWST/NIRSpec · NASA, ESA, CSA, STScI</figcaption>
+  </figure>
+  <div class="spectrum-copy">
+    <p>Transit sırasında yıldız ışığının küçük bir kısmı gezegen atmosferinden geçer. Moleküller belirli dalga boylarını soğurur; spektrumda görülen özellikler bileşim hakkında bilgi taşır.</p>
+    <p><b>Fakat tek bir molekül yaşam kanıtı değildir.</b> Oksijen, metan ya da başka bir gaz ancak yıldız, atmosfer, yüzey ve jeolojiyle birlikte değerlendirildiğinde biyolojik anlam kazanabilir.</p>
   </div>
-  <aside class="pullquote">Biyoişaret, yaşamın kanıtı değil; yaşam hipotezini güçlendirebilecek bağlamsal bir gözlenebilirdir.</aside>
-  <div class="refs-inline">
-    <a href="https://science.nasa.gov/astrobiology/learning-resources/alp/what-is-a-biosignature/" target="_blank" rel="noopener">NASA · What is a biosignature? ↗</a>
-    <a href="https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-types-of-spectra-and-spectroscopy/" target="_blank" rel="noopener">Webb · Spectroscopy 101 ↗</a>
+  <div class="source-line">
+    <a href="https://science.nasa.gov/astrobiology/learning-resources/alp/what-is-a-biosignature/" target="_blank" rel="noopener">NASA · Biosignatures ↗</a>
+    <a href="https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum/" target="_blank" rel="noopener">Webb spectrum source ↗</a>
   </div>
-</article>
+</section>
 
-<article id="c09" class="chapter chapter-evidence">
-  <header class="chapter-title"><span>09</span><div><p class="kicker">En zor aşama</p><h2>Sinyalden keşfe</h2></div></header>
-  <p class="section-lede">Yaşam arayışında en önemli beceri ilginç sinyali görmek değil, yanlış açıklamaları öldürmektir.</p>
-  <ol class="evidence-ladder">
-    <li><b>1</b><span><strong>Sinyal gerçek mi?</strong> Cihaz, kalibrasyon ve veri işleme kontrol edilir.</span></li>
-    <li><b>2</b><span><strong>Bağlam doğru mu?</strong> Yıldız, atmosfer, jeoloji ve çevre birlikte değerlendirilir.</span></li>
-    <li><b>3</b><span><strong>Abiyotik yol var mı?</strong> Fotokimya, volkanizma, su-kaya reaksiyonları sınanır.</span></li>
-    <li><b>4</b><span><strong>Bağımsız doğrulama var mı?</strong> Başka cihaz, ekip veya yöntem aynı sonuca yaklaşıyor mu?</span></li>
+<section id="ch08" class="chapter chapter-evidence chapter-paper" data-chapter="ch08">
+  <header class="chapter-wide-head evidence-head">
+    <span class="chapter-no">08</span>
+    <p class="eyebrow">Yaşam tespiti</p>
+    <h2>Yanlış alarm anatomisi.</h2>
+    <p>En önemli beceri ilginç sinyali bulmak değil, rakip açıklamaları sistematik biçimde öldürmek.</p>
+  </header>
+  <ol class="evidence-steps">
+    <li><span>01</span><div><b>Sinyal gerçek mi?</b><p>Kalibrasyon, cihaz ve veri işleme etkileri dışlanır.</p></div></li>
+    <li><span>02</span><div><b>Çevresel bağlam ne?</b><p>Yıldız, atmosfer, yüzey ve jeoloji birlikte okunur.</p></div></li>
+    <li><span>03</span><div><b>Abiyotik yol var mı?</b><p>Fotokimya, volkanizma ve su-kaya reaksiyonları test edilir.</p></div></li>
+    <li><span>04</span><div><b>Bağımsız doğrulama?</b><p>Başka ekip, cihaz veya yöntem aynı sonuca yaklaşıyor mu?</p></div></li>
   </ol>
-  <div class="case-note"><b>Viking, ALH84001, Venüs fosfini…</b><p>Bu örneklerin ortak dersi, “ilginç” ile “kanıtlanmış” arasındaki mesafenin çoğu zaman yıllarca süren tartışma olduğudur.</p></div>
-  <div class="refs-inline"><a href="https://science.nasa.gov/astrobiology/researchers/life-detection-resources/" target="_blank" rel="noopener">NASA · Life Detection Resources ↗</a></div>
-</article>
+  <div class="history-strip">
+    <div><span>1976</span><b>Viking</b><p>Doğrudan biyoloji deneyleri; sonuçlar tartışmalı kaldı.</p></div>
+    <div><span>1996</span><b>ALH84001</b><p>Mars meteoriti; biyolojik yorumlar güçlü abiyotik alternatiflerle karşılaştı.</p></div>
+    <div><span>Bugün</span><b>Potansiyel biyoişaretler</b><p>Tek sinyal yerine çoklu kanıt ve bağlam standardı öne çıkıyor.</p></div>
+  </div>
+  <div class="source-line"><a href="https://science.nasa.gov/astrobiology/researchers/life-detection-resources/" target="_blank" rel="noopener">NASA · Life Detection Resources ↗</a></div>
+</section>
 
-<article id="c10" class="chapter chapter-seti">
-  <header class="chapter-title"><span>10</span><div><p class="kicker">Biyolojiden teknolojiye</p><h2>Teknolojik yaşamı aramak</h2></div></header>
+<section id="ch09" class="chapter chapter-seti chapter-dark" data-chapter="ch09">
   <div class="seti-layout">
     <figure>
       <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Green_Bank_Telescope.jpg" alt="Green Bank Telescope">
       <figcaption>Green Bank Telescope · NRAO / Wikimedia Commons</figcaption>
     </figure>
-    <div>
-      <div class="chapter-prose">
-        <p>SETI “uzaylıları” değil, doğa tarafından açıklanması zor teknolojik izleri arar. Radyo bunun tarihsel merkezidir; optik darbeler, yapay atmosferik bileşikler ve başka teknosignatür fikirleri de araştırılır.</p>
-        <p>Buradaki en önemli kavram sessizliğin anlamıdır. Bir taramada hiçbir şey bulamamak “kimse yok” demez; yalnız belirli bir zamanda, belirli frekanslarda, belirli hassasiyette bir şey bulunmadığını söyler.</p>
-      </div>
-      <aside class="margin-callout"><b>Fermi Paradoksu:</b> veri sonucu değil; beklenti ile sessizlik arasındaki gerilimi görünür kılan bir düşünce problemidir.</aside>
+    <div class="seti-copy">
+      <span class="chapter-no">09</span>
+      <p class="eyebrow">SETI / Teknolojik imzalar</p>
+      <h2>Zekâyı uzaktan aramak.</h2>
+      <p class="lead-paragraph">SETI “uzaylıları” değil, doğa tarafından açıklanması zor teknoloji izlerini arar.</p>
+      <p>Radyo tarihsel merkezdir; optik darbeler, yapay atmosferik bileşikler ve enerji kullanımının başka işaretleri de düşünülebilir. Aday sinyallerin büyük çoğunluğu önce Dünya kaynaklı girişim, uydu sistemleri ve doğal astrofizik süreçlere karşı sınanır.</p>
+      <div class="seti-callout"><span>Null sonuç ≠ yalnızız.</span><p>Yalnız belirli bir zamanda, belirli bir arama uzayında, belirli hassasiyette tespit olmadığını söyler.</p></div>
+      <div class="source-line"><a href="https://www.seti.org/research/seti-101/" target="_blank" rel="noopener">SETI Institute · SETI 101 ↗</a></div>
     </div>
   </div>
-  <div class="refs-inline"><a href="https://www.seti.org/research/seti-101/" target="_blank" rel="noopener">SETI Institute · SETI 101 ↗</a></div>
-</article>
-
-<article id="c11" class="chapter chapter-human">
-  <header class="chapter-title"><span>11</span><div><p class="kicker">Keşfin insan tarafı</p><h2>Bulursak ne değişir?</h2></div></header>
-  <div class="human-questions">
-    <div><span>01</span><h3>Korur muyuz?</h3><p>Basit bir mikrobiyal ekosisteme müdahale hakkımız var mı?</p></div>
-    <div><span>02</span><h3>Konuşur muyuz?</h3><p>Aktif mesaj gönderme kararını kim ve hangi yetkiyle verebilir?</p></div>
-    <div><span>03</span><h3>Kendimizi yeniden tanımlar mıyız?</h3><p>Din, felsefe, antropoloji ve kültür böyle bir keşfi aynı şekilde yorumlamaz.</p></div>
-  </div>
-  <div class="chapter-prose">
-    <p>Mikrobiyal yaşam keşfi ile teknolojik zekâ keşfi aynı toplumsal olay değildir. Biri biyolojideki yerimizi, diğeri ise zekâ ve uygarlık hakkındaki varsayımlarımızı sarsabilir.</p>
-    <p>Bilim “orada ne var?” sorusunu yanıtlayabilir. “Ne yapmalıyız?” sorusu ise etik, hukuk ve yönetişim gerektirir.</p>
-  </div>
-</article>
-
-<article id="c12" class="chapter chapter-visual-literacy">
-  <header class="chapter-title"><span>12</span><div><p class="kicker">Kamuya anlatırken</p><h2>Kanıtı nasıl görürüz?</h2></div></header>
-  <p class="section-lede">Bir sunumda en sık karıştırılan dört görsel türü:</p>
-  <div class="visual-taxonomy">
-    <div><span>A</span><h3>Gözlem</h3><p>Teleskop veya uzay aracı verisinden doğrudan üretilen görüntü.</p></div>
-    <div><span>B</span><h3>Veri görselleştirme</h3><p>Spektrum, grafik, harita veya başka ölçümlerin temsil biçimi.</p></div>
-    <div><span>C</span><h3>Model / simülasyon</h3><p>Fiziksel varsayımlarla hesaplanan bir süreç veya gelecek senaryosu.</p></div>
-    <div><span>D</span><h3>Sanatçı tasviri</h3><p>Ölçülmüş kısıtlar ile bilinmeyen ayrıntıların yaratıcı biçimde birleştirilmesi.</p></div>
-  </div>
-  <div class="chapter-prose">
-    <p>İşlenmiş görüntü sahte görüntü değildir. Fakat görselin nasıl üretildiği, hangi dalga boyunu temsil ettiği ve nerede model ya da sanatsal yorum başladığı açıkça söylenmelidir.</p>
-    <p>İyi halka açık konuşma, daha fazla bilgi göstermek değil; gözlem, yorum ve spekülasyon arasındaki sınırı dinleyicinin zihninde görünür kılmaktır.</p>
-  </div>
-</article>
-
 </section>
 
-<section id="sources" class="sources">
-  <div>
-    <p class="kicker">Kaynak politikası</p>
-    <h2>Önce kanıt, sonra anlatı.</h2>
+<section id="ch10" class="chapter chapter-human chapter-paper" data-chapter="ch10">
+  <header class="human-head">
+    <span class="chapter-no">10</span>
+    <p class="eyebrow">İnsanlık</p>
+    <h2>Bir gün bulursak...</h2>
+    <p>Keşfin türü, etkisini de belirleyecek. Bir Mars mikrobu ile teknolojik zekâ aynı toplumsal olay değil.</p>
+  </header>
+  <div class="human-grid">
+    <article><span>A</span><h3>Korur muyuz?</h3><p>Başka bir biyosfere dokunma hakkımız var mı? Gezegensel koruma yalnız mühendislik değil, etik bir sınır da çiziyor.</p></article>
+    <article><span>B</span><h3>Konuşur muyuz?</h3><p>Aktif mesaj gönderme kararını kim, hangi meşruiyetle verebilir?</p></article>
+    <article><span>C</span><h3>İnsan özel mi?</h3><p>Mikrobiyal yaşamın bile keşfi, biyolojideki yerimize dair anlatıları değiştirebilir.</p></article>
+    <article><span>D</span><h3>Nasıl anlatırız?</h3><p>Gözlem, veri görselleştirme, model ve sanatçı tasviri aynı epistemik statüye sahip değildir.</p></article>
   </div>
-  <div class="source-rules">
-    <p><b>1.</b> Kritik iddialarda birincil makale veya görev verisi.</p>
-    <p><b>2.</b> NASA, ESA, ESO, NOIRLab, SETI Institute gibi kurumsal kaynaklarla bağlam.</p>
-    <p><b>3.</b> Review makalelerle alanın ortak çerçevesi.</p>
-    <p><b>4.</b> Popüler bilim ve kültürel materyal yalnız anlatıyı destekler.</p>
-    <p><b>5.</b> “Potansiyel”, “aday”, “uyumlu” ve “tespit” aynı şey değildir.</p>
+  <div class="closing-essay">
+    <p>Bilim “orada ne var?” sorusunu yanıtlayabilir. “Bu bizim için ne anlama geliyor?” sorusu ise bilim tarihini, etiği, dini, felsefeyi, sanatı ve kamusal iletişimi birlikte çağırır.</p>
+    <p>Bu nedenle evrende yaşam arayışı yalnız teleskoplarla ilgili değildir. Aynı zamanda insanlığın kanıtla, belirsizlikle ve kendi kozmik konumuyla nasıl ilişki kurduğuyla ilgilidir.</p>
   </div>
 </section>
 
-<section id="about" class="about">
-  <p class="kicker">Hakkında</p>
-  <h2>Bir ansiklopedi değil; bir düşünme rotası.</h2>
-  <p>Bu site astrobiyolojiyi başlık başlık depolamak yerine, bir sorunun diğerini doğurduğu bir anlatı olarak kurar. Amaç, halka açık konuşmalar, dersler ve kişisel araştırma için hem güvenilir hem de okunabilir bir temel oluşturmaktır.</p>
-  <p>Hazırlayan: Arif Solmaz</p>
+<section class="library" id="sources">
+  <div class="library-head">
+    <p class="eyebrow">Kaynak kütüphanesi</p>
+    <h2>Başlamak için<br>doğrudan adresler.</h2>
+  </div>
+  <div class="library-list">
+    <a href="https://science.nasa.gov/astrobiology/" target="_blank" rel="noopener"><span>01</span><b>NASA Astrobiology</b><em>alanın genel bilimsel omurgası</em></a>
+    <a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noopener"><span>02</span><b>NASA Exoplanet Archive</b><em>gezegen ve yıldız verileri</em></a>
+    <a href="https://science.nasa.gov/astrobiology/researchers/life-detection-resources/" target="_blank" rel="noopener"><span>03</span><b>Life Detection Resources</b><em>kanıt standardı ve yaşam tespiti</em></a>
+    <a href="https://ui.adsabs.harvard.edu/" target="_blank" rel="noopener"><span>04</span><b>NASA ADS / SciX</b><em>birincil astronomi literatürü</em></a>
+    <a href="https://www.seti.org/" target="_blank" rel="noopener"><span>05</span><b>SETI Institute</b><em>SETI, teknosignatürler ve kamu iletişimi</em></a>
+    <a href="https://images.nasa.gov/" target="_blank" rel="noopener"><span>06</span><b>NASA Image & Video Library</b><em>görsel ve video arşivi</em></a>
+  </div>
+</section>
+
+<section class="about">
+  <p class="eyebrow">Bu site hakkında</p>
+  <p>Bir ansiklopedi değil. Bir konuşma, ders veya kişisel araştırma için “hangi sorudan sonra hangi soru gelir?” mantığıyla kurulmuş yaşayan bir rota. Yeni literatür her gün kontrol edilir; bir sonuç gerçekten anlatıyı değiştiriyorsa ilgili bölüme işlenir.</p>
+  <p class="author">Hazırlayan · Arif Solmaz</p>
 </section>
 </main>
 
 <footer>
-  <span>LIFE · Astrobiyoloji ve Evrende Yaşam</span>
+  <span>LIFE · Evrende Yaşam</span>
   <span>© <span id="year"></span> Arif Solmaz</span>
-  <span class="edition">Book edition · 12 bölüm</span>
+  <span>Atlas edition · 10 bölüm</span>
 </footer>
 
-<script src="life-book.js"></script>
+<script src="life-atlas.js"></script>
 </body>
 </html>
