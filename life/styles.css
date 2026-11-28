@@ -33,3 +33,18 @@ footer{max-width:var(--max);margin:auto;padding:28px 20px 50px;border-top:1px so
 @keyframes stars{to{background-position:190px 95px,-120px 240px,170px -170px}}@keyframes float{50%{transform:translateY(-5px) rotate(2deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:850px){.map-grid{grid-template-columns:1fr}.reader-shell{grid-template-columns:1fr}.toc{position:relative;top:auto;max-height:none;columns:2}.hero{padding-top:64px}}
 @media(max-width:560px){.topbar{padding:12px 18px}.topbar nav{display:none}.hero{margin:12px 12px 0;padding:58px 22px 48px;border-radius:24px}.hero:after{right:-30%;bottom:-18%;width:95vw;opacity:.62}.section{padding:52px 14px}.section-head{align-items:stretch;flex-direction:column}.section-head input{width:100%;font-size:1rem}.map-grid{gap:14px}.card{min-height:0;padding:19px;border-radius:22px}.card h3{font-size:1.65rem}.card p{font-size:1rem;line-height:1.58}.card-icon{width:50px;height:50px;font-size:1.4rem}.toc{columns:1}footer{flex-direction:column;gap:6px;padding-left:14px;padding-right:14px}}
+
+.card{isolation:isolate;min-height:330px}
+.card-image{position:absolute;inset:0;z-index:-3;background-image:var(--card-image);background-size:cover;background-position:center;filter:saturate(1.08) contrast(1.04);transform:scale(1.03);transition:transform .6s ease,filter .4s ease}
+.card-overlay{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(3,10,17,.96) 0%,rgba(3,10,17,.86) 43%,rgba(3,10,17,.40) 72%,rgba(3,10,17,.20) 100%),linear-gradient(0deg,rgba(3,10,17,.76),transparent 48%)}
+.card:hover .card-image{transform:scale(1.09);filter:saturate(1.2) contrast(1.06)}
+.card h3,.card p,.card-head,.tagrow,.card-arrow{position:relative;z-index:2}
+.card p{max-width:68%}
+.card-icon{backdrop-filter:blur(8px)}
+@media(max-width:700px){
+ .card{min-height:380px;padding:20px}
+ .card-overlay{background:linear-gradient(0deg,rgba(3,10,17,.98) 0%,rgba(3,10,17,.91) 45%,rgba(3,10,17,.42) 78%,rgba(3,10,17,.18) 100%)}
+ .card-image{background-position:center top}
+ .card h3{margin-top:150px}
+ .card p{max-width:none}
+}
