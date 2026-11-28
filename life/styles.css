@@ -62,3 +62,7 @@ footer{max-width:var(--max);margin:auto;padding:28px 20px 50px;border-top:1px so
 .chapter-visual figcaption{padding:11px 14px;font-size:.78rem;line-height:1.45;color:#aebbc5;border-top:1px solid rgba(255,255,255,.1)}
 .chapter-visual figcaption b{color:#79e6d1;letter-spacing:.08em;font-size:.68rem}
 .chapter-visual figcaption a{color:#b7ddff;text-decoration:underline;text-underline-offset:2px}
+
+.visual-type{position:absolute;left:18px;top:18px;z-index:4;padding:6px 9px;border-radius:999px;background:rgba(3,10,17,.72);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);font-size:.62rem;font-weight:900;letter-spacing:.1em;color:#dffaf5}
+.card.image-fallback:after{content:"Görsel kaynağı geçici olarak yüklenemedi";position:absolute;right:18px;top:18px;z-index:4;font-size:.62rem;color:#ffd9a8;background:rgba(40,20,0,.72);padding:6px 9px;border-radius:999px}
+.card-image{width:100%;height:100%;object-fit:cover}
