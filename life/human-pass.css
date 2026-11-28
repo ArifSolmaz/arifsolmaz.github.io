@@ -1,5 +1,6 @@
 /* Human editorial pass: cover + chapters 01–03 only */
 .cover-human{
+  align-items:stretch;
   min-height:100svh;
   display:grid;
   grid-template-columns:minmax(0,1.04fr) minmax(360px,.96fr);
@@ -369,3 +370,5 @@
   .earth-conditions div:nth-child(even){padding-left:0;border-left:0}
   .earth-story{gap:34px}
 }
+
+.cover-human:after{display:none}
