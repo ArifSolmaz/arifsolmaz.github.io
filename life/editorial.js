@@ -248,20 +248,20 @@ function renderCards(list=chapters){
   grid.innerHTML = list.map(c => {
     const visual = visualCatalog[c.id] || visualCatalog["12"];
     return `
-    <a class="chapter-card" href="#chapter-${c.id}">
-      <div class="chapter-card-media">
-        <img src="${visual.url}" alt="" loading="lazy" referrerpolicy="no-referrer">
-      </div>
-      <div class="chapter-card-copy">
-        <div class="chapter-card-meta"><span>${c.id}</span><span>${categoryLabel[c.category]}</span></div>
+    <a class="index-row" href="#chapter-${c.id}">
+      <div class="index-number">${c.id}</div>
+      <div class="index-copy">
+        <div class="index-meta">${categoryLabel[c.category]}</div>
         <h3>${c.title}</h3>
         <p>${c.body}</p>
-        <span class="read-link">Bölümü oku →</span>
       </div>
+      <div class="index-media">
+        <img src="${visual.url}" alt="" loading="lazy" referrerpolicy="no-referrer">
+      </div>
+      <div class="index-arrow">↗</div>
     </a>`;
   }).join("");
-
-  grid.querySelectorAll(".chapter-card img").forEach(img=>img.addEventListener("error",()=>cardImageError(img),{once:true}));
+  grid.querySelectorAll(".index-row img").forEach(img=>img.addEventListener("error",()=>cardImageError(img),{once:true}));
 }
 
 function renderToc(){
