@@ -388,10 +388,10 @@ function route(){
 search?.addEventListener("input",()=>renderCards(filterChapters()));
 
 document.getElementById("themeBtn")?.addEventListener("click",()=>{
-  document.body.classList.toggle("light");
-  localStorage.setItem("life-theme",document.body.classList.contains("light")?"light":"dark");
+  document.body.classList.toggle("dark");
+  localStorage.setItem("life-theme",document.body.classList.contains("dark")?"dark":"light");
 });
-if(localStorage.getItem("life-theme")==="light") document.body.classList.add("light");
+if(localStorage.getItem("life-theme")==="dark") document.body.classList.add("dark");
 
 document.getElementById("year").textContent = new Date().getFullYear();
 window.addEventListener("hashchange",route);
