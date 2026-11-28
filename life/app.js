@@ -132,9 +132,10 @@ function renderCards(list=chapters){
     const tags = (topicTags[c.id] || []).map(t => `<span>${t}</span>`).join("");
     return `
     <a class="card tone-${meta.tone}" href="#chapter-${c.id}" style="--card-image:url(&quot;${chapterImages[c.id] || chapterImages["12"]}&quot;)">
-      <div class="card-image" aria-hidden="true"></div>
+      <img class="card-image" src="${visualCatalog[c.id]?.url || visualCatalog["12"].url}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg';this.closest('.card')?.classList.add('image-fallback')">
       <div class="card-overlay" aria-hidden="true"></div>
       <div class="card-glow" aria-hidden="true"></div>
+      <div class="visual-type">${visualCatalog[c.id]?.type || "GÖRSEL"}</div>
       <div class="card-head">
         <div class="num"><b>${c.id}</b> · ${categoryLabel[c.category]}</div>
         <div class="card-icon" aria-hidden="true">${meta.icon}</div>
