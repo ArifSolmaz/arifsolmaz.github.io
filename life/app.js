@@ -176,15 +176,9 @@ const categoryLabel = {
 };
 
 const categoryMeta = {
-  life:{tone:"cyan",icon:"🧬"},
-  worlds:{tone:"blue",icon:"🪐"},
-  signals:{tone:"green",icon:"〽"},
-  intelligence:{tone:"violet",icon:"◉"},
-  society:{tone:"rose",icon:"◎"},
-  history:{tone:"amber",icon:"⌛"},
-  culture:{tone:"magenta",icon:"✦"},
-  media:{tone:"teal",icon:"◫"},
-  research:{tone:"gold",icon:"⌁"}
+  life:{tone:"cyan"}, worlds:{tone:"blue"}, signals:{tone:"green"},
+  intelligence:{tone:"violet"}, society:{tone:"rose"}, history:{tone:"amber"},
+  culture:{tone:"magenta"}, media:{tone:"teal"}, research:{tone:"gold"}
 };
 
 const topicTags = {
@@ -252,29 +246,22 @@ function renderCards(list=chapters){
     return;
   }
   grid.innerHTML = list.map(c => {
-    const meta = categoryMeta[c.category] || {tone:"blue",icon:"•"};
     const visual = visualCatalog[c.id] || visualCatalog["12"];
-    const tags = (topicTags[c.id] || []).map(t => `<span>${t}</span>`).join("");
     return `
-    <a class="card tone-${meta.tone}" href="#chapter-${c.id}">
-      <img class="card-image" src="${visual.url}" alt="" loading="lazy" referrerpolicy="no-referrer">
-      <div class="card-overlay" aria-hidden="true"></div>
-      <div class="visual-type">${visual.type}</div>
-      <div class="card-content">
-        <div class="card-head">
-          <div class="num"><b>${c.id}</b><span>${categoryLabel[c.category]}</span></div>
-          <div class="card-icon" aria-hidden="true">${meta.icon}</div>
-        </div>
+    <a class="chapter-card" href="#chapter-${c.id}">
+      <div class="chapter-card-media">
+        <img src="${visual.url}" alt="" loading="lazy" referrerpolicy="no-referrer">
+      </div>
+      <div class="chapter-card-copy">
+        <div class="chapter-card-meta"><span>${c.id}</span><span>${categoryLabel[c.category]}</span></div>
         <h3>${c.title}</h3>
         <p>${c.body}</p>
-        <div class="tagrow">${tags}</div>
-        <div class="card-arrow" aria-hidden="true">→</div>
+        <span class="read-link">Bölümü oku →</span>
       </div>
     </a>`;
   }).join("");
 
-  grid.querySelectorAll(".card-image").forEach(img=>img.addEventListener("error",()=>cardImageError(img),{once:true}));
-  requestAnimationFrame(()=>grid.querySelectorAll(".card").forEach((el,i)=>setTimeout(()=>el.classList.add("in"),Math.min(i*18,240))));
+  grid.querySelectorAll(".chapter-card img").forEach(img=>img.addEventListener("error",()=>cardImageError(img),{once:true}));
 }
 
 function renderToc(){
@@ -311,40 +298,81 @@ function renderChapter(id){
   const x = chapterExtra[c.id] || null;
   const sourceLinks = [...(d.sources || []), ...(x?.sources || [])]
     .filter((s,i,a)=>a.findIndex(t=>t[1]===s[1])===i)
-    .map(s => `<a href="${s[1]}" target="_blank" rel="noopener"><span>${s[0]}</span><b>↗</b></a>`).join("");
+    .map((s,i) => `<li><a href="${s[1]}" target="_blank" rel="noopener">${s[0]} ↗</a></li>`).join("");
   const index=chapters.findIndex(x=>x.id===id);
   const prev=index>0?chapters[index-1]:null;
   const next=index<chapters.length-1?chapters[index+1]:null;
 
   view.innerHTML = `
-    <div class="chapter-kicker"><span>BÖLÜM ${c.id}</span><span>${categoryLabel[c.category]}</span></div>
-    <h2>${c.title}</h2>
-    <p class="chapter-lead">${d.lead}</p>
+    <header class="chapter-header">
+      <div class="chapter-kicker">${c.id} · ${categoryLabel[c.category]}</div>
+      <h2>${c.title}</h2>
+      <p class="chapter-lead">${d.lead}</p>
+    </header>
+
     <figure class="chapter-visual">
       <img src="${visual.url}" alt="${c.title} bölümü için görsel" loading="eager" referrerpolicy="no-referrer">
-      <figcaption><span><b>${visual.type}</b> · ${visual.credit}</span><a href="${visual.source}" target="_blank" rel="noopener">Kaynak ↗</a></figcaption>
+      <figcaption>
+        <span>${visual.type} · ${visual.credit}</span>
+        <a href="${visual.source}" target="_blank" rel="noopener">Görsel kaynağı ↗</a>
+      </figcaption>
     </figure>
-    <div class="chapter-copy"><p>${c.body}</p></div>
-    ${x ? `<div class="chapter-extra">
-      <section><span>NEDEN ÖNEMLİ?</span><p>${x.why}</p></section>
-      <section><span>SOMUT ÖRNEK / KANIT</span><p>${x.example}</p></section>
-      <section class="misconception"><span>SIK KARIŞTIRILAN</span><p>${x.misconception}</p></section>
-    </div>` : ""}
-    <div class="evidence-grid">
-      <section class="known"><span>NE BİLİYORUZ?</span><p>${d.know}</p></section>
-      <section class="unknown"><span>NE BİLMİYORUZ?</span><p>${d.unknown}</p></section>
+
+    <div class="article-body">
+      <p class="opening">${c.body}</p>
+
+      ${x ? `
+      <section class="article-section">
+        <h3>Neden bu soru önemli?</h3>
+        <p>${x.why}</p>
+      </section>
+
+      <section class="article-section">
+        <h3>Bir örnek</h3>
+        <p>${x.example}</p>
+      </section>
+      ` : ""}
+
+      <section class="article-section">
+        <h3>Bugün ne biliyoruz?</h3>
+        <p>${d.know}</p>
+      </section>
+
+      <section class="article-section">
+        <h3>Açık kalan ne?</h3>
+        <p>${d.unknown}</p>
+      </section>
+
+      ${x ? `
+      <aside class="margin-note">
+        <strong>Sık karıştırılan</strong>
+        <p>${x.misconception}</p>
+      </aside>
+      ` : ""}
+
+      <aside class="takeaway-line">
+        <strong>Akılda kalsın</strong>
+        <p>${d.take}</p>
+      </aside>
+
+      ${sourceLinks ? `
+      <section class="references">
+        <h3>Kaynaklar ve ileri okuma</h3>
+        <ol>${sourceLinks}</ol>
+      </section>` : ""}
     </div>
-    <div class="takeaway"><span>AKILDA KALSIN</span><p>${d.take}</p></div>
-    ${sourceLinks ? `<div class="chapter-sources"><span>SEÇİLMİŞ KAYNAKLAR</span><div>${sourceLinks}</div></div>` : `<div class="source-pending">Bu bölümün ayrıntılı bibliyografyası genişletiliyor.</div>`}
+
     <div class="crosslinks">
-      <div class="eyebrow">BURADAN DEVAM ET</div>
+      <div class="crosslinks-title">Bu bölümden sonra</div>
       <div class="chips">${c.related.map(r => `<a class="chip" href="#chapter-${r}">${r} · ${byId[r].title}</a>`).join("")}</div>
     </div>
+
     <nav class="chapter-nav">
       ${prev?`<a href="#chapter-${prev.id}"><small>← Önceki</small><strong>${prev.id} · ${prev.title}</strong></a>`:"<span></span>"}
       ${next?`<a class="next" href="#chapter-${next.id}"><small>Sonraki →</small><strong>${next.id} · ${next.title}</strong></a>`:""}
     </nav>
   `;
+
   const img=view.querySelector(".chapter-visual img");
   if(img) img.addEventListener("error",()=>{img.onerror=null;img.src=fallbackImage;},{once:true});
   document.querySelectorAll(".toc a").forEach(a=>a.classList.toggle("active",a.dataset.id===id));
