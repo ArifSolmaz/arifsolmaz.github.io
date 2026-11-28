@@ -61,6 +61,60 @@ const genericDeep = {
  research:{lead:"Bu bölüm, güvenilir bilgiyi bulma, değerlendirme ve halka aktarma araçlarını toplar.",know:"Birincil literatür, veri arşivleri, derlemeler ve kurumsal kaynaklar farklı amaçlara hizmet eder.",unknown:"En yeni iddianın kalıcı olup olmayacağını ilk anda bilmek mümkün değildir.",take:"Kaynağın türünü, tarihini, kanıt seviyesini ve bağımsız doğrulamasını görünür kıl."}
 };
 
+
+const visualCatalog = {
+"01":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Animal_cell_structure_en.svg",type:"BİLİMSEL ŞEMA",credit:"LadyofHats / Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg"},
+"02":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Miller-Urey_experiment-en.svg",type:"DENEY ŞEMASI",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Miller-Urey_experiment-en.svg"},
+"03":{url:"https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg",type:"GÖZLEM / DÜNYA",credit:"NASA",source:"https://images.nasa.gov/"},
+"04":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Phylogenetic_tree.svg",type:"BİLİMSEL ŞEMA",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Phylogenetic_tree.svg"},
+"05":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Hypsibiusdujardini.jpg",type:"MİKROGRAF",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Hypsibiusdujardini.jpg"},
+"06":{url:"https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg",type:"GÖZLEM / DÜNYA",credit:"NASA",source:"https://images.nasa.gov/"},
+"07":{url:"https://images-assets.nasa.gov/image/PIA24430/PIA24430~orig.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NASA/JPL-Caltech",source:"https://images.nasa.gov/details-PIA24430"},
+"08":{url:"https://images-assets.nasa.gov/image/PIA19048/PIA19048~orig.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NASA/JPL-Caltech/SETI Institute",source:"https://images.nasa.gov/details-PIA19048"},
+"09":{url:"https://images-assets.nasa.gov/image/PIA07758/PIA07758~orig.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NASA/JPL/Space Science Institute",source:"https://images.nasa.gov/details-PIA07758"},
+"10":{url:"https://images-assets.nasa.gov/image/PIA06230/PIA06230~orig.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NASA/JPL/Space Science Institute",source:"https://images.nasa.gov/details-PIA06230"},
+"11":{url:"https://images-assets.nasa.gov/image/PIA07758/PIA07758~orig.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NASA/JPL/Space Science Institute",source:"https://images.nasa.gov/details-PIA07758"},
+"12":{url:"https://science.nasa.gov/wp-content/uploads/2023/09/exoplanet_types-1.jpg",type:"BİLİMSEL İLLÜSTRASYON",credit:"NASA/JPL-Caltech",source:"https://science.nasa.gov/exoplanets/"},
+"13":{url:"https://science.nasa.gov/wp-content/uploads/2023/09/exoplanet_types-1.jpg",type:"BİLİMSEL İLLÜSTRASYON",credit:"NASA/JPL-Caltech",source:"https://science.nasa.gov/exoplanets/"},
+"14":{url:"https://science.nasa.gov/wp-content/uploads/2023/09/exoplanet_types-1.jpg",type:"BİLİMSEL İLLÜSTRASYON",credit:"NASA/JPL-Caltech",source:"https://science.nasa.gov/exoplanets/"},
+"15":{url:"https://science.nasa.gov/wp-content/uploads/2023/09/exoplanet_types-1.jpg",type:"BİLİMSEL İLLÜSTRASYON",credit:"NASA/JPL-Caltech",source:"https://science.nasa.gov/exoplanets/"},
+"16":{url:"https://images-assets.nasa.gov/image/PIA07758/PIA07758~orig.jpg",type:"GÖZLEMSEL BAĞLAM",credit:"NASA/JPL/Space Science Institute",source:"https://images.nasa.gov/details-PIA07758"},
+"17":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Green_Bank_Telescope.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NRAO / Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Green_Bank_Telescope.jpg"},
+"18":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Green_Bank_Telescope.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NRAO / Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Green_Bank_Telescope.jpg"},
+"19":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Milky_Way_Arch.jpg",type:"GERÇEK GÖKYÜZÜ",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Milky_Way_Arch.jpg"},
+"20":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Frank_Drake_2012.jpg",type:"TARİHSEL FOTOĞRAF",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Frank_Drake_2012.jpg"},
+"21":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Octopus2.jpg",type:"BİYOLOJİK ÖRNEK",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Octopus2.jpg"},
+"22":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Arecibo_Observatory_Aerial_View.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial_View.jpg"},
+"23":{url:"https://images-assets.nasa.gov/image/PIA24430/PIA24430~orig.jpg",type:"GÖREV GÖRÜNTÜSÜ",credit:"NASA/JPL-Caltech",source:"https://images.nasa.gov/details-PIA24430"},
+"24":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Earth_Western_Hemisphere.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NASA / Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Earth_Western_Hemisphere.jpg"},
+"25":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Earthrise_-_Apollo_8.jpg",type:"TARİHSEL GÖZLEM",credit:"NASA",source:"https://commons.wikimedia.org/wiki/File:Earthrise_-_Apollo_8.jpg"},
+"26":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Flammarion_engraving.jpg",type:"TARİHSEL İLLÜSTRASYON",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Flammarion_engraving.jpg"},
+"27":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Voyager_Golden_Record.jpg",type:"TARİHSEL NESNE",credit:"NASA/JPL",source:"https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record.jpg"},
+"28":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Lowell_Mars_channels.jpg",type:"TARİHSEL BELGE",credit:"Public domain / Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Lowell_Mars_channels.jpg"},
+"29":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Somnium,_seu_opus_posthumum_de_astronomia_lunari.jpg",type:"TARİHSEL METİN",credit:"Public domain / Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"30":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Amazing_Stories_v01n01.jpg",type:"TARİHSEL KAPAK",credit:"Public domain / Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Amazing_Stories_v01n01.jpg"},
+"31":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/War-of-the-worlds-tripod.jpg",type:"KÜLTÜREL İLLÜSTRASYON",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"32":{url:"https://astrobiology.nasa.gov/uploads/filer_public_thumbnails/filer_public/8d/35/8d35e418-5f87-4b0a-bbab-6dd0dc5df6ce/europa_clipper.jpg__1600x900_q85_crop_subsampling-2.jpg",type:"BİLİMSEL SANAT",credit:"NASA Astrobiology / Aaron Gronstal",source:"https://astrobiology.nasa.gov/resources/backgrounds/"},
+"33":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Pulsar_schematic.svg",type:"VERİ / ŞEMA",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"34":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Newspaper_Rock_State_Historical_Monument.jpg",type:"KÜLTÜREL BAĞLAM",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"35":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Unidentified_flying_object.jpg",type:"TARİHSEL FOTOĞRAF",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"36":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Scientific_method.svg",type:"BİLİMSEL ŞEMA",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/wiki/File:Scientific_method.svg"},
+"37":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/ALH84001.jpg",type:"GERÇEK NUMUNE",credit:"NASA",source:"https://commons.wikimedia.org/wiki/File:ALH84001.jpg"},
+"38":{url:"https://images-assets.nasa.gov/image/PIA07758/PIA07758~orig.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"NASA/JPL/Space Science Institute",source:"https://images.nasa.gov/details-PIA07758"},
+"39":{url:"https://science.nasa.gov/wp-content/uploads/2023/09/exoplanet_types-1.jpg",type:"SANATÇI TASVİRİ",credit:"NASA/JPL-Caltech",source:"https://science.nasa.gov/exoplanets/"},
+"40":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/HRDiagram.png",type:"VERİ GÖRSELLEŞTİRME",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"41":{url:"https://images-assets.nasa.gov/image/PIA24430/PIA24430~orig.jpg",type:"GÖREV GÖRÜNTÜSÜ",credit:"NASA/JPL-Caltech",source:"https://images.nasa.gov/details-PIA24430"},
+"42":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Radio_telescope_at_Green_Bank.jpg",type:"GERÇEK GÖRÜNTÜ",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"43":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Kepler_orbit.svg",type:"BİLİMSEL ANİMASYON BAĞLAMI",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"44":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Carl_Sagan_Planetary_Society.JPG",type:"TARİHSEL FOTOĞRAF",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"45":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/De_rerum_natura_1570.jpg",type:"BİRİNCİL TARİHSEL KAYNAK",credit:"Public domain / Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"46":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Scientific_journal.jpg",type:"ARAŞTIRMA BAĞLAMI",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"47":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Bookshelf.jpg",type:"ARAŞTIRMA BAĞLAMI",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"48":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Lecture_hall.jpg",type:"KAMU İLETİŞİMİ",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"},
+"49":{url:"https://commons.wikimedia.org/wiki/Special:Redirect/file/Presentation.svg",type:"SUNUM ŞEMASI",credit:"Wikimedia Commons",source:"https://commons.wikimedia.org/"}
+};
+const chapterImages = Object.fromEntries(Object.entries(visualCatalog).map(([id,v])=>[id,v.url]));
+
 const byId = Object.fromEntries(chapters.map(c => [c.id,c]));
 const categoryLabel = {
  life:"Yaşam", worlds:"Dünyalar", signals:"İşaretler", intelligence:"Zekâ",
@@ -105,7 +159,7 @@ function renderChapter(id){
   view.innerHTML = `
     <div class="chapter-number">BÖLÜM ${c.id} · ${categoryLabel[c.category].toUpperCase()}</div>
     <h2>${c.title}</h2>
-    <p class="chapter-lead">${d.lead}</p>
+    <p class="chapter-lead">${d.lead}</p>\n    ${visualCatalog[c.id] ? `<figure class="chapter-visual"><img src="${visualCatalog[c.id].url}" alt="${c.title} için bölüm görseli" loading="lazy"><figcaption><b>${visualCatalog[c.id].type}</b> · ${visualCatalog[c.id].credit} · <a href="${visualCatalog[c.id].source}" target="_blank" rel="noopener">Kaynak ↗</a></figcaption></figure>` : ""}
     <div class="chapter-copy"><p>${c.body}</p></div>
     <div class="evidence-grid">
       <section><span>NE BİLİYORUZ?</span><p>${d.know}</p></section>
