@@ -206,3 +206,6 @@ footer{display:grid;grid-template-columns:1fr auto auto;gap:24px;max-width:var(-
   footer{grid-template-columns:1fr;padding:24px 20px 40px;gap:5px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+figure.image-error{position:relative;min-height:260px;background:#171a1e;border:1px solid #2b3035}
+figure.image-error::before{content:"Görsel kaynağı yüklenemedi";position:absolute;inset:0;display:grid;place-items:center;padding:20px;color:#7d858b;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;text-align:center}
