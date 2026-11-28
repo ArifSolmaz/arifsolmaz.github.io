@@ -121,72 +121,192 @@ const categoryLabel = {
  society:"Toplum", history:"Tarih", culture:"Kültür", media:"Medya", research:"Araştırma"
 };
 
+const categoryMeta = {
+  life:{tone:"cyan",icon:"🧬"},
+  worlds:{tone:"blue",icon:"🪐"},
+  signals:{tone:"green",icon:"〽"},
+  intelligence:{tone:"violet",icon:"◉"},
+  society:{tone:"rose",icon:"◎"},
+  history:{tone:"amber",icon:"⌛"},
+  culture:{tone:"magenta",icon:"✦"},
+  media:{tone:"teal",icon:"◫"},
+  research:{tone:"gold",icon:"⌁"}
+};
+
+const topicTags = {
+"01":["tanım","metabolizma"],"02":["prebiyotik kimya","abiogenez"],"03":["erken Dünya","jeokimya"],
+"04":["doğal seçilim","yakınsaklık"],"05":["uç yaşam","sınırlar"],"06":["sıvı su","enerji"],
+"07":["Mars","eski göller"],"08":["Europa","yeraltı okyanusu"],"09":["Enceladus","plümler"],
+"10":["Titan","organik kimya"],"11":["buzlu uydular","gelgit ısınması"],"12":["ötegezegen","gezegen çeşitliliği"],
+"13":["spektroskopi","atmosfer"],"14":["biyoişaret","bağlam"],"15":["abiyotik süreç","yanlış pozitif"],
+"16":["kanıt standardı","doğrulama"],"17":["SETI","radyo"],"18":["teknosignatür","teknoloji"],
+"19":["Büyük Sessizlik","varsayımlar"],"20":["Drake","belirsizlik"],"21":["zekâ","biliş"],
+"22":["temas","iletişim"],"23":["kontaminasyon","gezegensel koruma"],"24":["etik","yönetişim"],
+"25":["felsefe","yaşam tanımı"],"26":["din","yorum"],"27":["antropoloji","insan-merkezcilik"],
+"28":["bilim tarihi","kanıt"],"29":["edebiyat","temas"],"30":["bilimkurgu","düşünce deneyi"],
+"31":["sinema","kültür"],"32":["sanat","temsil"],"33":["sonifikasyon","veri"],
+"34":["kamu algısı","medya"],"35":["UAP","kanıt"],"36":["sözdebilim","yöntem"],
+"37":["yanlış alarm","öz-düzeltme"],"38":["görüntü","işleme"],"39":["artist impression","çıkarım"],
+"40":["grafik","belirsizlik"],"41":["video","simülasyon"],"42":["podcast","söyleşi"],
+"43":["animasyon","model"],"44":["alıntı","kaynak doğrulama"],"45":["birincil kaynak","tarih"],
+"46":["makale","veri"],"47":["review","sentez"],"48":["konuşma","anlatı"],"49":["slayt","kredi"]
+};
+
 const grid = document.getElementById("mapGrid");
 const toc = document.getElementById("toc");
 const view = document.getElementById("chapterView");
 const search = document.getElementById("search");
+const filters = document.getElementById("filters");
+let activeCategory = "all";
+
+const fallbackImage = "https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg";
+
+function cardImageError(img){
+  img.onerror=null;
+  img.src=fallbackImage;
+  img.closest(".card")?.classList.add("image-fallback");
+}
+
+function filterChapters(){
+  const q=(search?.value || "").trim().toLocaleLowerCase("tr");
+  return chapters.filter(c => {
+    const categoryOK = activeCategory==="all" || c.category===activeCategory;
+    const text=(c.title+" "+c.body+" "+(topicTags[c.id]||[]).join(" ")).toLocaleLowerCase("tr");
+    return categoryOK && (!q || text.includes(q));
+  });
+}
+
+function renderFilters(){
+  if(!filters) return;
+  const items=[["all","Tümü"],...Object.entries(categoryLabel)];
+  filters.innerHTML=items.map(([id,label]) =>
+    `<button class="filter-pill ${activeCategory===id?"active":""}" data-category="${id}">${label}</button>`
+  ).join("");
+  filters.querySelectorAll("button").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      activeCategory=btn.dataset.category;
+      renderFilters();
+      renderCards(filterChapters());
+    });
+  });
+}
 
 function renderCards(list=chapters){
+  if(!grid) return;
+  if(!list.length){
+    grid.innerHTML=`<div class="no-results"><strong>Sonuç bulunamadı.</strong><span>Arama sözcüğünü veya kategori filtresini değiştir.</span></div>`;
+    return;
+  }
   grid.innerHTML = list.map(c => {
-    const meta = categoryMeta[c.category];
+    const meta = categoryMeta[c.category] || {tone:"blue",icon:"•"};
+    const visual = visualCatalog[c.id] || visualCatalog["12"];
     const tags = (topicTags[c.id] || []).map(t => `<span>${t}</span>`).join("");
     return `
-    <a class="card tone-${meta.tone}" href="#chapter-${c.id}" style="--card-image:url(&quot;${chapterImages[c.id] || chapterImages["12"]}&quot;)">
-      <img class="card-image" src="${visualCatalog[c.id]?.url || visualCatalog["12"].url}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg';this.closest('.card')?.classList.add('image-fallback')">
+    <a class="card tone-${meta.tone}" href="#chapter-${c.id}">
+      <img class="card-image" src="${visual.url}" alt="" loading="lazy" referrerpolicy="no-referrer">
       <div class="card-overlay" aria-hidden="true"></div>
-      <div class="card-glow" aria-hidden="true"></div>
-      <div class="visual-type">${visualCatalog[c.id]?.type || "GÖRSEL"}</div>
-      <div class="card-head">
-        <div class="num"><b>${c.id}</b> · ${categoryLabel[c.category]}</div>
-        <div class="card-icon" aria-hidden="true">${meta.icon}</div>
+      <div class="visual-type">${visual.type}</div>
+      <div class="card-content">
+        <div class="card-head">
+          <div class="num"><b>${c.id}</b><span>${categoryLabel[c.category]}</span></div>
+          <div class="card-icon" aria-hidden="true">${meta.icon}</div>
+        </div>
+        <h3>${c.title}</h3>
+        <p>${c.body}</p>
+        <div class="tagrow">${tags}</div>
+        <div class="card-arrow" aria-hidden="true">→</div>
       </div>
-      <h3>${c.title}</h3>
-      <p>${c.body}</p>
-      <div class="tagrow">${tags}</div>
-      <div class="card-arrow" aria-hidden="true">→</div>
     </a>`;
   }).join("");
-  requestAnimationFrame(() => document.querySelectorAll(".card").forEach((el,i)=>setTimeout(()=>el.classList.add("in"),Math.min(i*22,260))));
+
+  grid.querySelectorAll(".card-image").forEach(img=>img.addEventListener("error",()=>cardImageError(img),{once:true}));
+  requestAnimationFrame(()=>grid.querySelectorAll(".card").forEach((el,i)=>setTimeout(()=>el.classList.add("in"),Math.min(i*18,240))));
 }
 
 function renderToc(){
-  toc.innerHTML = chapters.map(c => `<a href="#chapter-${c.id}" data-id="${c.id}">${c.id}. ${c.title}</a>`).join("");
+  if(!toc) return;
+  toc.innerHTML = `
+    <div class="toc-title">49 bölüm</div>
+    ${chapters.map(c => `<a href="#chapter-${c.id}" data-id="${c.id}"><span>${c.id}</span>${c.title}</a>`).join("")}
+  `;
+}
+
+function renderOverview(){
+  if(!view) return;
+  view.innerHTML=`
+    <div class="reader-overview">
+      <div class="eyebrow">CANLI KİTAP</div>
+      <h2>Bir bölüm seç ve derine in.</h2>
+      <p>Her bölümde kısa anlatının yanında <strong>ne bildiğimiz</strong>, <strong>ne bilmediğimiz</strong>, kanıtın sınırı, görselin türü ve doğrudan kaynak bağlantıları birlikte gösterilir.</p>
+      <div class="overview-actions">
+        <a class="button primary" href="#chapter-01">01 · Yaşam Nedir?</a>
+        <a class="button" href="#chapter-14">14 · Biyoişaretler</a>
+        <a class="button" href="#chapter-37">37 · Yanlış Alarmlar</a>
+      </div>
+    </div>`;
 }
 
 function renderChapter(id){
-  const c = byId[id]; if(!c) return;
-  const d = chapterDeep[c.id] || genericDeep[c.category] || {lead:c.body,know:c.body,unknown:"Bu başlıkta belirsizlikleri kaynaklarla birlikte görünür kılmak gerekir.",take:"İddiayı kanıt seviyesinden daha güçlü ifade etme."};
-  const sourceLinks = (d.sources || []).map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${s[0]} ↗</a>`).join("");
+  const c = byId[id]; if(!c || !view) return;
+  const d = chapterDeep[c.id] || genericDeep[c.category] || {
+    lead:c.body, know:c.body,
+    unknown:"Bu başlıkta belirsizlikleri kaynaklarla birlikte görünür kılmak gerekir.",
+    take:"İddiayı kanıt seviyesinden daha güçlü ifade etme."
+  };
+  const visual=visualCatalog[c.id] || visualCatalog["12"];
+  const sourceLinks = (d.sources || []).map(s => `<a href="${s[1]}" target="_blank" rel="noopener"><span>${s[0]}</span><b>↗</b></a>`).join("");
+  const index=chapters.findIndex(x=>x.id===id);
+  const prev=index>0?chapters[index-1]:null;
+  const next=index<chapters.length-1?chapters[index+1]:null;
+
   view.innerHTML = `
-    <div class="chapter-number">BÖLÜM ${c.id} · ${categoryLabel[c.category].toUpperCase()}</div>
+    <div class="chapter-kicker"><span>BÖLÜM ${c.id}</span><span>${categoryLabel[c.category]}</span></div>
     <h2>${c.title}</h2>
-    <p class="chapter-lead">${d.lead}</p>\n    ${visualCatalog[c.id] ? `<figure class="chapter-visual"><img src="${visualCatalog[c.id].url}" alt="${c.title} için bölüm görseli" loading="lazy"><figcaption><b>${visualCatalog[c.id].type}</b> · ${visualCatalog[c.id].credit} · <a href="${visualCatalog[c.id].source}" target="_blank" rel="noopener">Kaynak ↗</a></figcaption></figure>` : ""}
+    <p class="chapter-lead">${d.lead}</p>
+    <figure class="chapter-visual">
+      <img src="${visual.url}" alt="${c.title} bölümü için görsel" loading="eager" referrerpolicy="no-referrer">
+      <figcaption><span><b>${visual.type}</b> · ${visual.credit}</span><a href="${visual.source}" target="_blank" rel="noopener">Kaynak ↗</a></figcaption>
+    </figure>
     <div class="chapter-copy"><p>${c.body}</p></div>
     <div class="evidence-grid">
-      <section><span>NE BİLİYORUZ?</span><p>${d.know}</p></section>
-      <section><span>NE BİLMİYORUZ?</span><p>${d.unknown}</p></section>
+      <section class="known"><span>NE BİLİYORUZ?</span><p>${d.know}</p></section>
+      <section class="unknown"><span>NE BİLMİYORUZ?</span><p>${d.unknown}</p></section>
     </div>
     <div class="takeaway"><span>AKILDA KALSIN</span><p>${d.take}</p></div>
-    ${sourceLinks ? `<div class="chapter-sources"><span>SEÇİLMİŞ KAYNAKLAR</span>${sourceLinks}</div>` : ""}
+    ${sourceLinks ? `<div class="chapter-sources"><span>SEÇİLMİŞ KAYNAKLAR</span><div>${sourceLinks}</div></div>` : `<div class="source-pending">Bu bölümün ayrıntılı bibliyografyası genişletiliyor.</div>`}
     <div class="crosslinks">
       <div class="eyebrow">BURADAN DEVAM ET</div>
-      <div class="chips">
-      ${c.related.map(r => `<a class="chip" href="#chapter-${r}">${r} · ${byId[r].title}</a>`).join("")}
-      </div>
-    </div>`;
+      <div class="chips">${c.related.map(r => `<a class="chip" href="#chapter-${r}">${r} · ${byId[r].title}</a>`).join("")}</div>
+    </div>
+    <nav class="chapter-nav">
+      ${prev?`<a href="#chapter-${prev.id}"><small>← Önceki</small><strong>${prev.id} · ${prev.title}</strong></a>`:"<span></span>"}
+      ${next?`<a class="next" href="#chapter-${next.id}"><small>Sonraki →</small><strong>${next.id} · ${next.title}</strong></a>`:""}
+    </nav>
+  `;
+  const img=view.querySelector(".chapter-visual img");
+  if(img) img.addEventListener("error",()=>{img.onerror=null;img.src=fallbackImage;},{once:true});
   document.querySelectorAll(".toc a").forEach(a=>a.classList.toggle("active",a.dataset.id===id));
-  setTimeout(()=>document.getElementById("reader").scrollIntoView({behavior:"smooth",block:"start"}),10);
+  setTimeout(()=>document.getElementById("reader")?.scrollIntoView({behavior:"smooth",block:"start"}),20);
 }
 
 function route(){
   const m = location.hash.match(/^#chapter-(\d{2})$/);
   if(m) renderChapter(m[1]);
+  else if(!view?.querySelector(".reader-overview")) renderOverview();
 }
-search.addEventListener("input", e=>{
-  const q=e.target.value.toLocaleLowerCase("tr");
-  renderCards(chapters.filter(c => (c.title+" "+c.body).toLocaleLowerCase("tr").includes(q)));
+
+search?.addEventListener("input",()=>renderCards(filterChapters()));
+
+document.getElementById("themeBtn")?.addEventListener("click",()=>{
+  document.body.classList.toggle("light");
+  localStorage.setItem("life-theme",document.body.classList.contains("light")?"light":"dark");
 });
-document.getElementById("themeBtn").addEventListener("click",()=>document.body.classList.toggle("dark"));
+if(localStorage.getItem("life-theme")==="light") document.body.classList.add("light");
+
 document.getElementById("year").textContent = new Date().getFullYear();
 window.addEventListener("hashchange",route);
-renderCards(); renderToc(); route();
+
+renderFilters();
+renderCards();
+renderToc();
+route();
