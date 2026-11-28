@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Astrobiyoloji ve Evrende Yaşam — yaşayan bir kitap.">
+  <title>Life — Astrobiyoloji ve Evrende Yaşam</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home">LIFE</a>
+  <nav>
+    <a href="#home">Başlangıç</a>
+    <a href="#map">Harita</a>
+    <a href="#sources">Kaynaklar</a>
+    <a href="#about">Hakkında</a>
+  </nav>
+  <button id="themeBtn" aria-label="Tema değiştir">◐</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="eyebrow">ASTROBİYOLOJİ • EVRENDE YAŞAM • CANLI KİTAP</div>
+  <h1>Yalnız mıyız?</h1>
+  <p class="lead">Bu site tek bir cevabı öğretmek yerine, doğru sorular arasında yolculuk eder: yaşam nedir, nerede başlayabilir, nasıl fark edilir ve onu bulursak ne değişir?</p>
+  <div class="hero-actions">
+    <a class="button primary" href="#chapter-01">Okumaya başla</a>
+    <a class="button" href="#map">Kavramsal harita</a>
+  </div>
+  <p class="note">Bölümler kısa tutulmuştur. Her bölüm seni bir sonraki doğal soruya götürür.</p>
+</section>
+
+<section id="map" class="section">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">49 BÖLÜM, 1 HİKÂYE</div>
+      <h2>Kavramsal Harita</h2>
+    </div>
+    <input id="search" type="search" placeholder="Bölüm ara…">
+  </div>
+  <div id="mapGrid" class="map-grid"></div>
+</section>
+
+<section id="reader" class="section reader-shell">
+  <aside id="toc" class="toc"></aside>
+  <article id="chapterView" class="chapter-view">
+    <div class="empty-state">Haritadan bir bölüm seç.</div>
+  </article>
+</section>
+
+<section id="sources" class="section prose">
+  <div class="eyebrow">KAYNAK POLİTİKASI</div>
+  <h2>Nasıl doğruluyoruz?</h2>
+  <p>Bilimsel iddialar mümkün olduğunda birincil makale, resmi görev arşivi veya güvenilir veri tabanına bağlanır. Popüler içerik, anlatımı destekler; bilimsel doğrulamanın yerini almaz.</p>
+  <div class="source-ladder">
+    <span>1. Birincil veri / makale</span>
+    <span>2. Kurumsal kaynak</span>
+    <span>3. Derleme / ders</span>
+    <span>4. Popüler bilim</span>
+    <span>5. Kültürel kaynak</span>
+  </div>
+</section>
+
+<section id="about" class="section prose">
+  <div class="eyebrow">YAKLAŞIM</div>
+  <h2>Bir ansiklopedi değil</h2>
+  <p>Amaç bilgi yığmak değil; kavramları birbirine bağlayan bir okuma deneyimi kurmaktır. Her bölüm bağımsız okunabilir, fakat site bütünüyle bir anlatı zinciri oluşturur.</p>
+  <p>Hazırlayan: Arif Solmaz</p>
+</section>
+</main>
+
+<footer>
+  <span>Astrobiyoloji ve Evrende Yaşam</span>
+  <span>© <span id="year"></span> Arif Solmaz</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
