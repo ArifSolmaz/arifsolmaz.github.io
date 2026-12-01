@@ -1,0 +1,407 @@
+{
+  "announcement_date": "2026-12-01",
+  "updated_at": "2026-12-01T18:28:04.546694+00:00",
+  "category": "astro-ph.EP",
+  "paper_count": 12,
+  "papers": [
+    {
+      "id": "2611.41475v1",
+      "title": "Origins of the water-rich atmosphere of the sub-Neptune GJ 9827 d",
+      "abstract": "The sub-Neptune GJ 9827 d has a bulk density between that of rock and of a hydrogen-dominated envelope, and JWST/NIRISS spectroscopy indicates a water-rich, high-mean-molecular-weight atmosphere with no detected carbon-bearing species. Whether such an atmosphere can arise from and survive a magma-ocean stage is unclear. We test whether coupled interior-atmosphere evolution from a fully molten start reproduces the bulk density and atmospheric H₂O and CH₄ abundances of GJ 9827 d at its present age, and which initial conditions this requires. With the PROTEUS framework, we simulated planets spanning primordial hydrogen and carbon inventory, core mass fraction and mantle oxygen fugacity, coupling interior evolution, outgassing, climate, stellar evolution and escape until 5.465 Gyr or atmospheric loss. Nearly half of the completed runs retain an atmosphere to the present age. Mantle redox controls the outcome: at fO₂ ΔIW-2 most runs lose their atmosphere and survivors keep H₂-CH₄ envelopes, whereas oxidised mantles ( ΔIW+2) retain H₂O-dominated envelopes that are too dense. Sixty-eight runs satisfy the density and water constraints, all at ΔIW±0 or +1 with 6325 ppmw H. They end with bulk densities of 2.50-3.16 g cm⁻³ and mixed atmospheres of on average 52% H₂O, 45% H₂ and 2% CH₄. The CH₄ upper limit requires C/H 10⁻². Several matching runs undergo reflation, a >5% density decrease driven by late outgassing of light species (Cesario et al. 2026), which predicts 12-19% atmospheric CH₄. A magma-ocean origin can explain GJ 9827 d if its mantle equilibrated near the iron-wüstite buffer and it formed with 1 wt% H and C/H 10⁻³-10⁻² by mass. The atmosphere is a mixed H₂O-H₂ envelope rather than pure steam, consistent with JWST retrievals assuming an H₂/He background.",
+      "authors": [
+        "Imre Kisvárdai",
+        "Tim Lichtenberg",
+        "Harrison Nicholls",
+        "Caroline Piaulet-Ghorayeb"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "pdf_link": "https://arxiv.org/pdf/2611.41475v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.41475v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 60,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.41475v1/2611.41475v1/rho_obs_evolution_gj9827d_IWHCCMF.png"
+    },
+    {
+      "id": "2611.38159v1",
+      "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
+      "abstract": "The search for life on other planets hinges on a single number: the statistical significance of a biosignature gas detection. Quantifying it robustly is hard: signals may sit close to the noise level, different molecules overlap in wavelength, and the Bayesian analysis needed to account for every plausible absorber becomes intractable as the number of free parameters grows, with nested sampling, the standard tool, becoming impractical beyond roughly 30 parameters. In practice, simpler models are used instead, at the risk of spurious detections. Here, we introduce a scalable machine learning alternative to nested sampling for Bayesian model comparison in exoplanet atmosphere retrieval: a Savage-Dickey density ratio (SDDR) method based on Neural Ratio Estimation (NRE). A single network returns both the marginalized posterior of a given molecule and the Bayes factor K for its presence, even when marginalizing over many other parameters. We compare it to three alternative neural estimators, Flow Matching, Evidence Networks, and SDDR with Neural Posterior Estimation (NPE), and find it to be significantly more accurate. In a controlled three-parameter scenario where the true Bayes factor is known, SDDR-NRE has the lowest error and stays calibrated up to K = 10, while the alternatives break down at or before K ≈ 5. It then scales to a twenty-one-parameter atmosphere, where it reproduces the nested sampling posteriors and recovers K with an RMSE of 0.99 nats in about 5 ms per spectrum, against a nested sampling reference whose own runs disagree by 0.61 nats and take 2.5-11 hours per spectrum. This method is a step towards detection significances that account for every plausible absorber, and for the robust detection of life on other planets.",
+      "authors": [
+        "Nicolas Waehner",
+        "Carolina Cuesta-Lazaro",
+        "Daniel Muthukrishna",
+        "Ana Glidden",
+        "Cecilia Garraffo"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "stat.ML"
+      ],
+      "published": "2026-11-27",
+      "updated": "2026-11-27",
+      "pdf_link": "https://arxiv.org/pdf/2611.38159v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.38159v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 36,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.38159v1/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "2611.41912v1",
+      "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b",
+      "abstract": "The quality of JWST observations has opened a new frontier in exoplanet atmospheric characterisation, enabling transmission spectroscopy to directly resolve the terminator and probe atmospheric dynamics. We present two JWST/NIRSpec transmission spectra of the hot Jupiter Kepler-12 b that resolve the planet's morning and evening limbs. We identify pronounced limb asymmetries, with temperatures at 1 mbar of 1546₋₆₃⁺⁶⁵ K and 900₋₁₀₀⁺¹¹⁰ K on the evening and morning limbs, respectively, corresponding to a temperature contrast of 650₋₁₄₀⁺¹³⁰ K. The morning limb is also substantially cloudier, while the evening limb shows no evidence for aerosols in the observable atmosphere. This temperature contrast is markedly larger than predicted by general circulation models (300-400 K) and exceeds previous measurements for other exoplanets (450 K). We detect H₂O ( B = 350.9) and CO₂ ( B = 8.2), and find evidence for H₂S ( B = 4.1), and infer subsolar elemental abundances. Despite the strong thermal and aerosol contrasts, we find no statistically significant differences in gas-phase abundances between the limbs, although a higher CO₂ abundance on the morning limb is weakly favoured. In addition to spatial structure, we detect significant visit-to-visit variability, although its physical origin remains more uncertain: it could arise from changes in the planetary atmosphere, such as cloud variability, or from potential stellar variability. We further show that properly accounting for inter-wavelength and inter-limb covariance is essential for limb-resolved spectroscopy, yielding substantially improved constraints on atmospheric properties. Together, these results demonstrate JWST transmission spectroscopy as a robust probe of thermal asymmetries and aerosol distributions in giant exoplanet atmospheres.",
+      "authors": [
+        "Måns Holmberg",
+        "Néstor Espinoza",
+        "Yanbo Pan",
+        "Ryan J. MacDonald",
+        "Maria E. Steinrueck",
+        "Thomas Kennedy",
+        "Dominic Samra",
+        "Luis Welbanks",
+        "Rafael Brahm",
+        "Eva-Maria Ahrer",
+        "Duncan A. Christie",
+        "Wolf Cukier",
+        "Carlos Gascón",
+        "Kevin Heng",
+        "Nathan J. Mayne",
+        "Matthew C. Nixon",
+        "Diana Powell",
+        "Emily Rauscher",
+        "Yoav Rotman",
+        "Arjun B. Savel"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "pdf_link": "https://arxiv.org/pdf/2611.41912v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.41912v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 32,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.41912v1/2611.41912v1/transmission_spectrum_fit_new.png"
+    },
+    {
+      "id": "2611.40212v1",
+      "title": "The high-eccentricity exoplanet HD 80606 b: Probing general relativistic apsidal precession and tidal effects",
+      "abstract": "Context: HD 80606 b is a highly eccentric giant exoplanet (e=0.93) with observed transits and secondary eclipses. Their long temporal baseline offers an opportunity to detect apsidal precession through precision timing. Aims: We search for changes in transit-eclipse timing separations and assess contributions from general relativity, tidal deformation, and possible planetary companions. Methods: We reanalyse Spitzer, TESS, and JWST photometry and more than two decades of radial velocities. An EXOFASTv2 Keplerian fit provides updated orbital parameters. We independently measure transit and eclipse midpoints and apply the formalism of Blanchet et al. (2019) to compare their timing evolution with relativistic, tidal, and rotational predictions. Results: Comparing the Spitzer and TESS-MIRI transit-eclipse separations, we measure a shift of 507.9 +- 157.0 s relative to the zero-precession prediction, a 3.24 sigma deviation. This exceeds the general relativistic prediction of 187.67 s by 2.04 sigma. Including tidal deformation reduces the discrepancy to below 2 sigma. Conclusions: We find evidence for apsidal precession in HD 80606 b, a system where general relativity is expected to dominate. The observed shift is consistent within 2 sigma with combined relativistic and tidal effects, although the relativistic contribution cannot yet be isolated. Future JWST and Ariel observations could better constrain these effects and possible additional dynamical perturbations. The above is an abridged version of the manuscript abstract, adapted to meet the 1 920 character limit of the submission system.",
+      "authors": [
+        "Siska-Lut Buelens",
+        "Erica Thygesen",
+        "Neda Heidari",
+        "Georgia S. C. Stewart",
+        "Luc Blanchet",
+        "Jean-Philippe Beaulieu"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "gr-qc"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "pdf_link": "https://arxiv.org/pdf/2611.40212v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.40212v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 26,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.40212v1/2611.40212v1/Figures/lightcurves_processing_fits/HD80606b_Spitzer_final.png"
+    },
+    {
+      "id": "2611.41620v1",
+      "title": "A Circumplanetary Pebble Disk around a Three-Earth-Mass Protoplanet in a Wind-Launching Non-ideal MHD Disk",
+      "abstract": "Pebble accretion can rapidly build planetary cores, but its rate depends on how much incoming solid material reaches the protoplanet. It is unclear whether pebbles entering the Hill sphere of a subthermal protoplanet promptly reach its surface or accumulate in their own disk within the pressure-supported gas envelope. We investigate this with a global three-dimensional non-ideal magnetohydrodynamic simulation of a wind-launching disk hosting a three-Earth-mass (subthermal) protoplanet at 10 au, following gas and dust from the circumstellar disk into the Hill sphere, including dust feedback. We find that centimeter-sized pebbles form a thin, prograde circumplanetary disk (pebble CPD), even though the planet opens no deep gap and its gas envelope remains approximately spherical. The local pebble-to-gas density ratio rises up to 10⁴ times its initial value, making the CPD dust-dominated, with an average pebble-to-gas mass ratio of order 10 or more. Radial force profiles and small mean radial velocities show that the CPD is primarily rotationally supported in the inner disk, with gas drag contributing farther out. Horizontal transport and vertical settling first build the reservoir. After slower accumulation and intermittent losses, growth resumes with enhanced vertical feeding, consistent with gas-advection-assisted delivery. The pebble mass reaches approximately 4×10⁻²\\,M_⊕ in approximately 10³ yr. Dust feedback may sustain the disk by bringing the gas into near-corotation with the pebbles, slowing their angular-momentum loss through aerodynamic drag. This reservoir adds an intermediate stage between pebble capture and delivery to the protoplanet and could supply material for early satellite formation.",
+      "authors": [
+        "Chun-Yen Hsu",
+        "Zhi-Yun Li",
+        "Xiao Hu",
+        "Yisheng Tu",
+        "Min-Kai Lin"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "pdf_link": "https://arxiv.org/pdf/2611.41620v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.41620v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 18,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.41620v1/2611.41620v1/Figures/Fig1_HR.png"
+    },
+    {
+      "id": "2611.39183v1",
+      "title": "Dynamics of three-planet zeroth-order resonances with tides. Shaping the architecture of close-in multiplanetary systems",
+      "abstract": "Two-planet mean-motion resonances (2PR), where the period ratios between planets are close to main rational numbers, are natural outcomes in simulations of the formation of exoplanetary systems. However, observed pairs are rarely inside 2PR, and different physical processes, such as tidal evolution or post-disk instabilities, can be responsible for this distance. Since these processes affect three-planet resonances (3PR) differently than 2PR, a model of 3PR can be used to distinguish between these scenarios. In this study, we derived a zero-parameter one-degree-of-freedom pendulum-like analytical model of three-planet zeroth-order resonances (3P0R), with and without planetary tides. We checked the validity of the conservative model using a stability map built with the new software Aptidal, and we ran numerical integrations to verify the dissipative model. We showed analytically that 3P0R are always unstable to tides. Numerically, we showed that planets in chains of 2PR undergoing tidal dissipation typically exit these 2PR while following 3P0R, then exit the 3P0R, before possibly getting captured in three-planet first-order resonance (3P1R) while staying close to 3P0R. Triplets can be observed at any stage of this evolution, depending on the system's age and the tidal strength. We recovered the 3P0R state of known observed resonant chains, validated previous candidates, and found a new one. We used our model to classify the whole observed population. We found a statistically significant excess of tidally affected triplets in 3P0R, consistent with a small fraction of the close-in systems forming in chains of 2PR and then tidally evolving without large-scale instabilities, although this is probably not a major mechanism of evolution.",
+      "authors": [
+        "Jérémy Couturier",
+        "Adrien Leleu",
+        "Jean-Baptiste Delisle"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-11-29",
+      "updated": "2026-11-29",
+      "pdf_link": "https://arxiv.org/pdf/2611.39183v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.39183v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 18,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.39183v1/2611.39183v1/img/Period_ratio_3P0R.png"
+    },
+    {
+      "id": "2611.38493v1",
+      "title": "Superionic Helium in Mg2SiO4He2 at Ultrahigh Pressure: Implicationsfor Delayed Cooling of HotJupiters",
+      "abstract": "The radius inflation of hot Jupiters remains a long-standing puzzle. Existing explanations invoke physical heating or delayed cooling through enhanced atmospheric opacity or inhibited convection, yet the possible role of reactions between volatiles and silicates under extreme conditions has received little attention. Here we predict a previously unknown compound, Mg2SiO4He2, that becomes thermodynamically stable above 577 GPa, exhibits superionic helium diffusion at high temperature, and has thermal conductivity approximately one-quarter that of Mg2SiO4. Its formation at hotJupiter core-mantle boundaries sequesters helium into the silicate, creating a compositionally stratified, insulating thermal boundary layer that delays planetary cooling, a chemical mechanism complementing existing models of radius inflation. Our results provide new constraints on the chemical environment and thermal evolution of giant exoplanetary interiors.",
+      "authors": [
+        "Wenxuan Chen",
+        "Shumin Guo",
+        "Chengda Li",
+        "Yingze Wang",
+        "Jialiang Cai",
+        "Guiyan Dong",
+        "Yangfan Gao",
+        "Jing Guo",
+        "Simon A. T. Redfern",
+        "Defang Duan"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "cond-mat.mtrl-sci",
+        "physics.geo-ph"
+      ],
+      "published": "2026-11-28",
+      "updated": "2026-11-28",
+      "pdf_link": "https://arxiv.org/pdf/2611.38493v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.38493v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 14,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://images.unsplash.com/photo-1614732414444-096e5f1122d5?w=800&q=80"
+    },
+    {
+      "id": "2611.39439v1",
+      "title": "Magnetospheres, Habitability and the Radio Sky: A Kinetic Radiometric Bode's Law Forecast for Giant Exoplanets",
+      "abstract": "The habitability of exoplanets and their long-term atmospheric retention can be influenced by the host stellar wind. Electron-cyclotron radio emission generated by magnetosphere--stellar wind coupling represents one of the few direct observational diagnostics of such interactions. Nevertheless, no confirmed radio detection of an exoplanet has been reported to date. In this work, we apply the kinetic Radiometric Bode's Law to giant exoplanets to predict their characteristic frequencies νₚ and flux densities S_ν, with comparisons against the terrestrial ionospheric cutoff and the capabilities of existing and planned radio arrays. The predicted frequency distribution depends strongly on the adopted rotation prescription. Under the fiducial model, which assumes tidal locking for close-in planets, 80.1\\% of the sample has characteristic emission frequencies below 10 MHz. This fraction decreases to 52.7\\% when all planets are assigned Jupiter's rotation rate. These results motivate complementary ground- and space-based low-frequency searches, while showing that the relative importance of the sub-ionospheric window remains model dependent. Targets with high νₚ are potential priorities for deep LOFAR/SKA-class campaigns, but ranking also depends on predicted flux, distance, beaming, stellar contamination, and facility sensitivity. Characterizing this exoplanet radio landscape is a necessary step toward assessing whether magnetospheric detections can place constraints on planetary habitability.",
+      "authors": [
+        "Bi-Xuan Zhao",
+        "Hui Zhang",
+        "Xiao-Long Yang",
+        "Quan Guo"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-11-29",
+      "updated": "2026-11-29",
+      "pdf_link": "https://arxiv.org/pdf/2611.39439v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.39439v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 12,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.39439v1/2611.39439v1/figures/rbl_detectability.png"
+    },
+    {
+      "id": "2611.40217v1",
+      "title": "CLS-Gaia. I. Expected Results from a Joint Analysis of Time Series Radial Velocities from the California Legacy Survey and Astrometry from Gaia-DR4",
+      "abstract": "Most of the known giant planets orbiting within 30 au of their host stars were discovered by Doppler surveys. The California Legacy Survey (CLS) is a benchmark planet survey, given its large sample size (719 nearby bright stars with 178 detected planets), long observational baseline ( 20 years), and relatively high precision ( 2 m/s). Radial velocities (RVs) measure many orbital quantities precisely but are insensitive to orbital inclination (iorb) and place only lower limits on planet masses (m sin iorb). These shortcomings can be overcome by combining the CLS RVs with time-series astrometry from the fourth data release (DR4) of the Gaia mission. In this paper, we describe a methodology for simultaneously fitting astrometry and RVs and forecast the measurement of full 3D orbits for 80 known giant planets from CLS, double the expected yield of an astrometry-only search for those stars, with masses and orbital inclinations measured to 10 percent precision. The sample is especially valuable because the planets are well-studied, independently verified, and their masses extend below a Jupiter mass, whereas most Gaia discoveries will be super-Jupiters and brown dwarfs. Among the most interesting planetary systems in CLS are those with two or more giant planets. We forecast that 16 of these multi-giant systems will have measurable planet-planet mutual inclinations, while an astrometry-only analysis would yield no such measurements for the CLS stars. The simulated data are sufficient to distinguish between plausible mutual inclination distributions, including coplanar like Jupiter and Saturn, a broad range of mutual inclinations, and an aligned-isotropic mixture.",
+      "authors": [
+        "Luke B. Handley",
+        "Andrew W. Howard",
+        "Aniket Sanghi",
+        "Dimitri Mawet"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "pdf_link": "https://arxiv.org/pdf/2611.40217v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.40217v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 6,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.40217v1/2611.40217v1/cls_stars_vs_gaia.png"
+    },
+    {
+      "id": "2611.39697v1",
+      "title": "Stellar physics at the core of modern astrophysics",
+      "abstract": "Stellar physics provides an essential foundation for interpreting a wide range of astrophysical phenomena. In recent years, observational and theoretical advances have highlighted the central role of stellar physics at the interface with other fields, such as the study of exoplanets, galactic archaeology, stellar populations, and large-scale surveys like the Gaia and PLATO missions. In this article, I provide an overview of these interfaces, focusing on recent developments and examples of research conducted in France. The goal is to illustrate how modern stellar physics contributes to an integrated understanding of stars, planets, and the Milky Way, as well as to highlight some current challenges and future prospects.",
+      "authors": [
+        "Orlagh L. Creevey"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "published": "2026-11-29",
+      "updated": "2026-11-29",
+      "pdf_link": "https://arxiv.org/pdf/2611.39697v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.39697v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.39697v1/2611.39697v1/Creevey_S00_fig1.png"
+    },
+    {
+      "id": "2611.40213v1",
+      "title": "Love Is in The Air: CARMENES meets Gaia DR3 and its babies. Confirmation of five Gaia DR3 substellar candidates with CARMENES",
+      "abstract": "The fourth Gaia data release (DR4) is expected to contain thousands of extrasolar and substellar candidate signals. Given the properties of the astrometric technique, these signals will cover orbital periods from hundreds to few thousand days. Confirming their masses and nature, as well as characterizing their properties and completing the architecture of those systems relies on ground-based radial velocity efforts. In preparation for Gaia DR4, we aim at evaluating the observational radial velocity effort required to confirm and improve the precision on the astrometric mass and orbital elements (including the eccentricity and argument of the periastron) and to look for additional inner lower-mass planetary or substellar companions in six Gaia DR3 substellar companion candidates in temperate orbits (100-1000 days). We use the CARMENES instrument to carry out a radial-velocity follow-up over a one-year time span using a simple long-term cadence of around 15-20 days. We confirm the substellar nature of five out of six candidates, discarding the sixth as an astrophysical false positive in the form of a near-equal brightness binary star. Four of them lay in the brown-dwarf desert, with masses spanning between msini= 13 MJuₚ to msini= 55 MJuₚ. In one case we also identify a potential inner companion. Our observations show the clear benefit and need of radial velocity follow-up of astrometry-discovered candidates found in Gaia DR3 and more broadly those that will come with DR4, with particular emphasis on planetary signals, even more subject to false positives and worse parameter precision than the substellar objects studied in this work.",
+      "authors": [
+        "Emma Esparza-Borges",
+        "Jorge Lillo-Box",
+        "Johannes Sahlmann",
+        "Sergio Turrado",
+        "Elisa Delgado-Mena",
+        "Paulo A. Miles-Páez",
+        "Olga Balsalobre-Ruza",
+        "Carlos Cifuentes",
+        "Adrien Masson",
+        "Ignacio Mendigutía",
+        "Isabel Rebollido",
+        "Giulia Roccetti",
+        "Carmen Haukes"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "pdf_link": "https://arxiv.org/pdf/2611.40213v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.40213v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.40213v1/2611.40213v1/CCFs_plot.png"
+    },
+    {
+      "id": "2611.41459v1",
+      "title": "Kinematics of terrestrial zone CO gas in the HD 131488 debris disk from CRIRES+",
+      "abstract": "We present CRIRES+ M4368 observations of HD 131488, which hosts one of the most CO-rich debris disks. With these observations, we detect and spectrally resolve more than 10 fluorescently excited fundamental ro-vibrational CO emission lines from the HD 131488 circumstellar disk. We find that this CO is warm, with a rotational temperature of 200-300 K. We extract a spectro-astrometric signal from the CO emission and model it together with the CO line profiles to determine the inner radial extent of the warm CO. This kinematic modeling suggests an inner radius for the emitting fluoresced CO of 3.5±0.3 au. We explore potential origins for this warm CO and model the radial evolution of the CO in this system under the assumption that the gas is of secondary origin. We find, with caveats, that the inner gas probed by CRIRES+ could be the result of viscous spreading of CO released in the outer planetesimal belt as long as the gas viscosity corresponds to α>10⁻⁴. These radial evolution models predict that the CO will spread inward to the central star, but our CRIRES+ observations do not show evidence for gas interior to 3 au. We discuss potential explanations for this discrepancy such as unseen planets accreting the gas and creating a cavity in the disk. We alternatively discuss a primordial origin for the gas in this system where the inner CO depleted region (<3.5 au) may be due to the dispersal of the primordial gas.",
+      "authors": [
+        "Kadin Worthen",
+        "Christine H. Chen",
+        "Cicero X. Lu",
+        "Kevin D. Smith",
+        "Joan R. Najita",
+        "Luca Matrà",
+        "Sean D. Brittain",
+        "Isabel Rebollido",
+        "A. Meredith Hughes",
+        "Chia-Ying Chung",
+        "Aki Roberge"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "pdf_link": "https://arxiv.org/pdf/2611.41459v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2611.41459v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2611.41459v1/2611.41459v1/Spectro_astro_reduc.png"
+    }
+  ]
+}
