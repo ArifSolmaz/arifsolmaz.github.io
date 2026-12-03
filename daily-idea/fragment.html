@@ -1,48 +1,52 @@
 <section class="exo-daily" aria-label="Exoplanet idea of the day">
   <header class="exo-daily__head">
     <span class="exo-daily__eyebrow">Exoplanet idea of the day</span>
-    <time class="exo-daily__date" datetime="2026-12-02">2026-12-02</time>
+    <time class="exo-daily__date" datetime="2026-12-03">2026-12-03</time>
   </header>
-  <h2 class="exo-daily__title">Mapping the Tidal Graveyard: A Frequency-Resolved Census of Orbital Decay Signatures Across the TESS Extended Mission</h2>
+  <h2 class="exo-daily__title">Exoplanet Obliquity Census via Phase-Curve Asymmetry Systematics in TESS Full-Frame Images</h2>
   <div class="exo-daily__premise">
-    <p>We know hot Jupiters are spiraling into their host stars — the poster children being WASP-12 b and Kepler-1658 b, whose orbital periods are measurably shrinking in real time. But the <em>population-level statistics</em> of orbital decay remain remarkably thin. Recent work on 188 hot Jupiters has shown that the stellar tidal quality factor Q'★ climbs sharply with forcing frequency (from ~10⁵ to ~10⁷ across a factor-of-four frequency range), which implies that the efficiency of tidal dissipation is not a single number but a steep function of the planet's orbital frequency relative to the star's spin. Most studies still treat Q'★ as a constant. This project would build a homogeneous transit-timing catalog from all available TESS sectors (now spanning 6+ years of baseline for many fields) and combine it with archival Kepler/K2 data to construct a <em>frequency-resolved tidal dissipation map</em> of the short-period giant planet population.</p>
+    <p>A planet's obliquity (the tilt of its spin axis relative to its orbital axis) profoundly affects its climate and atmospheric circulation, but measuring exoplanet obliquity is extraordinarily difficult. For tidally locked hot Jupiters, obliquity is assumed to be zero — but for warm Jupiters and sub-Neptunes at wider separations, obliquity could be significant and is essentially unconstrained observationally.</p>
+<p>Here is the underexplored angle: a planet with nonzero obliquity will have a <strong>seasonally modulated</strong> thermal phase curve. Over the course of its orbit, the substellar point drifts in latitude, changing the planet's disk-integrated thermal emission in a way that breaks the symmetry of the standard (zero-obliquity) phase curve. For eccentric warm Jupiters observed over multiple orbits by TESS, the <strong>orbit-to-orbit variability in phase curve shape</strong> — specifically, the amplitude and phase offset of the thermal peak — encodes obliquity information.</p>
   </div>
   <details class="exo-daily__more">
     <summary>Read the full proposal</summary>
     <div class="exo-daily__full">
       <h3>Scientific Premise</h3>
-<p>We know hot Jupiters are spiraling into their host stars — the poster children being WASP-12 b and Kepler-1658 b, whose orbital periods are measurably shrinking in real time. But the <em>population-level statistics</em> of orbital decay remain remarkably thin. Recent work on 188 hot Jupiters has shown that the stellar tidal quality factor Q'★ climbs sharply with forcing frequency (from ~10⁵ to ~10⁷ across a factor-of-four frequency range), which implies that the efficiency of tidal dissipation is not a single number but a steep function of the planet's orbital frequency relative to the star's spin. Most studies still treat Q'★ as a constant. This project would build a homogeneous transit-timing catalog from all available TESS sectors (now spanning 6+ years of baseline for many fields) and combine it with archival Kepler/K2 data to construct a <em>frequency-resolved tidal dissipation map</em> of the short-period giant planet population.</p>
+<p>A planet's obliquity (the tilt of its spin axis relative to its orbital axis) profoundly affects its climate and atmospheric circulation, but measuring exoplanet obliquity is extraordinarily difficult. For tidally locked hot Jupiters, obliquity is assumed to be zero — but for warm Jupiters and sub-Neptunes at wider separations, obliquity could be significant and is essentially unconstrained observationally.</p>
+<p>Here is the underexplored angle: a planet with nonzero obliquity will have a <strong>seasonally modulated</strong> thermal phase curve. Over the course of its orbit, the substellar point drifts in latitude, changing the planet's disk-integrated thermal emission in a way that breaks the symmetry of the standard (zero-obliquity) phase curve. For eccentric warm Jupiters observed over multiple orbits by TESS, the <strong>orbit-to-orbit variability in phase curve shape</strong> — specifically, the amplitude and phase offset of the thermal peak — encodes obliquity information.</p>
 <h3>Target Datasets</h3>
 <ul>
-<li>TESS full-frame images and 2-minute cadence light curves (all sectors through Extended Mission 2)</li>
-<li>Kepler and K2 long- and short-cadence photometry (MAST archive)</li>
-<li>Published radial velocity masses from the NASA Exoplanet Archive</li>
-<li>Gaia DR3 stellar parameters and ages</li>
+<li><strong>TESS Full-Frame Images (FFIs)</strong> at 200-second cadence (from Extended Mission onward) for bright (T &lt; 10 mag) warm Jupiters with periods 5–30 days observed across multiple TESS sectors spanning different orbital epochs</li>
+<li>Prime targets: HAT-P-17b, HAT-P-11b, Kepler-419b (if in TESS CVZ), TOI-4600b, and eccentric warm Jupiters from the TESS Objects of Interest catalog</li>
+<li><strong>Spitzer 4.5 µm archival phase curves</strong> for cross-validation on the few systems with Spitzer full-orbit observations</li>
+<li><strong>JWST Cycle 1–4 phase curve programs</strong> (publicly available) for high-SNR benchmarking</li>
 </ul>
 <h3>Novelty</h3>
-<p>While individual orbital-decay detections exist, no study has systematically measured (or placed upper limits on) period derivatives for the full short-period giant population using a uniform pipeline, then decomposed the resulting Q'★ distribution as a function of tidal forcing frequency, stellar structure (convective envelope depth), and system age. The frequency dependence itself is a direct probe of dissipation physics — distinguishing equilibrium tide theory from dynamical (inertial wave) models — but it has only been studied statistically, not via direct Pdot measurements across the population.</p>
+<p>Phase curve analysis is a mature field, but it has focused almost exclusively on <strong>tidally locked hot Jupiters assumed to have zero obliquity</strong>. The idea of using <strong>multi-epoch phase curve comparisons</strong> to detect obliquity-driven seasonal variability in warm Jupiters is distinct from standard phase curve work. A few theoretical papers (e.g., Rauscher 2017, Ohno &amp; Zhang 2019) have modeled oblique phase curves, but observational searches using TESS's growing multi-year baseline to look for <strong>epoch-dependent phase curve shape changes</strong> as a systematic obliquity signal have not been conducted. This is partly because individual TESS phase curves of warm Jupiters are low-SNR — the key methodological innovation is to treat the problem statistically across a population, looking for excess variance in phase curve parameters relative to the null (zero-obliquity) expectation.</p>
 <h3>Concrete Workflow</h3>
 <ol>
-<li>Build a uniform transit-timing pipeline (e.g., using <code>batman</code> + nested sampling) applied to every confirmed hot Jupiter with P &lt; 3.5 days observed by both TESS and Kepler/K2.</li>
-<li>Measure mid-transit times with per-epoch uncertainties; fit linear and quadratic ephemerides.</li>
-<li>For systems with a significant quadratic term (Pdot), derive Q'★. For non-detections, compute 2σ upper limits on |Pdot|.</li>
-<li>Bin results by tidal forcing frequency (≈ 2/P_orb − 2/P_rot), stellar T_eff (proxy for convective envelope depth), and gyrochronological age.</li>
-<li>Compare the observed Q'★(f) relation to predictions from equilibrium-tide and inertial-wave dissipation models.</li>
+<li>Select all confirmed planets with 5 &lt; P &lt; 30 days, host star T_mag &lt; 10, and TESS observations spanning ≥3 distinct sectors (ideally non-consecutive, to sample different seasonal phases).</li>
+<li>Extract systematics-corrected photometry from TESS FFIs using established pipelines (eleanor, SPOC, or custom PSF photometry), carefully detrending stellar variability and instrumental systematics.</li>
+<li>For each planet and each sector, fit a standard sinusoidal phase curve model (with secondary eclipse, ellipsoidal variation, and Doppler boosting components) and record the best-fit thermal amplitude A_therm and phase offset φ.</li>
+<li>For the zero-obliquity null hypothesis, A_therm and φ should be constant across epochs (modulo noise). Compute the reduced chi-squared of the multi-epoch parameter set against constancy.</li>
+<li>For systems showing significant epoch-to-epoch scatter in (A_therm, φ) beyond the photometric noise floor, fit an oblique-planet seasonal model parameterized by obliquity ε and precession rate, and compare against the constant model via Bayesian evidence.</li>
+<li>Stack the population-level results: even if no individual detection is significant, a systematic excess of phase curve variability in warm Jupiters (relative to control hot Jupiters expected to have ε ≈ 0) would constitute a statistical detection of nonzero obliquities in the population.</li>
 </ol>
 <h3>Expected Signal / Observable</h3>
-<p>A measurable period shift of ~1–50 ms over a 10-year Kepler-to-TESS baseline for systems with Q'★ ≲ 10⁶. Even non-detections constrain Q'★ &gt; 10⁷ and are informative. The key deliverable is a Q'★-vs-frequency diagram with actual measurements (not just population inference).</p>
+<p>For a warm Jupiter with obliquity ~30° and a dayside temperature contrast of ~500 K, the seasonal modulation of the thermal phase curve amplitude is expected to be ~10–20% of the mean amplitude. For a bright host (T_mag ~ 8), TESS phase curve amplitudes for warm Jupiters are typically ~50–200 ppm, so the seasonal signal would be ~5–40 ppm — challenging but potentially detectable when stacking multiple sectors. The population-level test (excess variance) is more powerful than individual detections and could reveal obliquity as a class property of warm Jupiters even if no single system yields a confident measurement.</p>
 <h3>Possible False Positives</h3>
 <ul>
-<li>Apsidal precession in mildly eccentric orbits mimics a quadratic TTV. Mitigation: fit for eccentricity using secondary-eclipse timing or radial velocities.</li>
-<li>Rømer delay from a long-period companion produces a parabolic TTV. Mitigation: include a cubic term and check for radial-velocity trends.</li>
-<li>Stellar activity–induced transit-time shifts at the ~10 s level. Mitigation: model starspot crossing events; compare results across wavelengths if multi-band data exist.</li>
+<li><strong>Stellar variability</strong> (spots, faculae) evolving between sectors can change the apparent phase curve shape. Mitigation: model stellar variability independently using out-of-phase-curve portions of the light curve; compare against a control sample of planet-free stars with similar variability properties.</li>
+<li><strong>Instrumental systematics</strong> varying between TESS sectors (different camera, CCD position). Mitigation: use injection-recovery tests on nearby comparison stars to quantify sector-dependent systematic floors.</li>
+<li><strong>Weather/cloud variability</strong> on the planet could produce epoch-to-epoch phase curve changes unrelated to obliquity. Mitigation: this is actually scientifically interesting in its own right, but can be distinguished from obliquity by its expected timescale (stochastic vs. periodic with the precession period).</li>
+<li><strong>Eccentricity effects</strong> in systems with poorly constrained orbits. Mitigation: use RV-constrained eccentricities and include eccentric phase curve models.</li>
 </ul>
-<h3>Why It Matters</h3>
-<p>This would provide the first direct, frequency-resolved measurement of tidal dissipation in planet-hosting stars — a fundamental input for predicting the fate of close-in planets, understanding angular momentum evolution, and calibrating tidal theory for binary stars and compact objects alike.</p>
+<h3>Why It Could Matter</h3>
+<p>Obliquity is a fundamental but almost completely unconstrained property of exoplanets. It directly affects habitability (Earth's 23.4° obliquity is crucial for moderate seasons), atmospheric dynamics, and tidal evolution. A first population-level constraint — even a statistical upper limit — on warm Jupiter obliquities would test tidal evolution theories (which predict rapid obliquity damping for close-in planets but allow nonzero obliquities for wider orbits) and inform GCM modeling of exoplanet climates. It would also pioneer a technique extensible to PLATO-era photometry, where the precision will be much higher.</p>
     </div>
   </details>
   <footer class="exo-daily__foot">
-    <span class="exo-daily__meta">Source brief: 2026-03-10</span>
+    <span class="exo-daily__meta">Source brief: 2026-04-29</span>
     <span class="exo-daily__meta">Rotates daily &middot; 66 ideas in the pool</span>
   </footer>
 </section>
