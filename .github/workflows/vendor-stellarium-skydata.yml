@@ -52,6 +52,11 @@ jobs:
 
           rm -rf site/assets/stellarium/planet-previews
           mkdir -p site/assets/stellarium/planet-previews
+          cp "desktop-stellarium/textures/mercury.png" "site/assets/stellarium/planet-previews/mercury.png"
+          cp "desktop-stellarium/textures/venus.png" "site/assets/stellarium/planet-previews/venus.png"
+          test -s site/assets/stellarium/planet-previews/mercury.png
+          test -s site/assets/stellarium/planet-previews/venus.png
+
           for planet in mars jupiter saturn uranus neptune; do
             cp "desktop-stellarium/textures/obs_${planet}.jpg" "site/assets/stellarium/planet-previews/obs_${planet}.jpg"
             test -s "site/assets/stellarium/planet-previews/obs_${planet}.jpg"
