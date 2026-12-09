@@ -13,7 +13,7 @@
   const close = document.getElementById('sky-close');
   const locationButton = document.getElementById('sky-location');
 
-  const ASSET_VERSION = '20261209-0524';
+  const ASSET_VERSION = '20261209-0526';
   const LOCAL_DATA = '/assets/stellarium/skydata/';
   const UPSTREAM_DATA = 'https://raw.githubusercontent.com/Stellarium/stellarium-web-engine/master/apps/test-skydata/';
   const LOCAL_SKY_CULTURE = LOCAL_DATA + 'skycultures/western';
@@ -30,11 +30,11 @@
   let timeRate = 0.1;
   let selectedObjectName = null;
   const PLANET_PREVIEWS = {
-    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-0524',
-    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-0524',
-    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-0524',
-    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-0524',
-    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-0524'
+    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-0526',
+    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-0526',
+    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-0526',
+    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-0526',
+    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-0526'
   };
 
   function setStatus(message){
@@ -235,6 +235,7 @@
       }else if(typeof engine.core.on_zoom === 'function'){
         engine.core.on_zoom(factor,canvas.clientWidth/2,canvas.clientHeight/2);
       }
+      requestAnimationFrame(updatePlanetPreview);
     }catch(err){}
   }
 
@@ -449,6 +450,10 @@
       }
     });
   }
+
+  canvas.addEventListener('wheel',()=>requestAnimationFrame(updatePlanetPreview),{passive:true});
+  canvas.addEventListener('pointerup',()=>requestAnimationFrame(updatePlanetPreview));
+  canvas.addEventListener('touchend',()=>requestAnimationFrame(updatePlanetPreview),{passive:true});
 
   const brightness=document.getElementById('sky-brightness');
   brightness.addEventListener('input',()=>{
