@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Lightweight structural checks for the primary public site."""
+from html.parser import HTMLParser
+from pathlib import Path
+import json
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+CORE = [
+    ROOT / "index.html",
+    ROOT / "lab" / "index.html",
+    ROOT / "publications" / "index.html",
+    ROOT / "students" / "index.html",
+    ROOT / "blog" / "index.html",
+    ROOT / "blog" / "yasamayi-ne-zamana-erteliyoruz" / "index.html",
+]
+REQUIRED_ASSETS = [
+    ROOT / "assets" / "site.css",
+    ROOT / "assets" / "site.js",
+    ROOT / "assets" / "sky.js",
+    ROOT / "assets" / "images" / "milky-way-hero.jpg",
+    ROOT / "lab" / "assets" / "spot-crossing.png",
+]
+
+class Inspector(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.title = []
+        self.in_title = False
+        self.meta = {}
+        self.canonical = None
+        self.ids = set()
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "title":
+            self.in_title = True
+        if tag == "meta":
+            key = a.get("name") or a.get("property")
+            if key:
+                self.meta[key] = a.get("content", "")
+        if tag == "link" and a.get("rel") == "canonical":
+            self.canonical = a.get("href")
+        if "id" in a:
+            self.ids.add(a["id"])
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
+    def handle_data(self, data):
+        if self.in_title:
+            self.title.append(data)
+
+errors = []
+for asset in REQUIRED_ASSETS:
+    if not asset.exists() or asset.stat().st_size == 0:
+        errors.append(f"missing asset: {asset.relative_to(ROOT)}")
+
+for path in CORE:
+    if not path.exists():
+        errors.append(f"missing page: {path.relative_to(ROOT)}")
+        continue
+    html = path.read_text(encoding="utf-8")
+    p = Inspector()
+    p.feed(html)
+    title = "".join(p.title).strip()
+    if not title:
+        errors.append(f"{path.relative_to(ROOT)}: missing <title>")
+    if not p.meta.get("description"):
+        errors.append(f"{path.relative_to(ROOT)}: missing meta description")
+    if not p.canonical:
+        errors.append(f"{path.relative_to(ROOT)}: missing canonical URL")
+    if "<html" not in html.lower() or "</html>" not in html.lower():
+        errors.append(f"{path.relative_to(ROOT)}: incomplete HTML document")
+    for target in re.findall(r'href="#([^"]+)"', html):
+        if target not in p.ids:
+            errors.append(f"{path.relative_to(ROOT)}: unresolved fragment #{target}")
+
+home = (ROOT / "index.html").read_text(encoding="utf-8")
+if "stellarium-web-engine.js" in home:
+    errors.append("index.html: Stellarium engine should be loaded only from assets/sky.js")
+sky = (ROOT / "assets" / "sky.js").read_text(encoding="utf-8")
+if "data-sky-launch" not in sky or "stellarium-web-engine.js" not in sky:
+    errors.append("assets/sky.js: lazy sky bootstrap is incomplete")
+
+try:
+    posts = json.loads((ROOT / "blog" / "posts.json").read_text(encoding="utf-8"))
+    if not isinstance(posts, list):
+        errors.append("blog/posts.json: expected a list")
+except Exception as exc:
+    errors.append(f"blog/posts.json: invalid JSON ({exc})")
+
+if errors:
+    print("Site QA failed:")
+    for error in errors:
+        print(" -", error)
+    sys.exit(1)
+
+print(f"Site QA passed: {len(CORE)} core pages and {len(REQUIRED_ASSETS)} required assets checked.")
