@@ -182,13 +182,20 @@
       <dl id="sky-info-data"></dl>
     </aside>
     <div class="sky-bottom" aria-label="Sky controls">
-      <button class="sky-control" id="sky-zoom-in" type="button" aria-label="Zoom in">＋</button>
-      <button class="sky-control" id="sky-zoom-out" type="button" aria-label="Zoom out">－</button>
-      <button class="sky-control" id="sky-reset" type="button">Reset</button>
-      <button class="sky-control" id="sky-atmosphere" type="button" aria-pressed="true">Atmosphere on</button>
-      <button class="sky-control" id="sky-constellations" type="button" aria-pressed="false">Constellations off</button>
-      <button class="sky-control" id="sky-location" type="button">Use my location</button>
-      <label class="sky-control" for="sky-brightness">Brightness <input id="sky-brightness" type="range" min="55" max="125" value="100" step="1"></label>
+      <div class="sky-control-group sky-control-group--view" aria-label="View controls">
+        <button class="sky-control sky-control--icon" id="sky-zoom-in" type="button" aria-label="Zoom in">＋</button>
+        <button class="sky-control sky-control--icon" id="sky-zoom-out" type="button" aria-label="Zoom out">－</button>
+        <button class="sky-control" id="sky-reset" type="button">Reset</button>
+      </div>
+      <div class="sky-control-group sky-control-group--sky" aria-label="Sky display controls">
+        <button class="sky-control" id="sky-atmosphere" type="button" aria-pressed="true">Atmosphere on</button>
+        <button class="sky-control" id="sky-constellations" type="button" aria-pressed="false">Constellations off</button>
+        <button class="sky-control" id="sky-location" type="button">Use my location</button>
+      </div>
+      <label class="sky-brightness-control" for="sky-brightness">
+        <span>Brightness</span>
+        <input id="sky-brightness" type="range" min="55" max="125" value="100" step="1" aria-label="Sky brightness">
+      </label>
     </div>
   </div>
 </div>
