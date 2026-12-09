@@ -149,6 +149,12 @@ try:
 except Exception as exc:
     errors.append(f"blog/posts.json: invalid JSON ({exc})")
 
+engine_workflow = (ROOT / ".github" / "workflows" / "build-stellarium-engine.yml").read_text(encoding="utf-8")
+if ".clientX - rect.left" not in engine_workflow or ".clientY - rect.top" not in engine_workflow:
+    errors.append("build-stellarium-engine.yml: mobile touch source patch is missing")
+if "core_get_obj_at(gest->pos[0], gest->pos[1], 24)" not in engine_workflow:
+    errors.append("build-stellarium-engine.yml: mobile tap selection tolerance patch is missing")
+
 if errors:
     print("Site QA failed:")
     for error in errors:
@@ -156,9 +162,3 @@ if errors:
     sys.exit(1)
 
 print(f"Site QA passed: {len(CORE)} core pages and {len(REQUIRED_ASSETS)} required assets checked.")
-
-engine_workflow = (ROOT / ".github" / "workflows" / "build-stellarium-engine.yml").read_text(encoding="utf-8")
-if ".clientX - rect.left" not in engine_workflow or ".clientY - rect.top" not in engine_workflow:
-    errors.append("build-stellarium-engine.yml: mobile touch source patch is missing")
-if "core_get_obj_at(gest->pos[0], gest->pos[1], 24)" not in engine_workflow:
-    errors.append("build-stellarium-engine.yml: mobile tap selection tolerance patch is missing")
