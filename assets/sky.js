@@ -13,7 +13,7 @@
   const close = document.getElementById('sky-close');
   const locationButton = document.getElementById('sky-location');
 
-  const ASSET_VERSION = '20261209-0526';
+  const ASSET_VERSION = '20261209-0538';
   const LOCAL_DATA = '/assets/stellarium/skydata/';
   const UPSTREAM_DATA = 'https://raw.githubusercontent.com/Stellarium/stellarium-web-engine/master/apps/test-skydata/';
   const LOCAL_SKY_CULTURE = LOCAL_DATA + 'skycultures/western';
@@ -29,12 +29,17 @@
   let clockFrame = 0;
   let timeRate = 0.1;
   let selectedObjectName = null;
+  let selectedObject = null;
+  let lastStandardWheelAt = 0;
+  let gestureScale = 1;
   const PLANET_PREVIEWS = {
-    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-0526',
-    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-0526',
-    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-0526',
-    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-0526',
-    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-0526'
+    Mercury:'/assets/stellarium/planet-previews/mercury.png?v=20261209-0538',
+    Venus:'/assets/stellarium/planet-previews/venus.png?v=20261209-0538',
+    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-0538',
+    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-0538',
+    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-0538',
+    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-0538',
+    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-0538'
   };
 
   function setStatus(message){
@@ -67,6 +72,7 @@
 
   function hidePlanetPreview(){
     selectedObjectName = null;
+    selectedObject = null;
     if(planetPreview){
       planetPreview.hidden = true;
       planetPreview.removeAttribute('src');
@@ -84,19 +90,53 @@
     let fovDeg = Infinity;
     try{ fovDeg = Number(engine.core.fov) * 180 / Math.PI; }catch(err){}
 
-    if(!src || !Number.isFinite(fovDeg) || fovDeg > 2.2){
+    if(!src || !Number.isFinite(fovDeg) || fovDeg > 5){
       planetPreview.hidden = true;
       return;
     }
+
+    const isSurfaceMap = selectedObjectName === 'Mercury' || selectedObjectName === 'Venus';
+    planetPreview.classList.toggle('sky-planet-preview--disk',isSurfaceMap);
 
     if(!planetPreview.src || !planetPreview.src.includes(src.split('?')[0])){
       planetPreview.src = src;
       planetPreview.alt = selectedObjectName + ' close-up reference image';
     }
 
-    const zoomScale = Math.min(1.8, Math.max(.75, Math.sqrt(1.2 / Math.max(fovDeg,.08))));
-    planetPreview.style.width = Math.round(Math.min(window.innerWidth,window.innerHeight) * .27 * zoomScale) + 'px';
+    const zoomScale = Math.min(1.9, Math.max(.72, Math.sqrt(1.7 / Math.max(fovDeg,.08))));
+    planetPreview.style.width = Math.round(Math.min(window.innerWidth,window.innerHeight) * .25 * zoomScale) + 'px';
     planetPreview.hidden = false;
+  }
+
+  function lockOnObject(obj,{duration=.28} = {}){
+    if(!engine || !obj) return;
+    selectedObject = obj;
+    try{
+      if(typeof engine.pointAndLock === 'function'){
+        engine.pointAndLock(obj,duration);
+      }else{
+        engine.core.lock = obj;
+        if(typeof obj.update === 'function') obj.update();
+      }
+    }catch(err){
+      try{ engine.core.lock = obj; }catch(lockErr){}
+    }
+  }
+
+  function zoomAt(factor,x,y){
+    if(!engine || !Number.isFinite(factor) || factor <= 0) return;
+    const locked = selectedObject && engine.core.selection === selectedObject;
+    const zx = locked ? canvas.clientWidth/2 : x;
+    const zy = locked ? canvas.clientHeight/2 : y;
+    try{
+      if(typeof engine._core_on_zoom === 'function'){
+        engine._core_on_zoom(factor,zx,zy);
+      }else if(engine.core && typeof engine.core.on_zoom === 'function'){
+        engine.core.on_zoom(factor,zx,zy);
+      }
+      if(locked) lockOnObject(selectedObject,{duration:0});
+      requestAnimationFrame(updatePlanetPreview);
+    }catch(err){}
   }
 
   function hideOverlay(){
@@ -190,6 +230,8 @@
     let name = 'Celestial object';
     try{ name = obj.designations()[0].replace(/^NAME /,'') || name; }catch(err){}
     selectedObjectName = name;
+    selectedObject = obj;
+    lockOnObject(obj);
     updatePlanetPreview();
     infoTitle.textContent = name;
     infoData.replaceChildren();
@@ -228,15 +270,7 @@
   }
 
   function zoom(factor){
-    if(!engine) return;
-    try{
-      if(typeof engine._core_on_zoom === 'function'){
-        engine._core_on_zoom(factor,canvas.clientWidth/2,canvas.clientHeight/2);
-      }else if(typeof engine.core.on_zoom === 'function'){
-        engine.core.on_zoom(factor,canvas.clientWidth/2,canvas.clientHeight/2);
-      }
-      requestAnimationFrame(updatePlanetPreview);
-    }catch(err){}
+    zoomAt(factor,canvas.clientWidth/2,canvas.clientHeight/2);
   }
 
   async function baseIsUsable(base){
@@ -417,7 +451,14 @@
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!overlay.hidden)hideOverlay()});
   document.getElementById('sky-zoom-in').addEventListener('click',()=>zoom(1.3));
   document.getElementById('sky-zoom-out').addEventListener('click',()=>zoom(1/1.3));
-  document.getElementById('sky-reset').addEventListener('click',()=>{if(engine){try{engine.core.lock=null}catch(err){}} hidePlanetPreview();});
+  document.getElementById('sky-reset').addEventListener('click',()=>{
+    if(engine){
+      try{engine.core.lock=null}catch(err){}
+      try{engine.core.selection=null}catch(err){}
+    }
+    info.hidden = true;
+    hidePlanetPreview();
+  });
 
   document.getElementById('sky-atmosphere').addEventListener('click',e=>{
     if(!engine) return;
@@ -451,7 +492,53 @@
     });
   }
 
-  canvas.addEventListener('wheel',()=>requestAnimationFrame(updatePlanetPreview),{passive:true});
+  canvas.addEventListener('wheel',e=>{
+    if(!engine || overlay.hidden) return;
+    e.preventDefault();
+    lastStandardWheelAt = performance.now();
+
+    const rect = canvas.getBoundingClientRect();
+    const rawDelta = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * rect.height : e.deltaY;
+    const factor = Math.max(.72,Math.min(1.38,Math.exp(-rawDelta * .0026)));
+    if(Math.abs(rawDelta) > .01){
+      zoomAt(factor,e.clientX-rect.left,e.clientY-rect.top);
+    }
+  },{passive:false});
+
+  canvas.addEventListener('mousewheel',e=>{
+    if(performance.now()-lastStandardWheelAt < 50){
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }
+  },{passive:false,capture:true});
+
+  canvas.addEventListener('DOMMouseScroll',e=>{
+    if(performance.now()-lastStandardWheelAt < 50){
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }
+  },{passive:false,capture:true});
+
+  canvas.addEventListener('gesturestart',e=>{
+    if(!engine) return;
+    e.preventDefault();
+    gestureScale = Number(e.scale) || 1;
+  },{passive:false});
+
+  canvas.addEventListener('gesturechange',e=>{
+    if(!engine || overlay.hidden) return;
+    e.preventDefault();
+    const nextScale = Number(e.scale) || gestureScale;
+    const factor = Math.max(.75,Math.min(1.35,nextScale/gestureScale));
+    gestureScale = nextScale;
+    zoomAt(factor,canvas.clientWidth/2,canvas.clientHeight/2);
+  },{passive:false});
+
+  canvas.addEventListener('gestureend',()=>{
+    gestureScale = 1;
+    requestAnimationFrame(updatePlanetPreview);
+  },{passive:true});
+
   canvas.addEventListener('pointerup',()=>requestAnimationFrame(updatePlanetPreview));
   canvas.addEventListener('touchend',()=>requestAnimationFrame(updatePlanetPreview),{passive:true});
 
