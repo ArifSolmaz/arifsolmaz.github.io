@@ -148,6 +148,17 @@
       addField('Apparent magnitude',Number.isFinite(v)?v.toFixed(2):'Not available');
     }catch(err){}
     try{
+      const phase = obj.getInfo('phase');
+      if(Number.isFinite(phase)){
+        const illuminated = Math.max(0,Math.min(1,phase));
+        addField('Illuminated', (illuminated*100).toFixed(1)+'%');
+        if(name === 'Moon'){
+          if(illuminated < 0.03) addField('Phase note','New Moon — dark disk expected');
+          else if(illuminated > 0.97) addField('Phase note','Near Full Moon');
+        }
+      }
+    }catch(err){}
+    try{
       const obs = engine.core.observer;
       const cirs = engine.convertFrame(obs,'ICRF','CIRS',obj.getInfo('radec'));
       const radec = engine.c2s(cirs);
