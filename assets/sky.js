@@ -13,7 +13,7 @@
   const close = document.getElementById('sky-close');
   const locationButton = document.getElementById('sky-location');
 
-  const ASSET_VERSION = '20261209-0603';
+  const ASSET_VERSION = '20261209-2008';
   const LOCAL_DATA = '/assets/stellarium/skydata/';
   const UPSTREAM_DATA = 'https://raw.githubusercontent.com/Stellarium/stellarium-web-engine/master/apps/test-skydata/';
   const LOCAL_SKY_CULTURE = LOCAL_DATA + 'skycultures/western';
@@ -30,16 +30,14 @@
   let timeRate = 0.1;
   let selectedObjectName = null;
   let selectedObject = null;
-  let gestureScale = 1;
-  let gestureActive = false;
   const PLANET_PREVIEWS = {
-    Mercury:'/assets/stellarium/planet-previews/mercury.png?v=20261209-0603',
-    Venus:'/assets/stellarium/planet-previews/venus.png?v=20261209-0603',
-    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-0603',
-    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-0603',
-    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-0603',
-    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-0603',
-    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-0603'
+    Mercury:'/assets/stellarium/planet-previews/mercury.png?v=20261209-2008',
+    Venus:'/assets/stellarium/planet-previews/venus.png?v=20261209-2008',
+    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-2008',
+    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-2008',
+    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-2008',
+    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-2008',
+    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-2008'
   };
   const PLANET_PREVIEW_SCALE = {
     Mercury:1.0,
@@ -535,7 +533,6 @@
   canvas.addEventListener('wheel',e=>{
     if(!engine || overlay.hidden) return;
     e.preventDefault();
-    if(gestureActive) return;
 
     const rect = canvas.getBoundingClientRect();
     const rawDelta = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * rect.height : e.deltaY;
@@ -555,30 +552,46 @@
     e.stopImmediatePropagation();
   },{passive:false,capture:true});
 
-  canvas.addEventListener('gesturestart',e=>{
-    if(!engine) return;
-    e.preventDefault();
-    gestureActive = true;
-    gestureScale = Number(e.scale) || 1;
-  },{passive:false});
-
-  canvas.addEventListener('gesturechange',e=>{
+  function forwardTouchToEngine(e,state){
     if(!engine || overlay.hidden) return;
-    e.preventDefault();
-    const nextScale = Number(e.scale) || gestureScale;
-    const factor = Math.max(.75,Math.min(1.35,nextScale/gestureScale));
-    gestureScale = nextScale;
-    zoomAt(factor,canvas.clientWidth/2,canvas.clientHeight/2);
-  },{passive:false});
 
-  canvas.addEventListener('gestureend',()=>{
-    gestureActive = false;
-    gestureScale = 1;
-    requestAnimationFrame(updatePlanetPreview);
-  },{passive:true});
+    if(e.cancelable) e.preventDefault();
+    e.stopImmediatePropagation();
+
+    const rect = canvas.getBoundingClientRect();
+    const touches = e.changedTouches || [];
+
+    for(let i=0;i<touches.length;i++){
+      const touch = touches[i];
+      const x = touch.clientX - rect.left;
+      const y = touch.clientY - rect.top;
+      try{
+        engine._core_on_mouse(touch.identifier,state,x,y,1);
+      }catch(err){
+        console.warn('Touch input forwarding failed',err);
+      }
+    }
+
+    requestAnimationFrame(()=>{
+      try{
+        const current = engine.core.selection;
+        if(current && (!selectedObject || !current.v || !selectedObject.v || current.v !== selectedObject.v)){
+          showObject(current);
+        }else{
+          updatePlanetPreview();
+        }
+      }catch(err){
+        updatePlanetPreview();
+      }
+    });
+  }
+
+  canvas.addEventListener('touchstart',e=>forwardTouchToEngine(e,1),{capture:true,passive:false});
+  canvas.addEventListener('touchmove',e=>forwardTouchToEngine(e,-1),{capture:true,passive:false});
+  canvas.addEventListener('touchend',e=>forwardTouchToEngine(e,0),{capture:true,passive:false});
+  canvas.addEventListener('touchcancel',e=>forwardTouchToEngine(e,0),{capture:true,passive:false});
 
   canvas.addEventListener('pointerup',()=>requestAnimationFrame(updatePlanetPreview));
-  canvas.addEventListener('touchend',()=>requestAnimationFrame(updatePlanetPreview),{passive:true});
 
   const brightness=document.getElementById('sky-brightness');
   brightness.addEventListener('input',()=>{
