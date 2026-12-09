@@ -13,7 +13,7 @@
   const close = document.getElementById('sky-close');
   const locationButton = document.getElementById('sky-location');
 
-  const ASSET_VERSION = '20261209-0538';
+  const ASSET_VERSION = '20261209-0603';
   const LOCAL_DATA = '/assets/stellarium/skydata/';
   const UPSTREAM_DATA = 'https://raw.githubusercontent.com/Stellarium/stellarium-web-engine/master/apps/test-skydata/';
   const LOCAL_SKY_CULTURE = LOCAL_DATA + 'skycultures/western';
@@ -33,13 +33,22 @@
   let gestureScale = 1;
   let gestureActive = false;
   const PLANET_PREVIEWS = {
-    Mercury:'/assets/stellarium/planet-previews/mercury.png?v=20261209-0538',
-    Venus:'/assets/stellarium/planet-previews/venus.png?v=20261209-0538',
-    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-0538',
-    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-0538',
-    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-0538',
-    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-0538',
-    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-0538'
+    Mercury:'/assets/stellarium/planet-previews/mercury.png?v=20261209-0603',
+    Venus:'/assets/stellarium/planet-previews/venus.png?v=20261209-0603',
+    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-0603',
+    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-0603',
+    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-0603',
+    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-0603',
+    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-0603'
+  };
+  const PLANET_PREVIEW_SCALE = {
+    Mercury:1.0,
+    Venus:1.0,
+    Mars:1.0,
+    Jupiter:1.08,
+    Saturn:2.25,
+    Uranus:1.0,
+    Neptune:1.0
   };
 
   function setStatus(message){
@@ -80,17 +89,32 @@
     }
   }
 
+  function smoothstep(edge0,edge1,x){
+    if(edge0 === edge1) return x < edge0 ? 0 : 1;
+    const t = Math.max(0,Math.min(1,(x-edge0)/(edge1-edge0)));
+    return t*t*(3-2*t);
+  }
+
   function updatePlanetPreview(){
-    if(!planetPreview || !engine || overlay.hidden || !selectedObjectName){
+    if(!planetPreview || !engine || overlay.hidden || !selectedObjectName || !selectedObject){
       if(planetPreview) planetPreview.hidden = true;
       return;
     }
 
     const src = PLANET_PREVIEWS[selectedObjectName];
-    let fovDeg = Infinity;
-    try{ fovDeg = Number(engine.core.fov) * 180 / Math.PI; }catch(err){}
+    if(!src){
+      planetPreview.hidden = true;
+      return;
+    }
 
-    if(!src || !Number.isFinite(fovDeg) || fovDeg > 5){
+    let fovRad = NaN;
+    let angularRadius = NaN;
+    try{
+      fovRad = Number(engine.core.fov);
+      angularRadius = Number(selectedObject.getInfo('radius'));
+    }catch(err){}
+
+    if(!Number.isFinite(fovRad) || fovRad <= 0 || !Number.isFinite(angularRadius) || angularRadius <= 0){
       planetPreview.hidden = true;
       return;
     }
@@ -103,9 +127,17 @@
       planetPreview.alt = selectedObjectName + ' close-up reference image';
     }
 
-    const zoomScale = Math.min(1.9, Math.max(.72, Math.sqrt(1.7 / Math.max(fovDeg,.08))));
-    planetPreview.style.width = Math.round(Math.min(window.innerWidth,window.innerHeight) * .25 * zoomScale) + 'px';
-    planetPreview.hidden = false;
+    const viewportPx = Math.max(1,canvas.clientHeight || canvas.height || window.innerHeight);
+    const trueDiameterPx = (2 * angularRadius / fovRad) * viewportPx;
+    const visualDiameterPx = trueDiameterPx * (PLANET_PREVIEW_SCALE[selectedObjectName] || 1);
+
+    const maxDiameterPx = Math.max(120,Math.min(canvas.clientWidth,canvas.clientHeight) * .56);
+    const renderedDiameterPx = Math.max(2,Math.min(maxDiameterPx,visualDiameterPx));
+    const opacity = smoothstep(4,16,visualDiameterPx);
+
+    planetPreview.style.width = renderedDiameterPx.toFixed(1) + 'px';
+    planetPreview.style.opacity = opacity.toFixed(3);
+    planetPreview.hidden = opacity <= .001;
   }
 
   function lockOnObject(obj,{duration=.28} = {}){
