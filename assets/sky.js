@@ -149,6 +149,10 @@
     info.hidden = true;
     loading.hidden = true;
     stopClock();
+    if(engine){
+      try{engine.core.lock=null}catch(err){}
+      try{engine.core.selection=null}catch(err){}
+    }
     hidePlanetPreview();
     launch.focus();
   }
