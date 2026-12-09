@@ -142,6 +142,22 @@ button,input{font:inherit}
 .sky-overlay[hidden]{display:none!important}
 .sky-overlay{position:fixed;inset:0;z-index:200;background:#05070b;color:#fff}
 .sky-canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.sky-planet-preview{
+  position:absolute;
+  left:50%;
+  top:50%;
+  z-index:1;
+  transform:translate(-50%,-50%);
+  width:clamp(150px,28vmin,430px);
+  height:auto;
+  max-height:48vh;
+  object-fit:contain;
+  pointer-events:none;
+  user-select:none;
+  opacity:.98;
+  filter:drop-shadow(0 0 18px rgba(255,255,255,.04));
+}
+.sky-planet-preview[hidden]{display:none!important}
 .sky-chrome{position:absolute;inset:0;pointer-events:none}
 .sky-top{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;background:linear-gradient(rgba(0,0,0,.72),transparent)}
 .sky-top-group,.sky-control{pointer-events:auto}
