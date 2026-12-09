@@ -72,6 +72,33 @@ jobs:
           p.write_text(s.replace(old,new))
           print('Patched Gaia HiPS metadata compatibility')
           PY
+      - name: Fix mobile touch coordinates and tap selection tolerance
+        working-directory: engine
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          canvas=Path('src/js/canvas.js')
+          s=canvas.read_text()
+          px=s.count('.pageX - rect.left')
+          py=s.count('.pageY - rect.top')
+          if px != 3 or py != 3:
+              raise SystemExit(f'Unexpected upstream canvas.js touch coordinate pattern: pageX={px}, pageY={py}')
+          s=s.replace('.pageX - rect.left', '.clientX - rect.left')
+          s=s.replace('.pageY - rect.top', '.clientY - rect.top')
+          canvas.write_text(s)
+
+          movements=Path('src/modules/movements.c')
+          m=movements.read_text()
+          old='obj = core_get_obj_at(gest->pos[0], gest->pos[1], 18);'
+          new='obj = core_get_obj_at(gest->pos[0], gest->pos[1], 24);'
+          if m.count(old) != 1:
+              raise SystemExit('Unexpected upstream movements.c selection radius pattern')
+          movements.write_text(m.replace(old,new))
+
+          print('Patched mobile touch coordinates and 24px selection tolerance')
+          PY
+
       - name: Compile official Stellarium Web Engine
         working-directory: engine
         run: make js
@@ -96,5 +123,15 @@ jobs:
           git add assets/stellarium/stellarium-web-engine.js assets/stellarium/stellarium-web-engine.wasm
           if ! git diff --cached --quiet; then
             git commit -m 'Install compiled official Stellarium Web Engine'
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push raced with another automation; retrying (${attempt}/3)."
+              sleep $((attempt * 2))
+            done
+            echo "Unable to push compiled Stellarium engine after retries." >&2
+            exit 1
           fi
