@@ -70,5 +70,15 @@ jobs:
             echo "Sky data already current."
           else
             git commit -m "Vendor compact Stellarium sky data"
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push raced with another automation; retrying (${attempt}/3)."
+              sleep $((attempt * 2))
+            done
+            echo "Unable to push vendored sky data after retries." >&2
+            exit 1
           fi
