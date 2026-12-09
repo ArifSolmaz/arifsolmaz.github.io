@@ -9,10 +9,11 @@
   const info = document.getElementById('sky-info');
   const infoTitle = document.getElementById('sky-info-title');
   const infoData = document.getElementById('sky-info-data');
+  const planetPreview = document.getElementById('sky-planet-preview');
   const close = document.getElementById('sky-close');
   const locationButton = document.getElementById('sky-location');
 
-  const ASSET_VERSION = '20261209-0515';
+  const ASSET_VERSION = '20261209-0526';
   const LOCAL_DATA = '/assets/stellarium/skydata/';
   const UPSTREAM_DATA = 'https://raw.githubusercontent.com/Stellarium/stellarium-web-engine/master/apps/test-skydata/';
   const LOCAL_SKY_CULTURE = LOCAL_DATA + 'skycultures/western';
@@ -27,6 +28,14 @@
   let clockBaseMJD = 0;
   let clockFrame = 0;
   let timeRate = 0.1;
+  let selectedObjectName = null;
+  const PLANET_PREVIEWS = {
+    Mars:'/assets/stellarium/planet-previews/obs_mars.jpg?v=20261209-0526',
+    Jupiter:'/assets/stellarium/planet-previews/obs_jupiter.jpg?v=20261209-0526',
+    Saturn:'/assets/stellarium/planet-previews/obs_saturn.jpg?v=20261209-0526',
+    Uranus:'/assets/stellarium/planet-previews/obs_uranus.jpg?v=20261209-0526',
+    Neptune:'/assets/stellarium/planet-previews/obs_neptune.jpg?v=20261209-0526'
+  };
 
   function setStatus(message){
     if(status) status.textContent = message;
@@ -56,12 +65,47 @@
     }
   }
 
+  function hidePlanetPreview(){
+    selectedObjectName = null;
+    if(planetPreview){
+      planetPreview.hidden = true;
+      planetPreview.removeAttribute('src');
+      planetPreview.alt = '';
+    }
+  }
+
+  function updatePlanetPreview(){
+    if(!planetPreview || !engine || overlay.hidden || !selectedObjectName){
+      if(planetPreview) planetPreview.hidden = true;
+      return;
+    }
+
+    const src = PLANET_PREVIEWS[selectedObjectName];
+    let fovDeg = Infinity;
+    try{ fovDeg = Number(engine.core.fov) * 180 / Math.PI; }catch(err){}
+
+    if(!src || !Number.isFinite(fovDeg) || fovDeg > 2.2){
+      planetPreview.hidden = true;
+      return;
+    }
+
+    if(!planetPreview.src || !planetPreview.src.includes(src.split('?')[0])){
+      planetPreview.src = src;
+      planetPreview.alt = selectedObjectName + ' close-up reference image';
+    }
+
+    const zoomScale = Math.min(1.8, Math.max(.75, Math.sqrt(1.2 / Math.max(fovDeg,.08))));
+    planetPreview.style.width = Math.round(Math.min(window.innerWidth,window.innerHeight) * .27 * zoomScale) + 'px';
+    planetPreview.hidden = false;
+  }
+
   function hideOverlay(){
     overlay.hidden = true;
     document.body.style.overflow = '';
     info.hidden = true;
     loading.hidden = true;
     stopClock();
+    hidePlanetPreview();
     launch.focus();
   }
 
@@ -95,6 +139,7 @@
     try{
       engine.observer.utc = clockBaseMJD + ((performance.now()-clockBase) * timeRate)/86400000;
     }catch(err){}
+    updatePlanetPreview();
     clockFrame = requestAnimationFrame(animateClock);
   }
 
@@ -144,6 +189,8 @@
     if(!obj || overlay.hidden) return;
     let name = 'Celestial object';
     try{ name = obj.designations()[0].replace(/^NAME /,'') || name; }catch(err){}
+    selectedObjectName = name;
+    updatePlanetPreview();
     infoTitle.textContent = name;
     infoData.replaceChildren();
     try{
@@ -188,6 +235,7 @@
       }else if(typeof engine.core.on_zoom === 'function'){
         engine.core.on_zoom(factor,canvas.clientWidth/2,canvas.clientHeight/2);
       }
+      requestAnimationFrame(updatePlanetPreview);
     }catch(err){}
   }
 
@@ -306,7 +354,8 @@
             try{
               stel.change((obj,attr) => {
                 if(attr === 'selection' || (obj === stel.core && attr === 'selection')){
-                  showObject(stel.core.selection);
+                  if(stel.core.selection) showObject(stel.core.selection);
+                  else hidePlanetPreview();
                 }
               });
             }catch(err){}
@@ -368,7 +417,7 @@
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!overlay.hidden)hideOverlay()});
   document.getElementById('sky-zoom-in').addEventListener('click',()=>zoom(1.3));
   document.getElementById('sky-zoom-out').addEventListener('click',()=>zoom(1/1.3));
-  document.getElementById('sky-reset').addEventListener('click',()=>{if(engine){try{engine.core.lock=null}catch(err){}}});
+  document.getElementById('sky-reset').addEventListener('click',()=>{if(engine){try{engine.core.lock=null}catch(err){}} hidePlanetPreview();});
 
   document.getElementById('sky-atmosphere').addEventListener('click',e=>{
     if(!engine) return;
@@ -401,6 +450,10 @@
       }
     });
   }
+
+  canvas.addEventListener('wheel',()=>requestAnimationFrame(updatePlanetPreview),{passive:true});
+  canvas.addEventListener('pointerup',()=>requestAnimationFrame(updatePlanetPreview));
+  canvas.addEventListener('touchend',()=>requestAnimationFrame(updatePlanetPreview),{passive:true});
 
   const brightness=document.getElementById('sky-brightness');
   brightness.addEventListener('input',()=>{

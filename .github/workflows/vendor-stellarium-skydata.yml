@@ -25,6 +25,15 @@ jobs:
           repository: Stellarium/stellarium-web-engine
           path: engine
 
+      - name: Check out Stellarium Desktop assets
+        uses: actions/checkout@v4
+        with:
+          repository: Stellarium/stellarium
+          path: desktop-stellarium
+          sparse-checkout: |
+            textures
+          sparse-checkout-cone-mode: false
+
       - name: Copy compact sky data
         run: |
           set -euo pipefail
@@ -41,6 +50,13 @@ jobs:
           test -s site/assets/stellarium/skydata/surveys/sso/sun/properties
           test -s site/assets/stellarium/skydata/skycultures/western/index.json
 
+          rm -rf site/assets/stellarium/planet-previews
+          mkdir -p site/assets/stellarium/planet-previews
+          for planet in mars jupiter saturn uranus neptune; do
+            cp "desktop-stellarium/textures/obs_${planet}.jpg" "site/assets/stellarium/planet-previews/obs_${planet}.jpg"
+            test -s "site/assets/stellarium/planet-previews/obs_${planet}.jpg"
+          done
+
           echo "Vendored sky-data size:"
           du -sh site/assets/stellarium/skydata
 
@@ -49,7 +65,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stellarium/skydata
+          git add assets/stellarium/skydata assets/stellarium/planet-previews
           if git diff --cached --quiet; then
             echo "Sky data already current."
           else
