@@ -1,28 +1,25 @@
 {
-  "announcement_date": "2026-12-08",
-  "updated_at": "2026-12-08T12:43:41.043599+00:00",
+  "announcement_date": "2026-12-09",
+  "updated_at": "2026-12-09T14:03:41.786174+00:00",
   "category": "astro-ph.EP",
-  "paper_count": 12,
+  "paper_count": 6,
   "papers": [
     {
-      "id": "2612.10923v1",
-      "title": "Are Planets One-dimensional? Testing the Global-Mean Approximation for Primordial Magma Ocean Evolution",
-      "abstract": "The earliest stages of rocky planets' evolution are known to shape their later habitability. Current models of these early stages, which simulate coupled atmosphere-interior evolution, typically adopt one-dimensional approaches under a global-mean approximation. However, the strong day-night asymmetry in stellar radiation on synchronously rotating planets challenges the validity of this approach. Here, we investigate whether temperately irradiated, Earth-mass planets with cloud-free atmospheres can be treated as one-dimensional using the PROTEUS evolution framework, the 3D general circulation model (GCM) Isca, and an analytical two-column framework. We select representative stages from PROTEUS simulations and perform Isca simulations, which show modest day-night differences in outgoing longwave radiation, maintained by nightside convection and an overturning circulation. The analysis suggests that radiative diffusion and surficial heat exchange damp day-night temperature contrasts, mitigating the effect of 3D atmospheric dynamics on secular thermal evolution. By varying surface thermal resistance in PROTEUS, we investigate the sensitivity of planetary evolution to perturbations in the magma-surface temperature difference, as a proxy for the potential effects of day-night surface temperature contrasts. These variations affect early mantle cooling and the timing of atmospheric water accumulation, but change magma ocean lifetimes by less than 10% and atmospheric volatile inventories at solidification by only a few percent. Our results indicate that the global-mean approximation can reasonably capture the early thermal and volatile evolution of temperate rocky planets with thick, cloud-free atmospheres. These results support the use of 1D approaches to interpret rocky worlds' histories from present-day telescope observations.",
+      "id": "2612.13446v1",
+      "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+      "abstract": "Martian soil life could persist today by aerotrophy, obtaining energy through oxidation of atmospheric H₂ and CO, as microorganisms in Earth's soils do. These gases are the primary energy sources of some Antarctic desert soil communities. An illustrative comparison at matched temperature and pore size gives Martian regolith about 17 times the H₂ delivery and 200 times the combined H₂ and CO chemical power of Antarctic soil. Such life leaves an atmospheric signature: on Earth, soil microorganisms account for about 73 percent of atmospheric H₂ removal. Analogous sinks may already be reflected in the H₂ buildup in a recent model of the Martian atmosphere and in the lower CO abundance measured at Gale crater than retrieved from orbit. At Gale, CO is lowest in the cold, humid season and strongly correlates with daily maximum ground temperature (Pearson r = 0.86). If the real H₂ inventory is steady and the other modeled rates are correct, balancing this buildup requires an additional sink of about 3×10⁸ kg H₂ per Earth year, about ten times the largest uptake earlier models allowed. If the Martian sink is real and biological, the Martian biosphere may be large. Martian life would have to overcome environmental stresses beyond the demonstrated limits of life as we know it. However, evidence that these limits are universal is not very strong, and life may have evolved to survive on Mars. Mars's prolonged drying, interrupted by wetter intervals, could have provided much stronger selection and greater evolutionary opportunity for metabolism at low water activity than Earth's generally wetter environments. The proposed IMPRESS-derived Gungnir mission would test aerotrophy directly in shallow Martian regolith, with isotope tracers and abiotic controls. The network of small planetary penetrators may be deployed quickly, potentially before Tianwen-3 returns samples.",
       "authors": [
-        "Ruizhi Zhan",
-        "Harrison Nicholls",
-        "Oliver Shorttle",
-        "Daniel D. B. Koll"
+        "Jan Spacek"
       ],
       "categories": [
         "astro-ph.EP"
       ],
-      "published": "2026-12-07",
-      "updated": "2026-12-07",
-      "pdf_link": "https://arxiv.org/pdf/2612.10923v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.10923v1",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13446v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13446v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 43,
+      "tweetability_score": 40,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -31,167 +28,61 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.10923v1/2612.10923v1/orcid-ID.png"
+      "figure_url": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800&q=80"
     },
     {
-      "id": "2612.09506v1",
-      "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
-      "abstract": "Sub-Neptunes and super-Earths are thought to form with primordial hydrogen-helium envelopes above silicate magma oceans. Helium, about a quarter of such an envelope's mass, is usually treated as weakly soluble, yet its solubility is known only far below the temperatures of their mantle-envelope boundaries. We perform two-phase coexistence simulations of fluid helium and silicate melt across 2000-10,000 K and 0.1-140 GPa, using a machine-learning inter-atomic potential trained on r²SCAN density functional theory. Although helium is a noble gas, we find that it becomes completely miscible with the melt at high temperature, and compression can restore phase separation. The fitted pressure at which a miscibility gap opens rises from approximately 2 GPa at 7,000 K to 40 GPa at 10,000 K, opposite to the reported pressure dependence of hydrogen-silicate miscibility. Below this miscibility temperature, helium dissolves at a cost in enthalpy that entropy overcomes with heating, so its solubility rises steeply and, even at 6000 K, reaches up to an order of magnitude more than planetary evolution models assume today. The mantle-envelope boundaries of young planets may start in the one-phase regime, so magma oceans could dissolve helium without a thermodynamic limit. Both hydrogen and helium may then be completely miscible with magma oceans. If so, helium might exsolve first and hydrogen later as a planet cools. Even without atmospheric loss, this may cause the atmosphere's hydrogen-to-helium ratio to first fall and then rise over time. The abundance of chemically inert helium may thus have observable imprints of such atmosphere-interior interactions.",
+      "id": "2612.13102v1",
+      "title": "PDS70: A Scaled Version of the Early Solar System",
+      "abstract": "High-resolution ALMA observations reveal that ringed structures are common in protoplanetary disks, suggesting that planet formation proceeds in spatially discrete reservoirs. Cosmochemical and dynamical constraints indicate that the solar system followed this pattern, with two chemically distinct non-carbonaceous (NC) rings in the terrestrial planet region-both interior to ≈ 2 au-and at least one exterior carbonaceous (CC) reservoir from which the giant planets formed. Building on recent models that reproduce the terrestrial planets' masses and orbits via convergent migration in a MHD wind-depleted disk, we follow this two-source NC-ring framework to quantify dust production during terrestrial planet accretion. We perform N-body simulations of accretion during the protoplanetary disk phase while modeling collisional fragmentation and assuming that the NC rings were isolated from an influx of outer-CC solids. We find that collisions between growing embryos and planetesimals generate a sustained steady-state population of dust at median rates of 0.03-0.14 M⊕ My⁻¹ (up to 0.13-0.34 M⊕ My⁻¹). Estimates of dust dynamical lifetime further indicate that the steady-state of dust mass expected to survive in the system over million year timescale could reach 0.01-0.03 M⊕, closely matching estimates of the lower boundary of dust mass in the inner disk of the protoplanetary system PDS 70 (0.04-0.31 M⊕). This provides evidence that the young solar system, in its protoplanetary disk phase, would broadly appear to ALMA as a collisionally generated dusty inner disk inside a broad disk cavity opened by two giant planets, thus making PDS 70 a scaled version of our early solar system.",
       "authors": [
-        "Akash Gupta",
-        "Jie Deng"
+        "Rogerio Deienno",
+        "Alessandro Morbidelli",
+        "David Nesvorny"
       ],
       "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13102v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13102v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 16,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.13102v1/2612.13102v1/Fig1.png"
+    },
+    {
+      "id": "2612.13527v1",
+      "title": "Solving the Herbig lifetime problem with replenishment and suppressed mm-continuum emission",
+      "abstract": "A recent census of discs around nearby Herbig stars has offered great opportunity for modelling, and a puzzling lifetime problem; not just for individual outliers, but for the Herbig population as a whole. Here we consider what is required to reconcile the apparent high accretion rates and low dust masses around the stars of mass 1.5-4\\,M_☉ that continue hosting discs for 4 Myr. We develop simple extensions of the canonical magnetohydrodynamic (MHD) wind and viscously driven disc evolution models to emulate accretion bursts, increasing accretion rates with age and replenishment of the disc from the interstellar medium (ISM). We fit the observed population using a surrogate convolutional neural network model (CNN) coupled with nested sampling, which allows us to fully explore the complex parameter space. Neither MHD wind nor viscous models can reproduce the inferred system properties. Variable accretion models require extremely high initial disc masses and predict high-mass, low-accretion-rate systems that are not present in the observed sample. Instead, we find that both late-stage infall at a rate 10⁻⁷\\, M_☉ yr⁻¹ over Myr time-scales and lower mm-continuum fluxes than canonically expected (10⁻² dust-to-gas ratio) are required to solve the lifetime problem. We review the limitations of our approach and discuss alternative solutions, including systemic errors in observed accretion rates. Whatever the solution may be it is clear that the Herbig lifetime problem is an important challenge for the field of planet formation.",
+      "authors": [
+        "Andrew J. Winter",
+        "Lucas M. Stapper",
+        "Miguel Vioque",
+        "Myriam Benisty",
+        "Alice S. Booth",
+        "Sierra L. Grant",
+        "Michiel R. Hogerheijde",
+        "Álvaro Ribas",
+        "Jonathan P. Williams",
+        "David J. Wilner"
+      ],
+      "categories": [
+        "astro-ph.SR",
         "astro-ph.EP",
-        "physics.chem-ph",
-        "physics.comp-ph",
-        "physics.geo-ph"
+        "astro-ph.GA"
       ],
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "pdf_link": "https://arxiv.org/pdf/2612.09506v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.09506v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 41,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.09506v1/2612.09506v1/figures/fig1_snapshots_and_profiles.png"
-    },
-    {
-      "id": "2612.11076v1",
-      "title": "Impact chronology of leftover planetesimals II",
-      "abstract": "This work attempts to quantify the fraction of planetesimals remaining (survival function) for different initial conditions of planetesimals left over from terrestrial planet formation and tie the timescale to physical aspects of the inner solar system. I ran dynamical simulations for up to 2 billion years using leftover planetesimals from the grand tack, depleted disc, and implantation models of terrestrial planet formation. I also ran additional simulations for configurations of the inner solar system with fewer planets to understand planetesimal removal mechanisms and their time scales. Most dynamical setups require two terms, suggesting that there are two scattering agents with different dynamical time scales. For Earth-crossing planetesimals with a gas giant present, the first term has a typical timescale of 7 million years (Myr) and the second one of 60 Myr, while this is increased to 30 Myr and 200 Myr when planetsimals begin only on Mars-crossing orbits. The Hurst exponent for most dynamical cases have a mean value near 0.47 with a wide range, suggesting the dynamics can be described as some form of anomalous diffusion.The fitted dynamical time scales are strongly dependent on whether one or more gas giants are present in the problem, because they add several nearby planetesimal sinks in the form of mean-motion and secular resonances that lead to sungrazing. These sinks drastically reduce the total energy that planetesimals need to gain or lose to be removed; the dynamical lifetime is proportionally reduced as well. At late times the survival function appears to decline as S(t) = q-p(t), suggesting that some non-scattering diffusion mechanism drives loss from a meta-stable reservoir. A leftover population that only begins as Mars crossers has the best chance to reproduce the lunar and martian impact chronologies.",
-      "authors": [
-        "R. Brasser"
-      ],
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "published": "2026-12-07",
-      "updated": "2026-12-07",
-      "pdf_link": "https://arxiv.org/pdf/2612.11076v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.11076v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 26,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.11076v1/2612.11076v1/tpinit.png"
-    },
-    {
-      "id": "2612.10883v1",
-      "title": "Inner-Outer Orbital Alignment from Gaia DR4: Only Hot Singles Show Large Mutual Inclinations with Cold Jupiters",
-      "abstract": "We use Gaia DR4 epoch astrometry, combined with radial-velocity measurements where available, to constrain inner-outer orbital alignment in 21 systems with confirmed transiting inner planets. Within this sample, large mutual inclinations relative to their cold-Jupiter companions are detected only among hot singles (short-period planets that are not part of compact multiplanet systems), while warm planets and compact multiplanet systems are consistent with coplanarity with their outer companions, mirroring the broad pattern found in stellar-obliquity studies. More strikingly, these mutually inclined hot singles and spin-orbit-misaligned planets are confined to the same narrow range of delivery pericenters --- 2.2-4.1 tidal radii --- consistent with an inner limit set by tidal disruption of gas giants with dense cores and an outer limit set by efficient delivery through dynamical tides. The recurrence of both characteristic boundaries of high-eccentricity migration in two distinct geometric observables provides strong evidence that the mutually inclined and spin-orbit-misaligned populations share a common high-e origin.",
-      "authors": [
-        "Yuan-Zhe Dai",
-        "Songhu Wang",
-        "Gongjie Li"
-      ],
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "published": "2026-12-07",
-      "updated": "2026-12-07",
-      "pdf_link": "https://arxiv.org/pdf/2612.10883v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.10883v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 22,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.10883v1/2612.10883v1/fig3.jpg"
-    },
-    {
-      "id": "2612.09189v1",
-      "title": "Relativistic Spin--Orbit Dynamics of Highly Oblique Exoplanetary Systems I: Cassini Equilibria and Separatrix-Mediated Transitions with a Fixed External Axis",
-      "abstract": "The large stellar obliquities observed in hot-Jupiter systems motivate studying how externally driven orbital precession alters stellar-spin dynamics. In the fixed-external-axis approximation, we use an orbit-averaged Hamiltonian with prescribed histories and no orbital back-reaction to examine leading-order post-Newtonian (PN) stellar-spin precession. Relativity shifts Cassini equilibria, the separatrix, and the center--saddle coalescence threshold; at I=20′ and ε=0.048079, the critical parameter shifts by 0.03372. This changes the target island's parameter range but does not determine capture. We compare paired PN-off and PN-on calculations for controlled decreases in classical stellar-spin and external nodal precession, and for increased nodal precession. We distinguish first entry, continuous retention, recapture after exit, total final capture, and terminal libration about the target Cassini center. More entries need not yield more retained or terminally librating trajectories, and terminal libration does not establish a preceding capture. The relativistic change depends on I, ε, the evolving coefficients, their order, and the evolution time; the duration scans do not establish a universal monotonic rate dependence. The energy margin relative to the instantaneous saddle explains post-entry retention and escape, and phase-resolved integrations confirm recapture. The reported fractions are conditional on the chosen phase ensemble and controlled histories and are not occurrence rates for self-consistent planetary systems. Relativistic Cassini dynamics must therefore be assessed from the static phase-space structure, actual separatrix crossings, and terminal motion together; neither a critical-parameter shift nor terminal libration alone determines capture.",
-      "authors": [
-        "Ying Wang",
-        "Wei Sun",
-        "Hui Zhang"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "gr-qc"
-      ],
-      "published": "2026-12-05",
-      "updated": "2026-12-05",
-      "pdf_link": "https://arxiv.org/pdf/2612.09189v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.09189v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 18,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.09189v1/2612.09189v1/fold_parameter_map.png"
-    },
-    {
-      "id": "2612.10558v1",
-      "title": "Numerical Simulation of a High-contrast Imaging Coronagraph Based on Pupil Apodization and Phase Corrections",
-      "abstract": "A high-contrast imaging coronagraph plays a significant role in the direct detection of exoplanets. We propose a robust technique based on pupil apodization and phase corrections for high-contrast imaging of Earth mass to Jupiter mass planets and achieve contrast on the order of 10⁻⁹ with a 5% wavelength bandwidth and wave front aberrations from actual coronagraph. We employ a 48-ring circular step-transmission apodized pupil for pupil apodization. By constraining the difference in neighboring band transmittance to make the transmittance curve smooth, we overcome the manufacturing process difficulties caused by the sharp transmittance jumps in traditional schemes, thereby ensuring processing accuracy. The wave front phase correction is achieved by using a 32 by 32 deformable mirror. Pupil apodization and phase correction are optimized by using the sequential quadratic programming algorithm to minimize energy within the working area in the focal plane. The average imaging contrast reaches the order of 10⁻⁹ under ideal monochromatic conditions, which degrades to 10⁻⁴ due to 5% bandwidth and wave front aberrations. After optimization, it can be restored to 10⁻⁹. This technique validates the feasibility and robustness for achieving high contrast under practical engineering conditions, supporting its potential application for future research on the detection and characterization of Earth-like exoplanets.",
-      "authors": [
-        "Xiang-Peng Chen",
-        "Jiang-Pei Dou",
-        "Zhong-Hua Lv",
-        "Long-Lu Wang"
-      ],
-      "categories": [
-        "astro-ph.IM",
-        "astro-ph.EP"
-      ],
-      "published": "2026-12-07",
-      "updated": "2026-12-07",
-      "pdf_link": "https://arxiv.org/pdf/2612.10558v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.10558v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 15,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.10558v1/2612.10558v1/ms2026-0184fig1_a.png"
-    },
-    {
-      "id": "2612.08196v1",
-      "title": "Dynamical Excitation of the Cold Classical Kuiper Belt",
-      "abstract": "The cold classical Kuiper belt (CCKB) is the solar system's most dynamically pristine population, yet it carries a residual velocity dispersion that standard mechanisms do not readily explain. Its free eccentricities and inclinations are well approximated by Rayleigh distributions with modes σₑ eq 0.05 and σi eq 1.7′, and σₑ grows by a factor of eq 2.5 across 42-47 AU while σi remains flat. Self-stirring, stirring by the hot classical population, and excitation inherited at formation all fall short by an order of magnitude or more, and Neptune-migration histories achieve the observed level but have not been shown to produce the observed outward growth of σₑ. We show that a planet with mass mₚ 1-4\\, M_⊕, semimajor axis aₚ 50-70 AU, perihelion just inside or just outside the cold belt, inclination iₚ 30′, and a residence time 10-100 Myr can reproduce the observed dispersions. A single such planet produces the level, the Rayleigh shape, and the radial σₑ gradient, the last being the fingerprint of a spatially localized perturber. The favored configuration, with perihelion just outside the belt, stirs the cold belt most strongly near its outer edge and imposes an eccentricity ceiling. If the belt once extended farther, the same configuration could truncate it near 47 AU, where the observed edge lacks a widely accepted explanation. Such a planet could have had its perihelion raised onto a detached orbit, as proposed for several distant-planet candidates, or been ejected. The CCKB's excitation and outer edge are natural byproducts of a phase the early solar system plausibly passed through.",
-      "authors": [
-        "Amir Siraj",
-        "Christopher F. Chyba",
-        "Scott Tremaine"
-      ],
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "published": "2026-12-04",
-      "updated": "2026-12-04",
-      "pdf_link": "https://arxiv.org/pdf/2612.08196v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.08196v1",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13527v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13527v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 12,
       "summary": "",
@@ -202,25 +93,31 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.08196v1/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+      "figure_url": "https://arxiv.org/html/2612.13527v1/2612.13527v1/visc_test_overview.png"
     },
     {
-      "id": "2612.10001v1",
-      "title": "Independent Detection and Gaia DR4 Statistical Validation of TIC 9066956 b (TIC 9066956.01): An Ultra-Short-Period Sub-Neptune in the Hot Neptunian Desert Orbiting an Isolated M3.5V Dwarf",
-      "abstract": "We present the independent detection, Gaia DR4 host characterization, global photometric modeling, transit-timing analysis, and statistical validation of TIC 9066956 b, an ultra-short-period sub-Neptune transiting an isolated M3.5V dwarf (T = 13.86 mag, R* = 0.367 +/- 0.011 Rsun, M* = 0.354 +/- 0.009 Msun, Teff = 3299 +/- 157 K, d = 89.75 +/- 0.20 pc). The signal was found in a Box Least Squares search of TESS-SPOC Full-Frame Image light curves of K and M dwarfs fainter than the Quick-Look Pipeline cutoff (T > 13.5), is absent from official catalogs, and was independently flagged in two Zenodo deposits. A global cadence-integrated Mandel-Agol MCMC fit of six TESS sectors (6.77 yr, 174 transits) gives P = 0.71344772 +/- 0.00000045 d, Rp/R* = 0.0707 +/- 0.0024, Rp = 2.81 +/- 0.13 Rearth, S = 116.5 (+25.7/-22.0) Searth and Teq = 915 +/- 47 K, placing the planet 7.1 sigma above the lower boundary of the hot Neptunian desert. Transit times show no significant orbital decay (dP/dt = +174.0 +/- 98.5 ms/yr) or periodic TTVs (FAP = 0.022). Gaia DR4 astrometry (RUWE = 1.126), empty non-single-star and eclipsing-binary tables, and single-lined RVS velocities indicate an isolated single star and exclude on-target eclipsing binaries down to 39 Mjup. Gaia DR4 epoch astrometry excludes stellar companions beyond 0.13 AU and brown dwarfs beyond 0.4 AU, while EPOCH_IMAGE line spread function profiles give space-based 5-sigma contrast limits at 0.12-0.41 arcsec, inside the Pan-STARRS1 limit. With TPF difference imaging and a 1954 POSS1 blank-sky check, a 20-run TRICERATOPS validation yields FPP = 0.0114 +/- 0.0002 and NFPP = 3.56e-6 (99.96% planetary probability), validating the planet. With a predicted RV semi-amplitude of 12-22 m/s, TSM = 84.7 and ESM = 15.8, TIC 9066956 b is a prime target for mass measurement and atmospheric spectroscopy. Data: doi:10.5281/zenodo.24902147",
+      "id": "2612.13025v1",
+      "title": "TFAW survey III: EPIC 212700926, a co-orbital candidate system from K2",
+      "abstract": "We present the detection and vetting of two candidate sub-Neptunes in a co-orbital configuration around EPIC 212700926. The planets, EPIC 212700926.01 and EPIC 212700926.02, have nearly identical periods of Pb=9.4883±0.0003 d and Pc=9.4835±0.0002 d (|P b-P c| = 0.0048±0.0005 d), radii of R ₚ,b=2.8933⁺⁰.¹¹⁴⁷₋₀.₁₁₆₇\\,R_⊕ and R ₚ,c=3.2528⁺⁰.¹¹⁹⁴₋₀.₁₂₃₀\\,R_⊕. Their phase separation is 174.96′, placing the pair near opposition rather than in the classical L4/L5 Trojan points. Standard photometric and astrometric vetting disfavors several common false-positive scenarios. Dynamically, if the two signals were interpreted as two normal planets on two separate nearby orbits, the system would be dynamically implausible, with a mutual-Hill separation of only Δ eq0.011, but is compatible with a near-opposition 1:1 co-orbital configuration. The estimated masses satisfy the Gascheau-Routh co-orbital stability criterion, and numerical co-orbital tests show that near-opposition, horseshoe-like configurations can remain coherent over the simulated baseline. TTV forecasts predict large, coherent, anti-correlated timing variations so long-baseline observations should reveal large anti-correlated transit-timing variations, while RV/Trojan phase-offset diagnostics are expected to have reduced sensitivity for a near-opposition configuration. We conclude that the EPIC 212700926 system is the first robust near-opposition horseshoe-like co-orbital candidate pair, requiring future TTV-aware photometric and phase-aware RV follow-up for confirmation.",
       "authors": [
-        "Federico Velardo",
-        "Giuseppe Conzo"
+        "D. del Ser",
+        "R. Martínez",
+        "O. Fors",
+        "C. Ziegler",
+        "J. Ou",
+        "R. Riddle",
+        "C. Baranec"
       ],
       "categories": [
-        "astro-ph.EP"
+        "astro-ph.EP",
+        "astro-ph.IM"
       ],
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "pdf_link": "https://arxiv.org/pdf/2612.10001v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.10001v1",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13025v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13025v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 9,
+      "tweetability_score": 10,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -229,186 +126,81 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.10001v1/2612.10001v1/Fig1_transit_diagnostics.png"
+      "figure_url": "https://arxiv.org/html/2612.13025v1/2612.13025v1/212700926_TLSi01_candidate_summary_final.png"
     },
     {
-      "id": "2612.08216v1",
-      "title": "New Backyard Worlds: Planet 9 Discoveries and Roman Space Telescope Substellar Object Colors",
-      "abstract": "We present the spectroscopic follow-up of 200 ultracool and brown dwarf candidates identified by citizen scientists in the Backyard Worlds: Planet 9 collaboration, 81 of which are new discoveries. We individually discuss 25 objects showing signs of youth, 23 with indicators of low metallicity, and 5 with blended spectral binarity signatures. For the young objects, we assess their young moving group membership probabilities using BANYAN Σ and estimate masses for 11 of them between 13 - 46 M Juₚ. We also present metallicity estimates for T subdwarfs. We highlight the discovery of an extreme L subdwarf, CWISE J225146.07-460704.9, which we type as an esdL5±2 and is likely a member of the Galactic halo with [M/H]=-1.63⁺⁰.²¹₋₀.₂₀ dex and v_tan=503⁺⁸⁷₋₆₇ km/s. We supplement our spectroscopic sample with archival near infrared spectra from the SIMPLE archive and compute Roman Space Telescope synthetic colors in the F106, F129, F158, and F213 bandpasses. From the synthetic colors, we fit color-spectral type polynomial relations for the young, field, and subdwarf objects separately. The resulting polynomials are a useful tool in characterizing and interpreting known and new brown dwarfs in early Roman observations.",
+      "id": "2612.13499v1",
+      "title": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes",
+      "abstract": "We present the analysis of ten TESS objects-of-interest (TOIs) residing within the radius-period parameter space known as the 'Neptunian desert'. Planet candidates in the Neptunian desert are highly susceptible to hierarchical triple system (HTS) false positives. HTSs have a compact inner binary and a more distant outer tertiary star. They particularly affect the Neptunian desert as the inner binaries often have periods in the same range as the desert, and contamination from the outer tertiary makes the binary eclipses shallow enough to resemble a planetary transit. HTSs present as flat lines in radial velocity measurements, as the long-period tertiary star typically dominates the light, and hence are a difficult form of false positive in large transit surveys such as the Transiting Exoplanet Survey Satellite (TESS). We performed simultaneous multi-wavelength observations of a sample of Neptunian desert TOIs with MuSCAT3 and 4 to assess the chromaticity of their transits and validate the best candidates for radial velocity follow-up. Combining this with TESS photometry, we validate TOI-3255 b as a planet and identify the nature of the other TOIs. We perform a joint fit of the validated planet to constrain its planetary parameters. We find a high fraction of the remaining false positives to be chromatic blended eclipses and confirm two to be HTSs. We use two vetting pipelines, triceratops+ and RAVEN, to further corroborate our findings. We compare the efficacy of the two vetting pipelines and discuss how our findings should impact follow-up strategies for Neptunian desert planet candidates.",
       "authors": [
-        "Easton J. Honaker",
-        "John E. Gizis",
-        "Austin Rothermich",
-        "Adam C. Schneider",
-        "Jacqueline K. Faherty",
-        "Marc J. Kuchner",
-        "J. Davy Kirkpatrick",
-        "Aaron M. Meisner",
-        "Kelle L. Cruz",
-        "Jonathan Gagné",
-        "Adam J. Burgasser",
-        "Daniella C. Bardalez Gagliuffi",
-        "Christian Aganze",
-        "Michaela B. Allen",
-        "Katelyn Allers",
-        "Juan Carlos Beamín",
-        "Thomas P. Bickle",
-        "Emily Calamari",
-        "Dan Caselden",
-        "Roman Gerasimov",
-        "Eileen C. Gonzales",
-        "Chih-Chun Hsu",
-        "Austin Humphreys",
-        "Preethi Karpoor",
-        "Rocio Kiman",
-        "Mark Popinchalk",
-        "Grady Robbins",
-        "Emma Softich",
-        "Genaro Suárez",
-        "Christopher A. Theissen",
-        "Johanna M. Vos",
-        "Nikolaj Stevnbak Andersen",
-        "Paul Beaulieu",
-        "Martin Bilsing",
-        "Guillaume Colin",
-        "Tristan Leleux",
-        "Sam Deen",
-        "Alexandru Dereveanco",
-        "Christoph Franck",
-        "Jean Marc Gantier",
-        "Sam Goodman",
-        "Leopold Gramaize",
-        "Les Hamlet",
-        "Ken Hinckley",
-        "Peter Jałowiczor",
-        "Martin Kabatnik",
-        "Frank Kiwy",
-        "Tarun Kota",
-        "Hugo A. Durantini Luca",
-        "David W. Martin",
-        "William Pendrill",
-        "Tapani Plathan",
-        "Benjamin Pumphrey",
-        "Arttu Sainio",
-        "Jörg Schümann",
-        "Karl Selg-Mann",
-        "Andres G. Stenner",
-        "Guoyou Sun",
-        "Christopher Tanner",
-        "Vinod Thakur",
-        "Melina Thevenot",
-        "Nikita V. Voloshin",
-        "Zbigniew Wędracki",
-        "The Backyard Worlds",
-        ":",
-        "Planet 9 Collaboration"
+        "Isobel S. Lockley",
+        "David J. Armstrong",
+        "Kaiming Cui",
+        "Karen A. Collins",
+        "Andreas Hadjigeorghiou",
+        "Yoshi N. E. Eschen",
+        "Morgan A. Mitchell",
+        "Colin Littlefield",
+        "Robert J. S. Airey",
+        "Ioannis Apergis",
+        "Khalid Barkaoui",
+        "James A. Blake",
+        "Sarah Deveny",
+        "Akihiko Fukui",
+        "Steve B. Howell",
+        "Ismael Mireles",
+        "Norio Narita",
+        "Richard P. Schwarz",
+        "Avi Shporer",
+        "Gregor Srdoc",
+        "Keivan G. Stassun",
+        "Carl Ziegler"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13499v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13499v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 5,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.13499v1/2612.13499v1/Images/nep_des_paperplot.png"
+    },
+    {
+      "id": "2612.12413v1",
+      "title": "Probing the inner disks of previously unresolved Herbig stars with near-infrared interferometry",
+      "abstract": "The inner regions of protoplanetary disks around Herbig stars, where dust sublimates, require the milliarcsecond resolution of near-infrared interferometry. Previous surveys concentrated on the best-studied Herbig stars, so much of the known population has no resolved constraint on its inner disk. We present a near-infrared interferometric survey of 13 Herbig stars whose inner disks had not been resolved before, characterising their sizes, morphologies and multiplicity, searching for resolved Br-gamma emission, and testing the size-luminosity relation of brighter Herbigs. Eleven targets (d = 268-465 pc) were observed with VLTI/GRAVITY in the K band (R 500) and two with CHARA/MIRCX-MYSTIC. We modelled squared visibilities and closure phases with PMOIRED, derived companion detection limits, searched the acquisition images for wide companions, and modelled the Br-gamma line. All 13 targets are resolved, with Rin of 0.36-4.1 au across L 4-240 Lsun. Most lie above the sublimation radius by factors of 3-20; for targets not fully resolved at our longest baseline the stellar flux fraction and disk size remain degenerate, so the sizes carry a model-dependent systematic. We resolve two close binaries and recover the wide Gaia companion of HD 287823 at 808 au; upper limits on the rest span 44-429 M_Jup. Br-gamma is resolved in HD 290770 and HD 37357, more compact than the continuum and, for HD 290770, inside the sublimation radius; both are strong accretors. We identify two transition disk candidates and detect a brightening of the inner disk of the dipper V1650 Ori, where the disk-to-star flux ratio rises by 2.8 while the optical photosphere stays unobscured. HIP 3401 is disk-dominated with a flat slope and compact size reminiscent of FUors. Establishing how far the emission exceeds the sublimation scale requires longer baselines that separate the stellar and circumstellar flux directly.",
+      "authors": [
+        "Anuroop Dasgupta",
+        "Aaron Labdon",
+        "Miguel Vioque",
+        "Abigail J. Frost",
+        "Evgenia Koumpia",
+        "John D. Monnier",
+        "Narsireddy Anugu",
+        "Tyler Gardner",
+        "Mayra Gutierrez",
+        "Noura Ibrahim",
+        "Stefan Kraus"
       ],
       "categories": [
         "astro-ph.SR",
         "astro-ph.EP",
         "astro-ph.GA"
       ],
-      "published": "2026-12-04",
-      "updated": "2026-12-04",
-      "pdf_link": "https://arxiv.org/pdf/2612.08216v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.08216v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 8,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.08216v1/2612.08216v1/BIGMAP_1204update.png"
-    },
-    {
-      "id": "2612.10087v1",
-      "title": "Reversing the Roles of Signal and Noise: Modeling Noise in Astronomical Images without Paired Data",
-      "abstract": "Many scientific instruments produce structured noise that contaminates the signal of interest and cannot be observed in isolation, ruling out standard supervised denoising. We propose BEAM (Background Estimation via Additive Modeling), a generative framework for modeling complex noise in these settings. As ground truth noise observations are unavailable, BEAM learns a generative model of the clean signal and uses it to score candidate noise estimates by how plausible the underlying signal looks. Score matching on signal data gives the gradient of this likelihood, which drives Langevin dynamics that refine a coarse classical estimate of the noise into a more accurate one. We further show that when metadata governing the noise is known in advance, a separate conditional flow model predicts the noise from that metadata alone, enabling pre-observation forecasting of the noise. We instantiate BEAM on stray light in NASA's Transiting Exoplanet Survey Satellite (TESS), where contamination from the Earth and Moon obscures stellar signals. BEAM produces cleaner stray light estimates than the filtering tool used in current TESS pipelines. Using only spacecraft-Earth-Moon geometry, BEAM also forecasts the stray-light pattern across the TESS observing window for the interstellar comet 3I/ATLAS before the observations were taken; the forecast informed the pointing used by the mission. These results support prospective scheduling of time-critical observations and a path to recovering faint signals that current pipelines discard.",
-      "authors": [
-        "Drew Tufto",
-        "Daniel Muthukrishna"
-      ],
-      "categories": [
-        "cs.LG",
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "pdf_link": "https://arxiv.org/pdf/2612.10087v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.10087v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 5,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.10087v1/2612.10087v1/beam_overview.png"
-    },
-    {
-      "id": "2612.09294v1",
-      "title": "Observational Signatures of MHD Winds in Protoplanetary Disks",
-      "abstract": "Magnetized winds can drive accretion in protoplanetary disks, but their observational signatures remain uncertain. We use global, axisymmetric non-ideal magnetohydrodynamic simulations and synthetic ¹²CO J=2--1 and [C I] 1--0 observations to test how field strength, far-ultraviolet (FUV) shielding, and disk evolution affect wind signatures. Near systemic velocity, poloidal wind motion distorts the Keplerian emission lobes into spiral-shaped features in channel maps. The [C I] features are clearest for initial midplane plasma beta values (β₀) between 2.5×10³ and 5×10³. The ¹²CO maps show spirals only in the strongest-field fiducial model (β₀=1.25×10³). Deeper FUV penetration shifts emission into slower, rotation-dominated gas and can erase the apparent spirals even while the wind persists. In the two strongest-field models, spirals dim over 10⁴ yr after peak brightness, partly as CO columns decline. They remain visible through the end of the simulations ( 28,000 yr). Aligned Hall drift and higher stellar X-ray luminosity can promote asymmetries across the disk midplane, yielding lopsided [C I] channel maps. Winds fill the central dip of the integrated [C I] profile and can mimic microturbulent broadening, while ¹²CO largely retains a double-peaked profile. Ambipolar heating of the midplane current layer produces narrow, bright ¹²CO stripes in the two strongest-field runs. Our sensitivity estimates favor deep ALMA Band 8 observations at 0.2 to 0.3 arcsec angular resolution to recover extended [C I] wind signatures. In ¹²CO, the narrow stripes are the most promising targets and require resolution finer than 0.1 arcsec to resolve the heated accretion layer.",
-      "authors": [
-        "Marius Lehmann",
-        "Jacob B. Simon",
-        "Kevin Flaherty",
-        "A. Meredith Hughes",
-        "Charles J. Law"
-      ],
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "published": "2026-12-06",
-      "updated": "2026-12-06",
-      "pdf_link": "https://arxiv.org/pdf/2612.09294v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.09294v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 5,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.09294v1/2612.09294v1/bfield_rhovr_bet5e4_and_lic_weak_strong_bet5e4_bet5e3_combined_ab_STAGE_11_SPONGE_snap0100_lic12AU.png"
-    },
-    {
-      "id": "2612.08608v1",
-      "title": "The Radial Variation of Suprathermal Particles in Stream Interaction Regions: Comparisons between Solar Orbiter, ACE, and STEREO-A",
-      "abstract": "With the launch of Solar Orbiter, the intensity and composition of suprathermal particles have been sampled within the inner heliosphere at distances between 0.3 and 1 au. This includes a multitude of observations of suprathermal ions associated with stream interaction regions (SIRs) measured by the Solar Orbiter Energetic Particle Detector, with corresponding observations at 1 au from the Ultra-Low-Energy Isotope Spectrometer on the Advanced Composition Explorer mission and the Suprathermal Ion Telescope on the Solar-Terrestrial Relations Observatory-Ahead spacecraft. Comparing observations between these spacecraft enables a statistical view of the radial variations of SIR-associated suprathermal particles, allowing for greater insight into energetic particle transport within the inner heliosphere. The observed radial trends agree well with that found by M. A. I. Van Hollebeke et al. but indicate a smaller modulation of particle spectra due to transport than predicted by L. A. Fisk & M. A. Lee. This possible difference between the observed empirical relationship and theoretical formulation may arise from either sub-Parker spiral topology in the rarefaction region and/or a velocity-dependent, rather than rigidity or explicit species-dependent, diffusion treatment in L. A. Fisk & M. A. Lee.",
-      "authors": [
-        "Robert C. Allen",
-        "George C. Ho",
-        "Glenn M. Mason",
-        "Athanasios Kouloumvakos",
-        "Gang Li",
-        "Rachael J. Filwett",
-        "Maher Dayeh",
-        "Malik H. Walker",
-        "Sarah K. Vines",
-        "Robert F. Wimmer-Schweingruber",
-        "Javier Rodriguez-Pacheco"
-      ],
-      "categories": [
-        "physics.space-ph",
-        "astro-ph.EP",
-        "astro-ph.SR"
-      ],
-      "published": "2026-12-05",
-      "updated": "2026-12-05",
-      "pdf_link": "https://arxiv.org/pdf/2612.08608v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.08608v1",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.12413v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.12413v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 0,
       "summary": "",
@@ -419,7 +211,7 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.08608v1/2612.08608v1/Example_SIR_v2.png"
+      "figure_url": "https://arxiv.org/html/2612.12413v1/2612.12413v1/01_HR_diagram_stapper.png"
     }
   ]
 }

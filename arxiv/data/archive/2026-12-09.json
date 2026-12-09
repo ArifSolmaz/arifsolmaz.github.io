@@ -1,0 +1,217 @@
+{
+  "announcement_date": "2026-12-09",
+  "updated_at": "2026-12-09T14:03:41.786174+00:00",
+  "category": "astro-ph.EP",
+  "paper_count": 6,
+  "papers": [
+    {
+      "id": "2612.13446v1",
+      "title": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars",
+      "abstract": "Martian soil life could persist today by aerotrophy, obtaining energy through oxidation of atmospheric H₂ and CO, as microorganisms in Earth's soils do. These gases are the primary energy sources of some Antarctic desert soil communities. An illustrative comparison at matched temperature and pore size gives Martian regolith about 17 times the H₂ delivery and 200 times the combined H₂ and CO chemical power of Antarctic soil. Such life leaves an atmospheric signature: on Earth, soil microorganisms account for about 73 percent of atmospheric H₂ removal. Analogous sinks may already be reflected in the H₂ buildup in a recent model of the Martian atmosphere and in the lower CO abundance measured at Gale crater than retrieved from orbit. At Gale, CO is lowest in the cold, humid season and strongly correlates with daily maximum ground temperature (Pearson r = 0.86). If the real H₂ inventory is steady and the other modeled rates are correct, balancing this buildup requires an additional sink of about 3×10⁸ kg H₂ per Earth year, about ten times the largest uptake earlier models allowed. If the Martian sink is real and biological, the Martian biosphere may be large. Martian life would have to overcome environmental stresses beyond the demonstrated limits of life as we know it. However, evidence that these limits are universal is not very strong, and life may have evolved to survive on Mars. Mars's prolonged drying, interrupted by wetter intervals, could have provided much stronger selection and greater evolutionary opportunity for metabolism at low water activity than Earth's generally wetter environments. The proposed IMPRESS-derived Gungnir mission would test aerotrophy directly in shallow Martian regolith, with isotope tracers and abiotic controls. The network of small planetary penetrators may be deployed quickly, potentially before Tianwen-3 returns samples.",
+      "authors": [
+        "Jan Spacek"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13446v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13446v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 40,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800&q=80"
+    },
+    {
+      "id": "2612.13102v1",
+      "title": "PDS70: A Scaled Version of the Early Solar System",
+      "abstract": "High-resolution ALMA observations reveal that ringed structures are common in protoplanetary disks, suggesting that planet formation proceeds in spatially discrete reservoirs. Cosmochemical and dynamical constraints indicate that the solar system followed this pattern, with two chemically distinct non-carbonaceous (NC) rings in the terrestrial planet region-both interior to ≈ 2 au-and at least one exterior carbonaceous (CC) reservoir from which the giant planets formed. Building on recent models that reproduce the terrestrial planets' masses and orbits via convergent migration in a MHD wind-depleted disk, we follow this two-source NC-ring framework to quantify dust production during terrestrial planet accretion. We perform N-body simulations of accretion during the protoplanetary disk phase while modeling collisional fragmentation and assuming that the NC rings were isolated from an influx of outer-CC solids. We find that collisions between growing embryos and planetesimals generate a sustained steady-state population of dust at median rates of 0.03-0.14 M⊕ My⁻¹ (up to 0.13-0.34 M⊕ My⁻¹). Estimates of dust dynamical lifetime further indicate that the steady-state of dust mass expected to survive in the system over million year timescale could reach 0.01-0.03 M⊕, closely matching estimates of the lower boundary of dust mass in the inner disk of the protoplanetary system PDS 70 (0.04-0.31 M⊕). This provides evidence that the young solar system, in its protoplanetary disk phase, would broadly appear to ALMA as a collisionally generated dusty inner disk inside a broad disk cavity opened by two giant planets, thus making PDS 70 a scaled version of our early solar system.",
+      "authors": [
+        "Rogerio Deienno",
+        "Alessandro Morbidelli",
+        "David Nesvorny"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13102v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13102v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 16,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.13102v1/2612.13102v1/Fig1.png"
+    },
+    {
+      "id": "2612.13527v1",
+      "title": "Solving the Herbig lifetime problem with replenishment and suppressed mm-continuum emission",
+      "abstract": "A recent census of discs around nearby Herbig stars has offered great opportunity for modelling, and a puzzling lifetime problem; not just for individual outliers, but for the Herbig population as a whole. Here we consider what is required to reconcile the apparent high accretion rates and low dust masses around the stars of mass 1.5-4\\,M_☉ that continue hosting discs for 4 Myr. We develop simple extensions of the canonical magnetohydrodynamic (MHD) wind and viscously driven disc evolution models to emulate accretion bursts, increasing accretion rates with age and replenishment of the disc from the interstellar medium (ISM). We fit the observed population using a surrogate convolutional neural network model (CNN) coupled with nested sampling, which allows us to fully explore the complex parameter space. Neither MHD wind nor viscous models can reproduce the inferred system properties. Variable accretion models require extremely high initial disc masses and predict high-mass, low-accretion-rate systems that are not present in the observed sample. Instead, we find that both late-stage infall at a rate 10⁻⁷\\, M_☉ yr⁻¹ over Myr time-scales and lower mm-continuum fluxes than canonically expected (10⁻² dust-to-gas ratio) are required to solve the lifetime problem. We review the limitations of our approach and discuss alternative solutions, including systemic errors in observed accretion rates. Whatever the solution may be it is clear that the Herbig lifetime problem is an important challenge for the field of planet formation.",
+      "authors": [
+        "Andrew J. Winter",
+        "Lucas M. Stapper",
+        "Miguel Vioque",
+        "Myriam Benisty",
+        "Alice S. Booth",
+        "Sierra L. Grant",
+        "Michiel R. Hogerheijde",
+        "Álvaro Ribas",
+        "Jonathan P. Williams",
+        "David J. Wilner"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13527v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13527v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 12,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.13527v1/2612.13527v1/visc_test_overview.png"
+    },
+    {
+      "id": "2612.13025v1",
+      "title": "TFAW survey III: EPIC 212700926, a co-orbital candidate system from K2",
+      "abstract": "We present the detection and vetting of two candidate sub-Neptunes in a co-orbital configuration around EPIC 212700926. The planets, EPIC 212700926.01 and EPIC 212700926.02, have nearly identical periods of Pb=9.4883±0.0003 d and Pc=9.4835±0.0002 d (|P b-P c| = 0.0048±0.0005 d), radii of R ₚ,b=2.8933⁺⁰.¹¹⁴⁷₋₀.₁₁₆₇\\,R_⊕ and R ₚ,c=3.2528⁺⁰.¹¹⁹⁴₋₀.₁₂₃₀\\,R_⊕. Their phase separation is 174.96′, placing the pair near opposition rather than in the classical L4/L5 Trojan points. Standard photometric and astrometric vetting disfavors several common false-positive scenarios. Dynamically, if the two signals were interpreted as two normal planets on two separate nearby orbits, the system would be dynamically implausible, with a mutual-Hill separation of only Δ eq0.011, but is compatible with a near-opposition 1:1 co-orbital configuration. The estimated masses satisfy the Gascheau-Routh co-orbital stability criterion, and numerical co-orbital tests show that near-opposition, horseshoe-like configurations can remain coherent over the simulated baseline. TTV forecasts predict large, coherent, anti-correlated timing variations so long-baseline observations should reveal large anti-correlated transit-timing variations, while RV/Trojan phase-offset diagnostics are expected to have reduced sensitivity for a near-opposition configuration. We conclude that the EPIC 212700926 system is the first robust near-opposition horseshoe-like co-orbital candidate pair, requiring future TTV-aware photometric and phase-aware RV follow-up for confirmation.",
+      "authors": [
+        "D. del Ser",
+        "R. Martínez",
+        "O. Fors",
+        "C. Ziegler",
+        "J. Ou",
+        "R. Riddle",
+        "C. Baranec"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13025v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13025v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 10,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.13025v1/2612.13025v1/212700926_TLSi01_candidate_summary_final.png"
+    },
+    {
+      "id": "2612.13499v1",
+      "title": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes",
+      "abstract": "We present the analysis of ten TESS objects-of-interest (TOIs) residing within the radius-period parameter space known as the 'Neptunian desert'. Planet candidates in the Neptunian desert are highly susceptible to hierarchical triple system (HTS) false positives. HTSs have a compact inner binary and a more distant outer tertiary star. They particularly affect the Neptunian desert as the inner binaries often have periods in the same range as the desert, and contamination from the outer tertiary makes the binary eclipses shallow enough to resemble a planetary transit. HTSs present as flat lines in radial velocity measurements, as the long-period tertiary star typically dominates the light, and hence are a difficult form of false positive in large transit surveys such as the Transiting Exoplanet Survey Satellite (TESS). We performed simultaneous multi-wavelength observations of a sample of Neptunian desert TOIs with MuSCAT3 and 4 to assess the chromaticity of their transits and validate the best candidates for radial velocity follow-up. Combining this with TESS photometry, we validate TOI-3255 b as a planet and identify the nature of the other TOIs. We perform a joint fit of the validated planet to constrain its planetary parameters. We find a high fraction of the remaining false positives to be chromatic blended eclipses and confirm two to be HTSs. We use two vetting pipelines, triceratops+ and RAVEN, to further corroborate our findings. We compare the efficacy of the two vetting pipelines and discuss how our findings should impact follow-up strategies for Neptunian desert planet candidates.",
+      "authors": [
+        "Isobel S. Lockley",
+        "David J. Armstrong",
+        "Kaiming Cui",
+        "Karen A. Collins",
+        "Andreas Hadjigeorghiou",
+        "Yoshi N. E. Eschen",
+        "Morgan A. Mitchell",
+        "Colin Littlefield",
+        "Robert J. S. Airey",
+        "Ioannis Apergis",
+        "Khalid Barkaoui",
+        "James A. Blake",
+        "Sarah Deveny",
+        "Akihiko Fukui",
+        "Steve B. Howell",
+        "Ismael Mireles",
+        "Norio Narita",
+        "Richard P. Schwarz",
+        "Avi Shporer",
+        "Gregor Srdoc",
+        "Keivan G. Stassun",
+        "Carl Ziegler"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.13499v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.13499v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 5,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.13499v1/2612.13499v1/Images/nep_des_paperplot.png"
+    },
+    {
+      "id": "2612.12413v1",
+      "title": "Probing the inner disks of previously unresolved Herbig stars with near-infrared interferometry",
+      "abstract": "The inner regions of protoplanetary disks around Herbig stars, where dust sublimates, require the milliarcsecond resolution of near-infrared interferometry. Previous surveys concentrated on the best-studied Herbig stars, so much of the known population has no resolved constraint on its inner disk. We present a near-infrared interferometric survey of 13 Herbig stars whose inner disks had not been resolved before, characterising their sizes, morphologies and multiplicity, searching for resolved Br-gamma emission, and testing the size-luminosity relation of brighter Herbigs. Eleven targets (d = 268-465 pc) were observed with VLTI/GRAVITY in the K band (R 500) and two with CHARA/MIRCX-MYSTIC. We modelled squared visibilities and closure phases with PMOIRED, derived companion detection limits, searched the acquisition images for wide companions, and modelled the Br-gamma line. All 13 targets are resolved, with Rin of 0.36-4.1 au across L 4-240 Lsun. Most lie above the sublimation radius by factors of 3-20; for targets not fully resolved at our longest baseline the stellar flux fraction and disk size remain degenerate, so the sizes carry a model-dependent systematic. We resolve two close binaries and recover the wide Gaia companion of HD 287823 at 808 au; upper limits on the rest span 44-429 M_Jup. Br-gamma is resolved in HD 290770 and HD 37357, more compact than the continuum and, for HD 290770, inside the sublimation radius; both are strong accretors. We identify two transition disk candidates and detect a brightening of the inner disk of the dipper V1650 Ori, where the disk-to-star flux ratio rises by 2.8 while the optical photosphere stays unobscured. HIP 3401 is disk-dominated with a flat slope and compact size reminiscent of FUors. Establishing how far the emission exceeds the sublimation scale requires longer baselines that separate the stellar and circumstellar flux directly.",
+      "authors": [
+        "Anuroop Dasgupta",
+        "Aaron Labdon",
+        "Miguel Vioque",
+        "Abigail J. Frost",
+        "Evgenia Koumpia",
+        "John D. Monnier",
+        "Narsireddy Anugu",
+        "Tyler Gardner",
+        "Mayra Gutierrez",
+        "Noura Ibrahim",
+        "Stefan Kraus"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "pdf_link": "https://arxiv.org/pdf/2612.12413v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.12413v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.12413v1/2612.12413v1/01_HR_diagram_stapper.png"
+    }
+  ]
+}
