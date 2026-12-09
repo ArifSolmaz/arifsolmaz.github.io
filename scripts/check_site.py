@@ -93,6 +93,25 @@ if "sky-time-rate" not in (ROOT / "index.html").read_text(encoding="utf-8") or "
     errors.append("sky time-rate control is missing")
 if "getInfo('phase')" not in sky or "Phase note" not in sky:
     errors.append("sky phase info is missing")
+if "surveys/sso/moon',key:'default'" in sky or 'surveys/sso/moon",key:"default"' in sky:
+    errors.append("assets/sky.js: Moon survey must never be the default planet texture")
+if "LOCAL_SKY_CULTURE" not in sky or "skycultures/western" not in sky:
+    errors.append("assets/sky.js: local Western sky culture support is missing")
+if "stellarium-web-engine.js?v=" not in sky or "stellarium-web-engine.wasm?v=" not in sky:
+    errors.append("assets/sky.js: Stellarium engine assets are not cache-versioned")
+
+for path in CORE:
+    html = path.read_text(encoding="utf-8")
+    if "/assets/site.css?v=" not in html:
+        errors.append(f"{path.relative_to(ROOT)}: site.css is not cache-versioned")
+    if "/assets/site.js?v=" not in html:
+        errors.append(f"{path.relative_to(ROOT)}: site.js is not cache-versioned")
+if "/assets/sky.js?v=" not in home:
+    errors.append("index.html: sky.js is not cache-versioned")
+
+vendor = (ROOT / ".github" / "workflows" / "vendor-stellarium-skydata.yml").read_text(encoding="utf-8")
+if "skycultures/western" not in vendor or "index.json" not in vendor:
+    errors.append("vendor-stellarium-skydata.yml: Western sky culture is not vendored")
 
 try:
     posts = json.loads((ROOT / "blog" / "posts.json").read_text(encoding="utf-8"))

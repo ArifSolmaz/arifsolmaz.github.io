@@ -32,11 +32,14 @@ jobs:
           mkdir -p site/assets/stellarium/skydata
           cp -a engine/apps/test-skydata/stars site/assets/stellarium/skydata/
           cp -a engine/apps/test-skydata/surveys site/assets/stellarium/skydata/
+          mkdir -p site/assets/stellarium/skydata/skycultures
+          cp -a engine/apps/test-skydata/skycultures/western site/assets/stellarium/skydata/skycultures/
 
           test -s site/assets/stellarium/skydata/stars/properties
           test -s site/assets/stellarium/skydata/surveys/milkyway/properties
           test -s site/assets/stellarium/skydata/surveys/sso/moon/properties
           test -s site/assets/stellarium/skydata/surveys/sso/sun/properties
+          test -s site/assets/stellarium/skydata/skycultures/western/index.json
 
           echo "Vendored sky-data size:"
           du -sh site/assets/stellarium/skydata

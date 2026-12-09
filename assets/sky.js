@@ -12,13 +12,16 @@
   const close = document.getElementById('sky-close');
   const locationButton = document.getElementById('sky-location');
 
+  const ASSET_VERSION = '20261209-0515';
   const LOCAL_DATA = '/assets/stellarium/skydata/';
   const UPSTREAM_DATA = 'https://raw.githubusercontent.com/Stellarium/stellarium-web-engine/master/apps/test-skydata/';
-  const SKY_CULTURE = 'https://raw.githubusercontent.com/Stellarium/stellarium-web-engine/master/apps/test-skydata/skycultures/western';
+  const LOCAL_SKY_CULTURE = LOCAL_DATA + 'skycultures/western';
+  const UPSTREAM_SKY_CULTURE = UPSTREAM_DATA + 'skycultures/western';
 
   let engine = null;
   let enginePromise = null;
   let dataBase = null;
+  let skyCultureBase = null;
   let position = {lat:41.0082,lng:28.9784,label:'Istanbul'};
   let clockBase = 0;
   let clockBaseMJD = 0;
@@ -221,6 +224,31 @@
     throw new Error('Stellarium sky data unavailable');
   }
 
+  async function skyCultureIsUsable(base){
+    try{
+      const response = await fetch(base + '/index.json',{mode:'cors',cache:'force-cache'});
+      return response.ok;
+    }catch(err){
+      return false;
+    }
+  }
+
+  async function resolveSkyCulture(){
+    if(skyCultureBase) return skyCultureBase;
+
+    if(await skyCultureIsUsable(LOCAL_SKY_CULTURE)){
+      skyCultureBase = LOCAL_SKY_CULTURE;
+      return skyCultureBase;
+    }
+
+    if(await skyCultureIsUsable(UPSTREAM_SKY_CULTURE)){
+      skyCultureBase = UPSTREAM_SKY_CULTURE;
+      return skyCultureBase;
+    }
+
+    return null;
+  }
+
   async function configureSkyData(stel){
     const base = await resolveDataBase();
     const core = stel.core;
@@ -229,13 +257,15 @@
     core.milkyway.addDataSource({url:base+'surveys/milkyway'});
     core.planets.addDataSource({url:base+'surveys/sso/moon',key:'moon'});
     core.planets.addDataSource({url:base+'surveys/sso/sun',key:'sun'});
-    core.planets.addDataSource({url:base+'surveys/sso/moon',key:'default'});
 
-    try{
-      core.skycultures.addDataSource({url:SKY_CULTURE,key:'western'});
-      core.skycultures.current_id='western';
-    }catch(err){
-      console.warn('Sky culture unavailable',err);
+    const culture = await resolveSkyCulture();
+    if(culture){
+      try{
+        core.skycultures.addDataSource({url:culture,key:'western'});
+        core.skycultures.current_id='western';
+      }catch(err){
+        console.warn('Sky culture unavailable',err);
+      }
     }
 
     return base;
@@ -252,7 +282,7 @@
       }
 
       const script = document.createElement('script');
-      script.src = '/assets/stellarium/stellarium-web-engine.js';
+      script.src = '/assets/stellarium/stellarium-web-engine.js?v=' + ASSET_VERSION;
       script.async = true;
       script.onerror = () => reject(new Error('Stellarium engine unavailable'));
       script.onload = () => {
@@ -262,7 +292,7 @@
         }
 
         StelWebEngine({
-          wasmFile:'/assets/stellarium/stellarium-web-engine.wasm',
+          wasmFile:'/assets/stellarium/stellarium-web-engine.wasm?v=' + ASSET_VERSION,
           canvas,
           onReady(stel){
             engine = stel;
