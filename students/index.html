@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Student Research Projects — Arif Solmaz</title>
+<meta name="description" content="Spring 2027 research-project ideas with Arif Solmaz for undergraduate and MSc students interested in exoplanets, scientific computing and data analysis.">
+<link rel="canonical" href="https://arifsolmaz.github.io/students/">
+<link rel="icon" href="/favicon.png">
+<meta name="theme-color" content="#050a12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Student Research Projects — Arif Solmaz">
+<meta property="og:description" content="Concrete Spring 2027 starting points for undergraduate and MSc research in exoplanets, scientific computing and data analysis.">
+<meta property="og:url" content="https://arifsolmaz.github.io/students/">
+<meta property="og:image" content="https://arifsolmaz.github.io/assets/images/milky-way-hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header is-sticky">
+  <div class="shell header-inner">
+    <a class="brand" href="/">Arif <span>Solmaz</span></a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false">Menu</button>
+    <nav class="main-nav" id="main-nav" data-main-nav aria-label="Main navigation">
+      <a href="/">Home</a><a href="/lab/">Research</a><a href="/publications/">Publications</a><a href="/students/" aria-current="page">Students</a><a href="/courses/">Teaching</a><a href="/blog/">Writing</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="shell">
+      <p class="kicker">Spring 2027 · Research supervision</p>
+      <h1 class="page-title">A research project should teach you how to think, not just give you code to run.</h1>
+      <p class="lede">These are starting points for undergraduate and MSc students who want to work with real scientific data, uncertainty and reproducible computation. You do not need to arrive as an expert programmer.</p>
+      <div class="button-row" style="margin-top:28px"><a class="button primary" href="#projects">See project ideas ↓</a><a class="button" href="#apply">How to contact me</a><a class="button" href="/courses/">Course materials</a></div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="shell">
+      <div class="section-head">
+        <p class="kicker">Possible starting points</p>
+        <div><h2>Projects small enough to begin, open enough to become real research.</h2><p>The exact question can change once we inspect the data. The goal is to learn how a research question becomes a defensible analysis.</p></div>
+      </div>
+      <div class="student-grid">
+        <article class="student-card">
+          <p class="kicker">01 · Exoplanets</p><h2>Measure a public transit light curve</h2>
+          <p>Start from a real public dataset, clean and visualise the time series, fit a transit model, estimate uncertainties and test what changes when modelling choices change.</p>
+          <div class="student-meta"><span class="tag">Python basics</span><span class="tag">good first project</span><span class="tag">photometry</span></div>
+        </article>
+        <article class="student-card">
+          <p class="kicker">02 · Stellar activity</p><h2>How much can a starspot move a transit?</h2>
+          <p>Build controlled simulations of spot-crossing anomalies, recover transit times under different assumptions, and map where systematic timing errors become scientifically important.</p>
+          <div class="student-meta"><span class="tag">Python</span><span class="tag">simulation</span><span class="tag">TTV</span></div>
+        </article>
+        <article class="student-card">
+          <p class="kicker">03 · Methods</p><h2>When does a model become overconfident?</h2>
+          <p>Compare uncertainty estimates from different fitting strategies on synthetic or astronomical data and investigate when apparently precise results stop being reliable.</p>
+          <div class="student-meta"><span class="tag">statistics</span><span class="tag">validation</span><span class="tag">Bayesian</span></div>
+        </article>
+        <article class="student-card">
+          <p class="kicker">04 · Scientific ML</p><h2>Can a machine-learning model explain why it is right?</h2>
+          <p>Use a small scientific image or signal-classification problem to compare predictive accuracy with robustness, calibration and interpretable failure analysis.</p>
+          <div class="student-meta"><span class="tag">ML</span><span class="tag">images/signals</span><span class="tag">interpretability</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-rule">
+    <div class="shell">
+      <div class="section-head"><p class="kicker">What the process looks like</p><div><h2>You will not be handed a finished pipeline.</h2><p>The point is to learn how to turn uncertainty into a sequence of testable decisions.</p></div></div>
+      <ol class="steps">
+        <li><strong>Choose a tractable question.</strong> We reduce the first version until it can be answered with the time and data available.</li>
+        <li><strong>Reproduce a baseline.</strong> Before changing anything, you make one existing or simple result work end-to-end.</li>
+        <li><strong>Stress-test the result.</strong> Change assumptions, inject signals, inspect residuals and actively look for ways the conclusion could fail.</li>
+        <li><strong>Communicate what survived.</strong> The final output is code plus a clear scientific argument, not just a notebook that runs.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-rule" id="apply">
+    <div class="shell about-grid">
+      <div><p class="kicker">How to contact me</p><h2>Write a short, specific email.</h2></div>
+      <div class="about-copy">
+        <p>Include your programme and year, which type of question interests you, any Python/data-analysis experience you already have, and when you would like to start. It is completely fine to say that your experience is limited.</p>
+        <p>Undergraduate students can also ask whether a project could be shaped toward a <strong>TÜBİTAK 2209-A</strong> application.</p>
+        <div class="button-row"><a class="button primary" href="mailto:arif.solmaz@istun.edu.tr">arif.solmaz@istun.edu.tr</a><a class="button" href="/lab/">See my research</a></div>
+        <p class="small" lang="tr" style="margin-top:22px">İSTÜN lisans ve yüksek lisans öğrencileri araştırma projesi için Türkçe de yazabilir. Bölümünüzü, sınıfınızı, ilgilendiğiniz konuyu ve varsa Python/veri analizi deneyiminizi kısaca belirtmeniz yeterli.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><span>© <span data-current-year></span> Arif Solmaz</span><div class="footer-links"><a href="/courses/">Teaching</a><a href="/lab/">Research</a><a href="/publications/">Publications</a></div></div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
