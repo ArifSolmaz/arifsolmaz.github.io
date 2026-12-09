@@ -21,6 +21,13 @@ REQUIRED_ASSETS = [
     ROOT / "assets" / "sky.js",
     ROOT / "assets" / "images" / "milky-way-hero.jpg",
     ROOT / "lab" / "assets" / "spot-crossing.png",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "mercury.png",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "venus.png",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_mars.jpg",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_jupiter.jpg",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_saturn.jpg",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_uranus.jpg",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_neptune.jpg",
 ]
 
 class Inspector(HTMLParser):
