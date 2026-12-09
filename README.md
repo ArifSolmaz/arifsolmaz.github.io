@@ -16,30 +16,30 @@ Personal academic website of Arif Solmaz: research, publications, teaching, stud
 
 ## Shared design system
 
-Core personal-site surfaces use:
+The primary personal-site surfaces use:
 
 - `assets/site.css` — typography, layout, responsive behavior, research and editorial modes
 - `assets/site.js` — accessible navigation and shared interactions
-- `assets/sky.js` — opt-in Stellarium viewer
+- `assets/sky.js` — on-demand Stellarium viewer
 
-The homepage intentionally uses the static Milky Way image for first paint. Stellarium JavaScript/WASM and external sky catalogues are requested only after a visitor chooses **Explore tonight's sky**.
+The homepage deliberately uses the static Milky Way image for first paint. Stellarium JavaScript/WASM and remote sky catalogues are requested only after a visitor chooses **Explore tonight's sky**.
 
 ## Content principles
 
 1. Research questions before credentials.
 2. Selected evidence before exhaustive lists.
 3. Clear paths for researchers, students and public visitors.
-4. Public-facing claims should link to papers, data or authoritative records.
+4. Public-facing research claims should link to papers, data or authoritative records.
 5. Interactive effects must never block reading, navigation or mobile use.
 
 ## Maintenance
 
-Run:
+Run the lightweight structural QA before merging major site changes:
 
 ```bash
 python scripts/check_site.py
 ```
 
-before merging major site changes. GitHub Actions runs the same checks on pull requests that touch the core personal-site files.
+GitHub Actions runs the same checks on pull requests that touch the primary site surfaces.
 
 The blog index is generated from article metadata by `scripts/build_blog_index.py`.
