@@ -118,6 +118,12 @@ if "getInfo('radius')" not in sky or "trueDiameterPx" not in sky or "smoothstep(
     errors.append("planet previews must scale continuously from apparent angular radius")
 if "fovDeg >" in sky:
     errors.append("planet preview must not use a hard FOV pop-in threshold")
+if "forwardTouchToEngine" not in sky or "touch.clientX - rect.left" not in sky or "touch.clientY - rect.top" not in sky:
+    errors.append("mobile touch bridge is missing corrected viewport coordinates")
+if "touchstart',e=>forwardTouchToEngine" not in sky or "capture:true,passive:false" not in sky:
+    errors.append("mobile touch bridge must capture and suppress the broken upstream touch handlers")
+if "gesturechange" in sky or "gestureScale" in sky:
+    errors.append("duplicate Safari gesture zoom path must not coexist with native multi-touch forwarding")
 
 for path in CORE:
     html = path.read_text(encoding="utf-8")
@@ -150,3 +156,9 @@ if errors:
     sys.exit(1)
 
 print(f"Site QA passed: {len(CORE)} core pages and {len(REQUIRED_ASSETS)} required assets checked.")
+
+engine_workflow = (ROOT / ".github" / "workflows" / "build-stellarium-engine.yml").read_text(encoding="utf-8")
+if ".clientX - rect.left" not in engine_workflow or ".clientY - rect.top" not in engine_workflow:
+    errors.append("build-stellarium-engine.yml: mobile touch source patch is missing")
+if "core_get_obj_at(gest->pos[0], gest->pos[1], 24)" not in engine_workflow:
+    errors.append("build-stellarium-engine.yml: mobile tap selection tolerance patch is missing")
