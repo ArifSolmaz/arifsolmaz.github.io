@@ -21,6 +21,13 @@ REQUIRED_ASSETS = [
     ROOT / "assets" / "sky.js",
     ROOT / "assets" / "images" / "milky-way-hero.jpg",
     ROOT / "lab" / "assets" / "spot-crossing.png",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "mercury.png",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "venus.png",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_mars.jpg",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_jupiter.jpg",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_saturn.jpg",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_uranus.jpg",
+    ROOT / "assets" / "stellarium" / "planet-previews" / "obs_neptune.jpg",
 ]
 
 class Inspector(HTMLParser):
@@ -101,6 +108,12 @@ if "stellarium-web-engine.js?v=" not in sky or "stellarium-web-engine.wasm?v=" n
     errors.append("assets/sky.js: Stellarium engine assets are not cache-versioned")
 if "PLANET_PREVIEWS" not in sky or "sky-planet-preview" not in home:
     errors.append("selected-planet close-up layer is missing")
+if "pointAndLock" not in sky or "lockOnObject" not in sky:
+    errors.append("sky selected-object centering/lock support is missing")
+if "addEventListener('wheel'" not in sky or "{passive:false}" not in sky:
+    errors.append("modern trackpad wheel zoom support is missing")
+if "Mercury:'/assets/stellarium/planet-previews/mercury.png" not in sky or "Venus:'/assets/stellarium/planet-previews/venus.png" not in sky:
+    errors.append("Mercury/Venus close-up support is missing")
 
 for path in CORE:
     html = path.read_text(encoding="utf-8")
@@ -115,7 +128,9 @@ vendor = (ROOT / ".github" / "workflows" / "vendor-stellarium-skydata.yml").read
 if "skycultures/western" not in vendor or "index.json" not in vendor:
     errors.append("vendor-stellarium-skydata.yml: Western sky culture is not vendored")
 if "planet-previews" not in vendor or "for planet in mars jupiter saturn uranus neptune" not in vendor:
-    errors.append("vendor-stellarium-skydata.yml: planet previews are not vendored")
+    errors.append("vendor-stellarium-skydata.yml: outer planet previews are not vendored")
+if "mercury.png" not in vendor or "venus.png" not in vendor:
+    errors.append("vendor-stellarium-skydata.yml: Mercury/Venus previews are not vendored")
 
 try:
     posts = json.loads((ROOT / "blog" / "posts.json").read_text(encoding="utf-8"))

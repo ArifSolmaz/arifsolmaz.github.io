@@ -157,6 +157,14 @@ button,input{font:inherit}
   opacity:.98;
   filter:drop-shadow(0 0 18px rgba(255,255,255,.04));
 }
+.sky-planet-preview--disk{
+  aspect-ratio:1;
+  height:auto;
+  object-fit:cover;
+  object-position:center;
+  border-radius:50%;
+  box-shadow:0 0 34px rgba(255,245,220,.08);
+}
 .sky-planet-preview[hidden]{display:none!important}
 .sky-chrome{position:absolute;inset:0;pointer-events:none}
 .sky-top{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;background:linear-gradient(rgba(0,0,0,.72),transparent)}
