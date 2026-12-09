@@ -30,8 +30,8 @@
   let timeRate = 0.1;
   let selectedObjectName = null;
   let selectedObject = null;
-  let lastStandardWheelAt = 0;
   let gestureScale = 1;
+  let gestureActive = false;
   const PLANET_PREVIEWS = {
     Mercury:'/assets/stellarium/planet-previews/mercury.png?v=20261209-0538',
     Venus:'/assets/stellarium/planet-previews/venus.png?v=20261209-0538',
@@ -125,7 +125,11 @@
 
   function zoomAt(factor,x,y){
     if(!engine || !Number.isFinite(factor) || factor <= 0) return;
-    const locked = selectedObject && engine.core.selection === selectedObject;
+    let locked = false;
+    try{
+      const lock = engine.core.lock;
+      locked = !!(selectedObject && lock && (!selectedObject.v || !lock.v || selectedObject.v === lock.v));
+    }catch(err){}
     const zx = locked ? canvas.clientWidth/2 : x;
     const zy = locked ? canvas.clientHeight/2 : y;
     try{
@@ -495,7 +499,7 @@
   canvas.addEventListener('wheel',e=>{
     if(!engine || overlay.hidden) return;
     e.preventDefault();
-    lastStandardWheelAt = performance.now();
+    if(gestureActive) return;
 
     const rect = canvas.getBoundingClientRect();
     const rawDelta = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * rect.height : e.deltaY;
@@ -506,22 +510,19 @@
   },{passive:false});
 
   canvas.addEventListener('mousewheel',e=>{
-    if(performance.now()-lastStandardWheelAt < 50){
-      e.preventDefault();
-      e.stopImmediatePropagation();
-    }
+    e.preventDefault();
+    e.stopImmediatePropagation();
   },{passive:false,capture:true});
 
   canvas.addEventListener('DOMMouseScroll',e=>{
-    if(performance.now()-lastStandardWheelAt < 50){
-      e.preventDefault();
-      e.stopImmediatePropagation();
-    }
+    e.preventDefault();
+    e.stopImmediatePropagation();
   },{passive:false,capture:true});
 
   canvas.addEventListener('gesturestart',e=>{
     if(!engine) return;
     e.preventDefault();
+    gestureActive = true;
     gestureScale = Number(e.scale) || 1;
   },{passive:false});
 
@@ -535,6 +536,7 @@
   },{passive:false});
 
   canvas.addEventListener('gestureend',()=>{
+    gestureActive = false;
     gestureScale = 1;
     requestAnimationFrame(updatePlanetPreview);
   },{passive:true});
