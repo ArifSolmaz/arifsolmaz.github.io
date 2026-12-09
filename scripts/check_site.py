@@ -114,9 +114,8 @@ if "/assets/sky.js?v=" not in home:
 vendor = (ROOT / ".github" / "workflows" / "vendor-stellarium-skydata.yml").read_text(encoding="utf-8")
 if "skycultures/western" not in vendor or "index.json" not in vendor:
     errors.append("vendor-stellarium-skydata.yml: Western sky culture is not vendored")
-for planet in ("mars","jupiter","saturn","uranus","neptune"):
-    if f"obs_${planet}.jpg".replace("${planet}",planet) not in vendor:
-        errors.append(f"vendor-stellarium-skydata.yml: {planet} preview is not vendored")
+if "planet-previews" not in vendor or "for planet in mars jupiter saturn uranus neptune" not in vendor:
+    errors.append("vendor-stellarium-skydata.yml: planet previews are not vendored")
 
 try:
     posts = json.loads((ROOT / "blog" / "posts.json").read_text(encoding="utf-8"))
