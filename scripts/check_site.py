@@ -99,6 +99,8 @@ if "LOCAL_SKY_CULTURE" not in sky or "skycultures/western" not in sky:
     errors.append("assets/sky.js: local Western sky culture support is missing")
 if "stellarium-web-engine.js?v=" not in sky or "stellarium-web-engine.wasm?v=" not in sky:
     errors.append("assets/sky.js: Stellarium engine assets are not cache-versioned")
+if "PLANET_PREVIEWS" not in sky or "sky-planet-preview" not in home:
+    errors.append("selected-planet close-up layer is missing")
 
 for path in CORE:
     html = path.read_text(encoding="utf-8")
@@ -112,6 +114,9 @@ if "/assets/sky.js?v=" not in home:
 vendor = (ROOT / ".github" / "workflows" / "vendor-stellarium-skydata.yml").read_text(encoding="utf-8")
 if "skycultures/western" not in vendor or "index.json" not in vendor:
     errors.append("vendor-stellarium-skydata.yml: Western sky culture is not vendored")
+for planet in ("mars","jupiter","saturn","uranus","neptune"):
+    if f"obs_${planet}.jpg".replace("${planet}",planet) not in vendor:
+        errors.append(f"vendor-stellarium-skydata.yml: {planet} preview is not vendored")
 
 try:
     posts = json.loads((ROOT / "blog" / "posts.json").read_text(encoding="utf-8"))
