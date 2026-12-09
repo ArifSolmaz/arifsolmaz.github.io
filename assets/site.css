@@ -152,9 +152,11 @@ button,input{font:inherit}
 .sky-control-group{display:flex;align-items:center;gap:14px;min-width:0}
 .sky-bottom .sky-control{flex:0 0 auto;font-size:12px}
 .sky-control--icon{width:24px;text-align:center}
-.sky-brightness-control{display:flex;align-items:center;gap:10px;min-height:34px;color:#fff;font-size:12px;white-space:nowrap;pointer-events:auto}
-.sky-brightness-control span{border-bottom:1px solid rgba(255,255,255,.45);padding:4px 0}
-#sky-brightness{width:118px;min-width:86px;max-width:24vw;margin:0;accent-color:#fff}
+.sky-utility-controls{display:flex;align-items:center;gap:14px;min-width:0}
+.sky-time-control,.sky-brightness-control{display:flex;align-items:center;gap:9px;min-height:34px;color:#fff;font-size:12px;white-space:nowrap;pointer-events:auto}
+.sky-time-control span,.sky-brightness-control span{border-bottom:1px solid rgba(255,255,255,.45);padding:4px 0}
+#sky-time-rate{appearance:auto;background:#11151b;color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:3px;min-height:28px;padding:2px 4px;font-size:12px}
+#sky-brightness{width:108px;min-width:76px;max-width:20vw;margin:0;accent-color:#fff}
 .sky-info{position:absolute;right:18px;top:78px;width:min(360px,calc(100vw - 36px));max-height:calc(100dvh - 170px);overflow:auto;padding:18px;background:rgba(7,9,13,.9);pointer-events:auto}
 .sky-info[hidden]{display:none}
 .sky-info h2{font:400 26px/1.1 var(--serif);margin:0 0 10px}
@@ -217,15 +219,17 @@ button,input{font:inherit}
     text-overflow:ellipsis;
     text-align:center;
   }
-  .sky-brightness-control{
+  .sky-utility-controls{
     grid-column:2;
     grid-row:1;
     justify-self:end;
-    width:min(220px,100%);
+    display:flex;
+    gap:12px;
     min-width:0;
   }
-  .sky-brightness-control span{flex:0 0 auto}
-  #sky-brightness{width:100%;min-width:72px;max-width:none}
+  .sky-time-control,.sky-brightness-control{min-width:0}
+  .sky-time-control span,.sky-brightness-control span{flex:0 0 auto}
+  #sky-brightness{width:100%;min-width:72px;max-width:150px}
   .sky-info{left:12px;right:12px;top:auto;bottom:118px;width:auto;max-height:42dvh}
 }
 @media(max-width:640px){
@@ -244,12 +248,18 @@ button,input{font:inherit}
     grid-template-columns:1fr 1fr;
   }
   .sky-control-group--sky #sky-location{grid-column:1 / -1}
-  .sky-brightness-control{
+  .sky-utility-controls{
     grid-column:1;
     grid-row:3;
     justify-self:stretch;
     width:100%;
+    display:grid;
+    grid-template-columns:auto minmax(0,1fr);
+    gap:12px;
   }
+  .sky-time-control{justify-self:start}
+  .sky-brightness-control{justify-self:stretch}
+  #sky-brightness{max-width:none}
   .sky-info{bottom:164px;max-height:38dvh}
 }
 @media(max-width:520px){

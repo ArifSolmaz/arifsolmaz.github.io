@@ -192,10 +192,22 @@
         <button class="sky-control" id="sky-constellations" type="button" aria-pressed="false">Constellations off</button>
         <button class="sky-control" id="sky-location" type="button">Use my location</button>
       </div>
-      <label class="sky-brightness-control" for="sky-brightness">
-        <span>Brightness</span>
-        <input id="sky-brightness" type="range" min="55" max="125" value="100" step="1" aria-label="Sky brightness">
-      </label>
+      <div class="sky-utility-controls">
+        <label class="sky-time-control" for="sky-time-rate">
+          <span>Time</span>
+          <select id="sky-time-rate" aria-label="Sky time speed">
+            <option value="0">Pause</option>
+            <option value="0.1" selected>0.1×</option>
+            <option value="0.25">0.25×</option>
+            <option value="0.5">0.5×</option>
+            <option value="1">1×</option>
+          </select>
+        </label>
+        <label class="sky-brightness-control" for="sky-brightness">
+          <span>Brightness</span>
+          <input id="sky-brightness" type="range" min="55" max="125" value="100" step="1" aria-label="Sky brightness">
+        </label>
+      </div>
     </div>
   </div>
 </div>

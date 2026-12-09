@@ -23,9 +23,21 @@
   let clockBase = 0;
   let clockBaseMJD = 0;
   let clockFrame = 0;
+  let timeRate = 0.1;
 
   function setStatus(message){
     if(status) status.textContent = message;
+  }
+
+  function timeRateLabel(){
+    if(timeRate === 0) return 'paused';
+    if(timeRate === 1) return 'real time';
+    return timeRate + '× time';
+  }
+
+  function updateSkyStatus(){
+    if(!engine) return;
+    setStatus((timeRate === 1 ? 'Live sky' : 'Sky') + ' · ' + position.label + ' · ' + timeRateLabel());
   }
 
   function showOverlay(){
@@ -55,7 +67,7 @@
     try{
       engine.observer.latitude = position.lat * engine.D2R;
       engine.observer.longitude = position.lng * engine.D2R;
-      setStatus('Live sky · ' + position.label);
+      updateSkyStatus();
     }catch(err){
       console.warn('Observer position unavailable',err);
     }
@@ -78,15 +90,42 @@
       return;
     }
     try{
-      engine.observer.utc = clockBaseMJD + (performance.now()-clockBase)/86400000;
+      engine.observer.utc = clockBaseMJD + ((performance.now()-clockBase) * timeRate)/86400000;
     }catch(err){}
     clockFrame = requestAnimationFrame(animateClock);
   }
 
-  function startClock(){
+  function startClock({sync=true} = {}){
     stopClock();
-    syncClock();
-    if(!overlay.hidden) clockFrame = requestAnimationFrame(animateClock);
+    if(sync) syncClock();
+    updateSkyStatus();
+    if(!overlay.hidden && timeRate > 0) clockFrame = requestAnimationFrame(animateClock);
+  }
+
+  function currentSimulatedMJD(){
+    if(!engine) return null;
+    try{
+      return clockBaseMJD + ((performance.now()-clockBase) * timeRate)/86400000;
+    }catch(err){
+      return null;
+    }
+  }
+
+  function setTimeRate(nextRate){
+    if(!engine){
+      timeRate = nextRate;
+      return;
+    }
+
+    const current = currentSimulatedMJD();
+    if(Number.isFinite(current)){
+      clockBaseMJD = current;
+      engine.observer.utc = current;
+    }
+    clockBase = performance.now();
+    timeRate = nextRate;
+    updateSkyStatus();
+    startClock({sync:false});
   }
 
   function addField(label,value){
@@ -233,7 +272,7 @@
 
             configureSkyData(stel).then(base => {
               loading.hidden = true;
-              setStatus('Live sky · ' + position.label);
+              updateSkyStatus();
               startClock();
               if(base === UPSTREAM_DATA){
                 console.info('Using upstream Stellarium sky-data fallback');
@@ -262,7 +301,7 @@
 
     if(engine){
       loading.hidden = true;
-      setStatus('Live sky · ' + position.label);
+      updateSkyStatus();
       startClock();
       return;
     }
@@ -274,7 +313,7 @@
     try{
       await loadEngine();
       loading.hidden = true;
-      setStatus('Live sky · ' + position.label);
+      updateSkyStatus();
     }catch(err){
       loading.hidden = false;
       loading.textContent = 'The live sky could not be loaded.';
@@ -310,6 +349,17 @@
       e.currentTarget.textContent='Constellations '+(on?'on':'off');
     }catch(err){}
   });
+
+  const timeRateSelect=document.getElementById('sky-time-rate');
+  if(timeRateSelect){
+    timeRateSelect.value=String(timeRate);
+    timeRateSelect.addEventListener('change',()=>{
+      const nextRate=Number(timeRateSelect.value);
+      if(Number.isFinite(nextRate) && nextRate>=0 && nextRate<=1){
+        setTimeRate(nextRate);
+      }
+    });
+  }
 
   const brightness=document.getElementById('sky-brightness');
   brightness.addEventListener('input',()=>{
