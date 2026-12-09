@@ -99,6 +99,21 @@ jobs:
           print('Patched mobile touch coordinates and 24px selection tolerance')
           PY
 
+      - name: Restore emscons compatibility entrypoint
+        run: |
+          set -euo pipefail
+          if command -v emscons >/dev/null 2>&1; then
+            emscons --help >/dev/null 2>&1 || true
+          else
+            test -f "$EMSDK/upstream/emscripten/emscons.py"
+            cat > "$RUNNER_TEMP/emscons" <<'SH'
+          #!/usr/bin/env bash
+          exec python3 "$EMSDK/upstream/emscripten/emscons.py" "$@"
+          SH
+            chmod +x "$RUNNER_TEMP/emscons"
+            echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+          fi
+
       - name: Compile official Stellarium Web Engine
         working-directory: engine
         run: make js
