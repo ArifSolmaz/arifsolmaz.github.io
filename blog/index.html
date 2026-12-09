@@ -6,13 +6,14 @@
 <title>Yazılar — Arif Solmaz</title>
 <meta name="description" content="Arif Solmaz'ın bilim, akademik hayat ve gündelik yaşam üzerine yazıları.">
 <link rel="canonical" href="https://arifsolmaz.github.io/blog/">
-<link rel="icon" href="/favicon.png">\n<link rel="alternate" type="application/rss+xml" title="Arif Solmaz — Yazılar" href="/blog/feed.xml">
+<link rel="icon" href="/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="Arif Solmaz — Yazılar" href="/blog/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Yazılar — Arif Solmaz">
 <meta property="og:description" content="Bilim, akademik hayat ve gündelik yaşam üzerine notlar.">
 <meta property="og:url" content="https://arifsolmaz.github.io/blog/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Playfair+Display:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body class="paper-body">
@@ -22,16 +23,15 @@
     <a class="brand" href="/">Arif <span>Solmaz</span></a>
     <button class="nav-toggle" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false">Menü</button>
     <nav class="main-nav" id="main-nav" data-main-nav aria-label="Ana menü">
-      <a href="/">Ana sayfa</a><a href="/lab/">Araştırma</a><a href="/publications/">Yayınlar</a><a href="/students/">Öğrenciler</a><a href="/courses/">Dersler</a><a href="/blog/" aria-current="page">Yazılar</a>
+      <a href="/">Ana sayfa</a><a href="/lab/">Araştırma</a><a href="/publications/">Yayınlar</a><a href="/courses/">Dersler</a><a href="/blog/" aria-current="page">Yazılar</a>
     </nav>
   </div>
 </header>
 <main id="main">
   <section class="paper-hero">
     <div class="paper-shell">
-      <p class="kicker">Yazılar</p>
-      <h1>Bilim, akademik hayat ve gündelik yaşam.</h1>
-      <p>Burada makale özeti değil, daha yavaş düşünmek istediğim şeyleri yazıyorum.</p>
+      <h1>Yazılar</h1>
+      <p>Bilim, akademik hayat ve gündelik yaşam üzerine notlar.</p>
     </div>
   </section>
   <section class="paper-shell blog-list" id="post-list" aria-label="Yazılar">
@@ -41,7 +41,7 @@
     </article>
   </section>
 </main>
-<footer class="site-footer"><div class="paper-shell footer-inner"><span>© <span data-current-year></span> Arif Solmaz</span><div class="footer-links"><a href="/">Ana sayfa</a><a href="/life/">LIFE</a><a href="/arxiv/">Exoplanet Papers</a></div></div></footer>
+<footer class="site-footer"><div class="paper-shell footer-inner"><span>© <span data-current-year></span> Arif Solmaz</span><div class="footer-links"><a href="/">Ana sayfa</a><a href="/life/">LIFE</a><a href="/arxiv/">Exoplanet Papers</a><a href="/blog/feed.xml">RSS</a></div></div></footer>
 <script>
 const formatDate=new Intl.DateTimeFormat('tr-TR',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 fetch('/blog/posts.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Post index unavailable');return r.json()}).then(posts=>{
@@ -52,7 +52,8 @@ fetch('/blog/posts.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Post
     const article=document.createElement('article');article.className='blog-entry';
     const time=document.createElement('time');time.dateTime=post.date;
     const date=new Date(post.date+'T12:00:00Z');time.textContent=Number.isNaN(date.getTime())?post.date:formatDate.format(date);
-    const wrap=document.createElement('div'),h=document.createElement('h2'),a=document.createElement('a');a.href=post.url;a.textContent=post.title||'Yazı';h.append(a);wrap.append(h);
+    const wrap=document.createElement('div'),h=document.createElement('h2'),a=document.createElement('a');
+    a.href=post.url;a.textContent=post.title||'Yazı';h.append(a);wrap.append(h);
     if(post.description){const p=document.createElement('p');p.textContent=post.description;wrap.append(p)}
     article.append(time,wrap);frag.append(article);
   }
