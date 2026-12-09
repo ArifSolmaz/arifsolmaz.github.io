@@ -81,6 +81,14 @@ if "stellarium-web-engine.js" in home:
 sky = (ROOT / "assets" / "sky.js").read_text(encoding="utf-8")
 if "data-sky-launch" not in sky or "stellarium-web-engine.js" not in sky:
     errors.append("assets/sky.js: lazy sky bootstrap is incomplete")
+if "data.stellarium.org/surveys/gaia" in sky:
+    errors.append("assets/sky.js: legacy Stellarium Gaia endpoint must not be used")
+if "/assets/stellarium/skydata/" not in sky:
+    errors.append("assets/sky.js: local Stellarium sky-data fallback is missing")
+if "surveys/sso/moon" not in sky or "surveys/sso/sun" not in sky:
+    errors.append("assets/sky.js: official SSO survey paths are missing")
+if "if(engine){" not in sky or "loading.hidden = true" not in sky:
+    errors.append("assets/sky.js: reopen/loading-state guard is missing")
 
 try:
     posts = json.loads((ROOT / "blog" / "posts.json").read_text(encoding="utf-8"))
