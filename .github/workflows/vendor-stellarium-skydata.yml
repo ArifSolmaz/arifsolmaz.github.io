@@ -1,0 +1,55 @@
+name: Vendor Stellarium sky data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-stellarium-skydata.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  vendor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+        with:
+          path: site
+          persist-credentials: true
+
+      - name: Check out Stellarium Web Engine
+        uses: actions/checkout@v4
+        with:
+          repository: Stellarium/stellarium-web-engine
+          path: engine
+
+      - name: Copy compact sky data
+        run: |
+          set -euo pipefail
+          rm -rf site/assets/stellarium/skydata
+          mkdir -p site/assets/stellarium/skydata
+          cp -a engine/apps/test-skydata/stars site/assets/stellarium/skydata/
+          cp -a engine/apps/test-skydata/surveys site/assets/stellarium/skydata/
+
+          test -s site/assets/stellarium/skydata/stars/properties
+          test -s site/assets/stellarium/skydata/surveys/milkyway/properties
+          test -s site/assets/stellarium/skydata/surveys/sso/moon/properties
+          test -s site/assets/stellarium/skydata/surveys/sso/sun/properties
+
+          echo "Vendored sky-data size:"
+          du -sh site/assets/stellarium/skydata
+
+      - name: Commit sky data
+        working-directory: site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stellarium/skydata
+          if git diff --cached --quiet; then
+            echo "Sky data already current."
+          else
+            git commit -m "Vendor compact Stellarium sky data"
+            git push
+          fi
