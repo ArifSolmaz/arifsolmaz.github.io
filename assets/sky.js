@@ -99,7 +99,7 @@
     stopClock();
     if(sync) syncClock();
     updateSkyStatus();
-    if(!overlay.hidden) clockFrame = requestAnimationFrame(animateClock);
+    if(!overlay.hidden && timeRate > 0) clockFrame = requestAnimationFrame(animateClock);
   }
 
   function currentSimulatedMJD(){
