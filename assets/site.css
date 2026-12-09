@@ -154,7 +154,9 @@ button,input{font:inherit}
   object-fit:contain;
   pointer-events:none;
   user-select:none;
-  opacity:.98;
+  opacity:0;
+  transition:width 90ms linear,opacity 120ms ease-out;
+  will-change:width,opacity;
   filter:drop-shadow(0 0 18px rgba(255,255,255,.04));
 }
 .sky-planet-preview--disk{
