@@ -91,6 +91,8 @@ if "if(engine){" not in sky or "loading.hidden = true" not in sky:
     errors.append("assets/sky.js: reopen/loading-state guard is missing")
 if "sky-time-rate" not in (ROOT / "index.html").read_text(encoding="utf-8") or "setTimeRate" not in sky:
     errors.append("sky time-rate control is missing")
+if "getInfo('phase')" not in sky or "Phase note" not in sky:
+    errors.append("sky phase info is missing")
 
 try:
     posts = json.loads((ROOT / "blog" / "posts.json").read_text(encoding="utf-8"))
