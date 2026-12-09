@@ -114,6 +114,10 @@ if "addEventListener('wheel'" not in sky or "{passive:false}" not in sky:
     errors.append("modern trackpad wheel zoom support is missing")
 if "Mercury:'/assets/stellarium/planet-previews/mercury.png" not in sky or "Venus:'/assets/stellarium/planet-previews/venus.png" not in sky:
     errors.append("Mercury/Venus close-up support is missing")
+if "getInfo('radius')" not in sky or "trueDiameterPx" not in sky or "smoothstep(4,16" not in sky:
+    errors.append("planet previews must scale continuously from apparent angular radius")
+if "fovDeg >" in sky:
+    errors.append("planet preview must not use a hard FOV pop-in threshold")
 
 for path in CORE:
     html = path.read_text(encoding="utf-8")
