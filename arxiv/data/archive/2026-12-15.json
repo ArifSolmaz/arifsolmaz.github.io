@@ -1,0 +1,540 @@
+{
+  "announcement_date": "2026-12-15",
+  "updated_at": "2026-12-15T21:06:52.598400+00:00",
+  "category": "astro-ph.EP",
+  "paper_count": 17,
+  "papers": [
+    {
+      "id": "2612.21027v1",
+      "title": "What is Lava World LHS 3844 b's surface made of?",
+      "abstract": "With the first hot, rocky lava worlds observed by the James Webb Space Telescope (JWST), investigating whether these worlds resemble our Solar System becomes tangible. In particular, JWST thermal emission spectra of the ultrashort-period super-Earth LHS 3844 b are beginning to provide insight into its surface composition. While a wide range of materials have been proposed for exoplanet compositions, very limited high-temperature laboratory data exist on their radiative properties. However, the two databases, which together include ten diverse compositions at high temperatures (1000-1800 K), have not yet been applied to LHS 3844 b. Here we fit JWST/MIRI observations of LHS 3844 b with emission spectra of ten high-temperature natural and synthetic materials. For the two available JWST datasets, we find that one is best fit by basaltic compositions and the other by trachyandesite for the ten high-temperature materials tested. Basalt is the most common composition in our Solar System, and trachyandestic volcanism has been proposed for the early Solar System, making both compositions physically reasonable surface materials for lava worlds. Our analysis shows that high-temperature emissivity data are a key input to lava world models and can inform how future observations can break the degeneracy between surface materials for these planets. We show how future JWST observations between 10.5 and 12 μm can further constrain the surface composition of LHS 3844 b. Additional measurements around 18 μm can also break the degeneracy between some of the surface materials tested.",
+      "authors": [
+        "Abigail Bohl",
+        "Jonas Biren",
+        "Lisa Kaltenegger"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "pdf_link": "https://arxiv.org/pdf/2612.21027v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.21027v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 42,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.21027v1/2612.21027v1/recolored_comps.png"
+    },
+    {
+      "id": "2612.19267v1",
+      "title": "Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83-071442.5",
+      "abstract": "We present the second paper of the Astrometric Reconnaissance of Exoplanetary Systems (ARES) project, focusing on the nearest known Y dwarf, WISE J085510.83-071442.5 (hereafter W0855--07). We combined multi-epoch Hubble Space Telescope (HST), JWST, and Spitzer Space Telescope observations to derive high-precision astrometric parameters. We refined the astrometric parameters with respect to the literature, improving the proper-motion and parallax estimates by factors of 2 and 1.5, respectively. We also estimated the line-of-sight (LOS) radial velocity solely using astrometric arguments. This measurement represents one of the first attempts of a purely astrometric radial-velocity measurement ever obtained for a substellar object. By combining our astrometric estimate with an independent measurement derived from archival JWST/NIRSpec spectra, we adopted a robust systemic LOS radial velocity of vₐthrmLOS = -46.8 ± 4.5 km s⁻¹. We ran injection-recovery tests to assess the sensitivity of our astrometric time series in detecting unseen companions orbiting W0855-07. Finally, we performed a full 6D kinematic analysis by comparing the orbital path of W0855-07 in the previous and future 50000 yr with that of stars in the Gaia catalog closer than 50 pc, and determine that no encounters closer than 0.5 pc occur in this period.",
+      "authors": [
+        "M. Libralato",
+        "L. R. Bedin",
+        "C. Fontanive",
+        "A. J. Burgasser",
+        "D. Apai",
+        "L. Borsato"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "pdf_link": "https://arxiv.org/pdf/2612.19267v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.19267v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 32,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.19267v1/2612.19267v1/Figures/W0855_FoV.png"
+    },
+    {
+      "id": "2612.20264v1",
+      "title": "A fast elementary series to compute power-law limb-darkened transiting exoplanet light curves",
+      "abstract": "Limb-darkened transit light curves are conventionally computed from complete elliptic integrals for the quadratic law or by numerical quadrature for general profiles, with neither approach providing a formal error bound. We aim to evaluate the transit flux rapidly and with a proven error bound for any stellar intensity profile expressible as a linear combination of powers of μ=1-r². When an occulter of radius ratio p lies within the stellar disk, we expand the blocked flux in an elementary series whose leading terms recover the small-planet approximation and qpower2. A closed-form upper bound on the truncation error defines the separation cut-off beyond which the evaluation switches to a limb method. Near and across the stellar limb, a hyperbolic substitution related to Bartky's transformation enables a fixed-node trapezoid rule that converges exponentially up to both contacts, while certified piecewise power series about first and second contact provide a rigorous error bound. We also derive exact closed-form partial derivatives of the flux. At a flux tolerance of 10⁻⁸ under the quadratic law, the interior series covers 96-98 % of the transit duration for an Earth-sized planet and 60-77 % for a Jupiter-sized planet, running twelve times faster than vectorised elliptic integrals. Across the limb, the fixed-node rule achieves 10⁻¹⁵ accuracy for p<0.3, while the certified contact expansions guarantee a proven error bound across the entire light curve for p0.2. For the power-2 law, where batman's integration errors reach 10⁻⁶, our residuals remain below 3.3×10⁻¹⁰. In MCMC fits, our code reproduces batman's posteriors while accelerating light-curve evaluation by a factor of 2-3.5 for grazing transits and 4-7 for non-grazing transits. Open-source Python and Julia implementations are available at https://github.com/hippke/pizzetti.",
+      "authors": [
+        "Michael Hippke",
+        "Eric Agol",
+        "René Heller"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "pdf_link": "https://arxiv.org/pdf/2612.20264v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.20264v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 30,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.20264v1/2612.20264v1/fig_anatomy.png"
+    },
+    {
+      "id": "2612.19254v1",
+      "title": "TESS Mission Update. I. Science Overview",
+      "abstract": "Since its launch in 2018, NASA's Transiting Exoplanet Survey Satellite (TESS) has been conducting an all-sky survey for transiting planets orbiting bright, nearby stars. By design, TESS targets stars that are amenable to detailed follow-up observations to determine planetary masses, orbital parameters, and atmospheric properties. In parallel, TESS provides high-cadence optical photometry for a broad range of astrophysical applications. This article reviews the scientific goals and principal results of the TESS mission. To date, TESS has identified approximately 8,000 planet candidates, including approximately 1,000 confirmed planets with a broad range of sizes, orbital periods, host star characteristics, and system architectures. These discoveries have made possible detailed studies of small planets and their atmospheres, young planetary systems, and rare objects that probe extreme stages of planetary and stellar evolution. Beyond its original exoplanet objectives, the combination of all-sky coverage, weeks-long observing intervals, and publicly available full-frame images has made TESS a community resource for investigating stellar variability, optical transients, and moving objects throughout the Solar System.",
+      "authors": [
+        "George R. Ricker",
+        "Joshua N. Winn",
+        "Roland Vanderspek",
+        "Allison Youngblood",
+        "Jon M. Jenkins",
+        "David W. Latham",
+        "Sara Seager",
+        "Daniel Huber",
+        "William J. Chaplin",
+        "Michael M. Fausnaugh",
+        "Michelle Kunimoto",
+        "Luke G. Bouma",
+        "Matthew J. Payne",
+        "Deborah F. Woods",
+        "Andras Pal",
+        "Thomas Barclay",
+        "Patricia T. Boyd",
+        "Knicole D. Colon",
+        "Diana Dragomir"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "pdf_link": "https://arxiv.org/pdf/2612.19254v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.19254v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 26,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.19254v1/2612.19254v1/History_of_Transit_Surveys_shuffled.png"
+    },
+    {
+      "id": "2612.21965v1",
+      "title": "Discovery and Gaia DR4 Statistical Validation of TIC 229759104 b (TIC 229759104.01): An Earth-Sized Ultra-Short-Period Planet Orbiting an Isolated M5.5V Dwarf",
+      "abstract": "We report the discovery, unbinned transit modeling, timing analysis, and statistical validation of TIC 229759104 b (TIC 229759104.01), an Earth-sized ultra-short-period (USP) exoplanet orbiting a nearby single M5.5V dwarf (T = 14.981 mag, Ks = 12.135 mag) in the TESS northern CVZ. Sixty-six-month Gaia DR4 astrometry and spectrophotometry confirm a single isolated host at d = 47.22 +/- 0.06 pc (raw 47.34 +/- 0.06 pc), with RUWE = 1.0017 (609 AL obs.), excess noise = 0.0 mas, zero IPD multi-peak detections, zero NSS/EB rows, and GSP-Phot distance 47.278 pc (0.13% match; Delta M = +0.003 mag). Empirical M_Ks relations yield M* = 0.1286 +/- 0.0028 Msun, R* = 0.1569 +/- 0.0047 Rsun, Teff = 2942 +/- 100 K, and rho* = 46.84 +/- 4.28 g/cm³. The signal is recovered across 35 TESS sectors over 5.42 yr (963 transits; 32/35 positive, p = 2.1e-7, chi2red = 1.14) and passes all jackknife tests (3.9-7.1 sigma). Unbinned cadence-integrated MCMC modeling (22,076 cadences <=200 s) yields P = 0.73795799 (+0.00000096/-0.00000104) d, T0 = 2458683.4648 (+0.0021/-0.0020) BJD_TDB, Rp/R* = 0.0589 (+0.0092/-0.0069) (3465 +1172/-769 ppm), Rp = 1.01 (+0.16/-0.12) Rₑarth, a = 0.008067 +/- 0.000058 AU, S = 25.6 (+3.9/-3.6) Sₑarth, and Teq = 626 +/- 23 K (1.03 sigma agreement with a density-free fit), with no significant orbital decay over 2,682 orbits (dP/dt = -95 +/- 56 ms/yr, Delta BIC = +0.89). Vetting (odd/even 0.17 sigma, secondary 1.66 sigma, centroid 1.32 sigma, 7/7 SPOC TPF, PS1 z Delta z = 6.81 mag, 70-yr POSS1 shift) and 15-run unsmeared TRICERATOPS with full Gaia DR4 + PS1 z yield FPP = 0.00459 +/- 0.00091 and NFPP = 0.000000 (99.54% planetary; <0.19 AU bound FPP <= 0.0077 < 0.015), with K 2.8 m/s favorable for NIR RV follow-up.",
+      "authors": [
+        "Federico Velardo"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.21965v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.21965v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 25,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.21965v1/2612.21965v1/Fig1_LightCurve_MultiSector.png"
+    },
+    {
+      "id": "2612.20569v1",
+      "title": "From protoplanetary disks to the elemental diversity of planets -- II. An interplay of formation location, disk composition, and chemical interior-atmosphere equilibration shaping sub-Neptune compositions",
+      "abstract": "Sub-Neptunes are among the most interesting planets to study, and many developments in recent years have made characterising their atmospheres possible. Nonetheless, the formation pathway sub-Neptunes form through is still unclear. We combine tracking of planetary composition during formation with chemical interior-atmosphere equilibration. We investigated disk composition, entrapment, and the inclusion of soot on the metallicity, the C/O ratio, and other elemental ratios in the envelopes of sub-Neptunes. Without soot, planets forming inside the water iceline emerge with lower envelope masses (envelope mass fraction of 0.01), lower envelope metallicities, and C/O ratios of 1 resulting from accreted nebular gas. Outside of the water iceline, planets with a larger envelope mass fraction and a higher Z are formed with low C/O ratios of 0.1, stemming from enrichment by planetesimals. With the inclusion of soot, soot-rich planets with C/O ratios between three and seven are formed between the soot- and water iceline, while planets outside of the water iceline now also have a high C/O 1. Chemical equilibration strongly alters the atmospheric composition for some groups. Planets forming inside of the iceline (respectively sootline) have low Z from formation, with their envelope metallicity significantly increasing as a result of equilibration due to the partitioning of oxygen from the mantle into the envelope, while hydrogen dissolves into the mantle. Their C/O thereby also decreases. For disks without soot, equilibration leads to planets formed inside the iceline with a lower C/O than those forming outside of it, inverting the relation from formation. For planets forming outside of the iceline, the impact of equilibration is modest. This implies that formation plays a large role in shaping the final composition, and different formation pathways can still be discerned after equilibration.",
+      "authors": [
+        "Jesse Polman",
+        "Remo Burn",
+        "Dan Bower",
+        "Paolo Sossi",
+        "Christoph Mordasini"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "pdf_link": "https://arxiv.org/pdf/2612.20569v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.20569v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 23,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.20569v1/2612.20569v1/Fig1_COratio_Mtot+Menv.png"
+    },
+    {
+      "id": "2612.21925v1",
+      "title": "Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc",
+      "abstract": "ALMA Band 1 receivers are now installed and functional on all antennas in the 12m array. We present the first ALMA Band 1 image of the disc of the intermediate-mass star HD 163296 at 6.6 mm. Longer wavelengths trace thermal emission from larger pebbles (grain sizes > 1 mm), whose accumulation and growth are key steps in core accretion, so Band 1 offers critical constraints on planet formation. We imaged the data with both tclean (Högbom algorithm) and the maximum-entropy method via gpuvmem, extracted a radial brightness profile through non-parametric modelling of the visibilities, and combined it with archival multi-wavelength observations to derive spectral indices and constrain the dust population. With both imaging methods we re-detected the two outer rings at 67 and 100 au, previously seen by ALMA at shorter wavelengths but not yet imaged with the VLA. The inner regions remain unresolved, with evidence of a non-thermal contribution. We recovered tentative 6.6 mm emission from the crescent at 55 au, at the amplitude expected from higher frequencies. The spectral index rises with radius and shows local minima at the rings, consistent with pebbles accumulating in dust traps. The multi-wavelength profiles are best fit with DSHARP opacities and steeper grain size distributions (q = 3.0-3.5 preferred over q = 2.5), with amax 0.1-1 cm in the ring region and a total dust mass of 1.7-2.5 Jupiter masses. Excluding the 6.6 mm point widens the credible interval on log amax by 50 per cent and removes the ability to reject q = 2.5, showing the specific leverage Band 1 adds. We demonstrate that ALMA 6.6 mm observations at moderate resolution (0.2 arcsec, 20 au) can detect radial substructure in the outer disc, highlighting Band 1's potential for studying the pebble distribution in protoplanetary discs.",
+      "authors": [
+        "James M. Miley",
+        "Elizabeth Artur de la Villarmois",
+        "Miguel Cárcamo",
+        "Sebastian Pérez",
+        "Anibal Sierra",
+        "John Ilee",
+        "Miguel Vioque"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.21925v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.21925v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 16,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.21925v1/2612.21925v1/images/HD163_tclean.png"
+    },
+    {
+      "id": "2612.22319v1",
+      "title": "General AMD-stability criterion for multi-planet systems",
+      "abstract": "The rapid growth in exoplanet discoveries has revealed a vast population of compact multi-planet systems, whose long-term dynamical stability remains a key question in celestial mechanics. Analytical frameworks based on secular dynamics and the Angular Momentum Deficit (AMD) have proven useful in characterizing orbital excitation, yet they fail to capture the complex behavior arising near mean-motion resonances, where resonant overlapping can trigger chaotic evolution. We present a generalized framework for evaluating the long-term stability of compact multi-planet systems, based on the AMD-stability criterion, which establishes a critical value for the AMD below which close encounters are avoided and the system can be considered stable. The new AMD framework extends the resonance overlap criterion previously proposed by various authors. Our approach retains the simplicity of the AMD formulation while accounting for the effects of mean-motion resonances at all orders, secular eccentricity diffusion and three-body resonances. The critical AMD is obtained by minimizing the system's AMD under the resonance overlap constraint, for given mass and period ratios. We test the framework on several compact three-planet systems in first-order resonance, demonstrating good agreement with numerical results. The general AMD-stability criterion is broadly applicable to any multi-planet system whose masses, semi-major axes and eccentricities are known. We emphasize the importance of accounting for secular diffusion, which can significantly shift the location of the chaotic boundary. For systems with small inclinations, we report a limitation of the present framework: the exchange of AMD between eccentricity and inclination may occur on much longer timescales, which can lead to an overestimation of the destabilizing role of the inclination-based AMD and therefore the stability limit.",
+      "authors": [
+        "J. Bodart",
+        "A. C. Petit",
+        "A. -S. Libert"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.22319v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.22319v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 14,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.22319v1/2612.22319v1/sketch_intro_AMD.png"
+    },
+    {
+      "id": "2612.22729v1",
+      "title": "A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention",
+      "abstract": "When a protoplanetary disk disperses, a planet's H/He envelope loses its confining pressure. Whether the envelope is then lost depends on whether the gas is bound, whether enough energy is available to unbind it, and whether it can escape in the time available. We write all three in terms of the Bernoulli number B = cₚ T - GM/r, which is constant along a hydrostatic adiabat. Gas is lost only if the core's heat can make B positive and the Parker-type outflow can empty the envelope before the planet cools. The two conditions meet at a heating parameter H* = gradₐd*Lambda - 1, where Lambda = ln(tw/t_B0) is the rate-limit exponent for a time window tw. For a 5 Earth-mass planet at 1000 K, H* 8.7 for tw = 1 Gyr, the energy condition gives an upper bound Mₐtm/Mcore < 7% (full release of the core's heat), in the range separating mini-Neptunes from super-Earths, and the rate condition places the end of loss at R_B/r_RCB 28 for tw of order 10 Myr, consistent with published core-powered mass-loss models. Adding an energy budget and an accretion phase gives one time-dependent model from accretion through disk dispersal to late times, whose energy and rate limits take the form of those of earlier work. Integrating the energy budget along the contraction path reduces the retained fraction to an analytic sequence of limits, an energy-conserving stage followed by a rate-limited stage, which reproduces the numerical integration in more than 99% of starting states for 1-8 Earth masses at 1000 K. The model yields the retained fraction over core mass and period, with a transition whose radius slope is close to the observed -0.09 (+0.02/-0.04).",
+      "authors": [
+        "Niraj K. Inamdar"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "physics.geo-ph"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.22729v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.22729v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 14,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.22729v1/2612.22729v1/phase_space.png"
+    },
+    {
+      "id": "2612.21199v1",
+      "title": "Little evidence that stellar position-velocity clustering affects exoplanet properties or demographics",
+      "abstract": "Host star metallicity and mass are now known to correlate with exoplanet composition and mass, but recent studies have also linked stellar phase-space (position-velocity) clustering, Galactic kinematics, and stellar age with exoplanet properties. These stellar properties are inextricably linked with one another, prompting us to investigate which is truly culpable. We aim to expand the sample of exoplanet host stars for which we can measure phase-space clustering by drawing on various stellar catalogues, and to control for correlations between stellar and exoplanet parameters, thus isolating the impact of stellar phase-space clustering. We calculate the phase-space densities of 3176 host stars using data from the NASA Exoplanet Archive, Gaia DR3, APOGEE, the California Kepler Survey, and SIMBAD. We divide our host stars into three subsamples: those that lie in regions of (i) low (the field), (ii) ambiguous, and (iii) high (over-dense) stellar phase-space clustering. After collating stellar astrophysical parameters from various catalogues, we re-draw our subsamples such that they have indistinguishable properties. Finally, we analyse the differences between the field and overdensity systems' planetary properties and populations. After controlling for stellar parameters, most importantly effective temperature, metallicity, and distance (but not age), we find no difference between the two groups' exoplanet properties and populations, including hot Jupiter occurrence. We demonstrate that controlling for host star properties eliminates most sample selection biases and reduces or removes trends between stellar phase-space density and exoplanet properties observed by prior studies. We highlight the importance of controlling for intrinsic stellar-planet property correlations when performing demographic studies, and provide the community with a framework to do so.",
+      "authors": [
+        "S. E. Royle",
+        "M. Motylinski",
+        "E. Sedaghati",
+        "Gijs D. Mulders",
+        "R. P. Schiavon",
+        "S. Kamann"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.SR",
+        "stat.ME"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "pdf_link": "https://arxiv.org/pdf/2612.21199v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.21199v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 11,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.21199v1/2612.21199v1/figures/st_cdfs_pre_post_control_log_st_teff_st_mh_log_distance_d_pks_2025_01_23_v2_gmm.png"
+    },
+    {
+      "id": "2612.19344v1",
+      "title": "Unusually Large Strontium-84 Anomalies in Differentiated Spherules as a Possible Signature of Extrasolar Materials",
+      "abstract": "Evidence for materials derived from extrasolar sources can potentially be deduced by comparing isotope variations of presolar dust grains with solar system isotopic variations found in chondritic meteorites and terrestrial materials. Isotopic variations of solar system materials are limited compared to those of presolar subgrains in chondritic materials (Davis 2011; Yin et al. 2002). Potential extrasolar meteorites are likely to show isotopic variations larger than those of solar system materials, up to the range of presolar grains. We present 84Sr/86Sr isotope measurements of sub-millimeter magnetic spherules, recovered near the potential interstellar meteorite 1 (IM1, or CNEOS 2014-01-08) site in the Pacific Ocean. The measurements of this isotope ratio were made by thermal ionization mass spectrometry using a Daly detector for 84Sr. The isotope data exhibit deviations of up to 3,692 parts per million (u84Sr) from the terrestrial 84Sr/86Sr ratio, offset by 5.6 standard deviations relative to the Earth, far exceeding the <300 u84Sr range of known solar system materials. As the major and trace element patterns of these spherules have been documented to exhibit elemental patterns characteristic of highly differentiated magmatic origins (Loeb et al. 2024), their source is attributed to a rocky, differentiated planetary body of unknown origin, potentially one that formed in the inner part of another planetary system.",
+      "authors": [
+        "Eugenia Hyung",
+        "Stein B. Jacobsen",
+        "Abraham Loeb"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "pdf_link": "https://arxiv.org/pdf/2612.19344v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.19344v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 10,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800&q=80"
+    },
+    {
+      "id": "2612.22018v1",
+      "title": "Rapid computation of exoplanet transit posteriors by analytic marginalisation of limb darkening and importance sampling",
+      "abstract": "Transit light curves are commonly fitted with the quadratic limb-darkening parametrisation of Kipping (2013), which maps the unit square (q₁, q₂) [0,1]² onto the triangle of physical coefficients. These coefficients often remain degenerate with the transit geometry, which can slow posterior sampling. We marginalise over the limb-darkening coefficients and the flux baseline so that importance sampling of the remaining transit parameters can replace Markov chain Monte Carlo (MCMC), accelerating exact posterior inference by one to two orders of magnitude. The method has three steps. First, we write the quadratic intensity profile as a weighted sum of three Bernstein polynomials. The light curve is linear in their coefficients, and a positive limb-darkened profile requires them to be ordered, 0 c₀ c₁ c₂. A flat prior on this region matches Kipping's prior up to a known weight, and the coefficients and baseline are integrated out analytically, leaving a linear least-squares fit times the probability that the fitted coefficients are physical. Second, with a/R∗ reparametrised by the transit duration, the remaining five-dimensional posterior is nearly Gaussian except in the impact parameter b, along which we integrate over the other parameters on a grid. Third, this profile of b is the proposal of an importance sampler, split at the grazing boundary if needed. This construction applies to most other limb-darkening laws. Across simulated transits and 100 space-based light curves, the importance sampler reproduces converged MCMC posteriors with a median of 119 times fewer likelihood evaluations than conventional MCMC, of which marginalisation contributes a factor of 3.1. Analytic marginalisation reduces a transit fit from eight to five dimensions (or seven when the baseline is fixed) without loss of information and makes burn-in-free importance sampling reliable.",
+      "authors": [
+        "Michael Hippke",
+        "Eric Agol",
+        "René Heller"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.22018v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.22018v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 10,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.22018v1/2612.22018v1/fig_params.png"
+    },
+    {
+      "id": "2612.19346v1",
+      "title": "Ariel: the Star-Planet Connection",
+      "abstract": "ESA's Ariel mission will launch in 2031 to perform a survey of exoplanet atmospheres via transit, eclipse and phase-resolved spectroscopy. With a 1-meter primary mirror and multi-band optical photometry and infrared spectroscopy spanning 0.5-7.8 micron, Ariel will perform transmission and emission spectroscopy of a large number of large exoplanets. This conference proceeding is based on an invited review talk about the Ariel mission. I outline the motivation for the mission, the sorts of scientific questions we hope to answer with Ariel, ongoing work to sharpen the science, and particular challenges and opportunities related to stellar astrophysics.",
+      "authors": [
+        "Nicolas B. Cowan"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "pdf_link": "https://arxiv.org/pdf/2612.19346v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.19346v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 9,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.19346v1/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "2612.22891v1",
+      "title": "Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample",
+      "abstract": "Stellar obliquity encodes information about companion formation and dynamical evolution, but measurements remain scarce at orbital separations of 1-3 au. We address this gap statistically by combining Gaia DR4 astrometric orbits from the gold sample of dark companions below 120\\,M J with rotational modulation from the TESS All-Sky Rotation Survey. If spins and orbits are aligned, hosts with edge-on orbits should exhibit larger modulation amplitudes than hosts with face-on orbits. The companions, predominantly orbiting K dwarfs, are divided into giant planets (companion-to-host mass ratio, q<0.0276), brown dwarfs (0.0276≤ q<0.1), and stellar companions (q≥0.1). The modulation amplitude increases with orbital inclination at 3.1σ for giant planets and 2.8σ for brown dwarfs, reaching 4.4σ for the combined population, for which forward modeling yields an obliquity dispersion of 15⁺⁷₋₈\\,′. Stellar companions show no detectable inclination dependence, with a lower amplitude slope than their substellar counterparts (2.3σ) and a larger inferred obliquity dispersion of 57⁺³⁹₋₂₀\\,′. A complementary analysis of Gaia epoch photometry shows a similar contrast between giant-planet and stellar-companion hosts. The low stellar obliquities of cold Jupiters and brown dwarfs are consistent with formation in circumstellar disks, whereas low-mass stellar companions may include a misaligned component, possibly originating from turbulent fragmentation of the cloud core.",
+      "authors": [
+        "Xian-Yu Wang"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.22891v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.22891v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 5,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.22891v1/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "2612.19266v1",
+      "title": "Deep-learning recovery of the projected shapes of transiting objects from light curves",
+      "abstract": "We consider the problem of inferring the projected spatial morphology of transiting objects from the corresponding light curves, using a supervised deep-learning framework. Our network enables the identification of transits inconsistent with the circular profiles expected for planetary transits. A convolutional neural network is trained on ≈10⁶ simulated light curves of irregular, Bézier-generated shapes, spanning a range of quadratic limb-darkening coefficients, stellar-to-object size ratios Rs/Rₚ= [2,30] and signal-to-noise ratios SNR = [100,500], assuming a single, rigid, fully opaque, non-rotating object undergoing a central transit. We assess the non-circularity of the reconstructed shapes using a circle-fitting classification scheme. On independently generated in-distribution test data with SNR≥200, the classifier reaches precision 97\\% in all size bins, with recall decreasing from 80\\% for the largest to 45\\% for the smallest objects. The model recovers near-circular shapes for analytic transit light curves with zero impact parameter and confidently classifies the model light curve of the β Pictoris exocomet as non-circular. For three Kepler planets with SNR 300, the reconstructions deviate mildly from circularity but lie close to the decision boundary, which could be attributed to the non-zero impact parameters, unmodeled correlated noise and preprocessing effects. These results demonstrate the feasibility of shape-based screening of photometric surveys for anomalous transiting objects, relevant both to real astrophysical anomalies and to searches for technosignatures.",
+      "authors": [
+        "Gitika Shukla",
+        "Vikram Khaire",
+        "Obasho M.",
+        "Shambhavi Jaiswal",
+        "Abraham Mathews",
+        "Isabel Angelo",
+        "Vishal Gajjar"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "pdf_link": "https://arxiv.org/pdf/2612.19266v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.19266v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 5,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.19266v1/2612.19266v1/methdology.png"
+    },
+    {
+      "id": "2612.21868v1",
+      "title": "The inner gas-disc dispersal timescale in Orion",
+      "abstract": "The rate at which pre-main-sequence (PMS) stars stop accreting gas from their protoplanetary discs sets the timescale available for giant-planet formation. Most of the studies published so far of this timescale rely on heterogeneous compilations of clusters observed with different instruments, disc diagnostics, and age scales, and have recently been questioned as being biased by distance-dependent selection effects. We measured the gas-disc dispersal timescale homogeneously across a single star-forming complex, Orion A and B, using the Hα photometry from VST/OmegaCAM as accretion diagnostic, while membership was assigned by applying the OPTICS clustering algorithm to the Gaia DR3 astrometric parameters. We isolated 25 kinematically coherent sub-populations, hosting more than 6000 members, and we identified 692 bona fide accretors from their Hα excess. The decline of the accretor fraction with the sub-population age is consistent with an exponential decline with τ ₐcc=2.10⁺⁰.¹³₋₀.₁₄ Myr, in full agreement with the previous spectroscopic benchmark, here established homogeneously within a single complex and on one age scale. The timescale is a factor of 2 shorter than the one measured for the inner dust disc, as expected if accretion ceases before the dust is cleared, and it cannot be ascribed to a distance-dependent selection bias affecting heterogeneous compilations. Towards the centre of the Orion Nebula Cluster, where we complemented our data with HST/WFPC2 photometry, the radial decline of the accretor fraction is fully accounted for by the local median age of the population, leaving no residual signature of the environment on the survival of the inner discs.",
+      "authors": [
+        "G. Beccari",
+        "H. M. J. Boffin",
+        "C. F. Manara",
+        "L. Piscarreta",
+        "T. Jerabkova"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.21868v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.21868v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.21868v1/2612.21868v1/Map.png"
+    },
+    {
+      "id": "2612.20585v1",
+      "title": "Gaia Exoplanet Orbits, Demographics, and Evolution Survey (GEODES). II. Nature, Nurture, and the Orbital Eccentricities of Super-Jupiters from DR4 Epoch Astrometry",
+      "abstract": "The orbital eccentricities of substellar companions retain a record of their formation and dynamical evolution. Radial velocity surveys have shown that, on average, eccentricities rise from Jupiter-mass planets to brown dwarfs, but few companions spanning the broad transition region between these populations have well-measured orbits at a few au. We present orbit fits to the Gaia DR4 epoch astrometry of 614 giant planets, 592 brown dwarfs, and 575 low-mass stars (0.8-120 M_Jup) orbiting G9-M1.5 dwarfs at ≈1-4 au in the DR4 gold sample. We infer their eccentricity distributions with hierarchical Bayesian modeling and a selection function that emulates the Gaia detection criteria and accounts for eccentricity biases. The mean eccentricity rises from μₑ ≈ 0.3 at 1 M_Jup to ≈0.5 at 10-20 M_Jup, and to ≈0.6 near a mass ratio of 0.02. Companions between 9 and 20 M_Jup are more eccentric than those on either side of the brown dwarf desert, an excess more pronounced in mass ratio (4.5σ) than in mass (3.0σ). Near 20 M_Jup and a mass ratio of 0.025, the eccentricity excess ends, the companion mass function drops into the brown dwarf desert, and host metallicity falls, which points to the upper end of disk-born companions. Above this mass, brown dwarfs and low-mass stars have indistinguishable eccentricity distributions (μₑ ≈ 0.47). This fits a picture in which the eccentricities of companions below about 20 M_Jup reflect ''nurture''---the processes that excite them grow more effective with mass until the population of disk-born companions ends---whereas those of more massive companions reflect ''nature'' and are established during formation.",
+      "authors": [
+        "Brendan P. Bowler",
+        "Erik A. Petigura",
+        "Marvin Morgan",
+        "Judah Van Zandt",
+        "Jerry W. Xuan",
+        "Benjamin Fulton",
+        "Lauren I. Biddle",
+        "Jack Foley",
+        "Kyle Franson",
+        "Howard Isaacson",
+        "Rocio Kiman",
+        "Samuel W. Yee",
+        "Jingwen Zhang"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "pdf_link": "https://arxiv.org/pdf/2612.20585v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.20585v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.20585v1/2612.20585v1/gold_mass_sma.png"
+    }
+  ]
+}
