@@ -1,0 +1,347 @@
+{
+  "announcement_date": "2026-12-16",
+  "updated_at": "2026-12-16T13:05:16.046466+00:00",
+  "category": "astro-ph.EP",
+  "paper_count": 10,
+  "papers": [
+    {
+      "id": "2612.23114v1",
+      "title": "The Geoscience and Observables of Hot Rocky Exoplanets",
+      "abstract": "The launch and early success of the James Webb Space Telescope (JWST) have opened the first practical observational window into the atmospheres and surfaces of rocky exoplanets. In the near term, the most accessible targets are warm to hot rocky planets that transit small M-dwarf stars, for which transmission spectra, secondary eclipses, and phase curves can probe the presence or absence of substantial secondary atmospheres. Early JWST observations have produced strong evidence for airless or thin-atmosphere rocky worlds, while robust detections of secondary atmospheres around small M-dwarf planets remain challenging. In this review, we connect these observational constraints to the geoscience of rocky planetary surfaces. We discuss how igneous differentiation, melt fraction, host-star chemical diversity, crustal evolution, and space weathering shape plausible exoplanet surfaces, with Earth-like secondary crusts emerging as a likely common outcome but not the only possible surface state. We review how JWST can test key hypotheses for hot rocky planets, including mapping the cosmic shoreline in M-dwarf systems and assessing whether basaltic surfaces are common. Finally, we highlight the laboratory, Solar System, and observational advances needed to interpret the emerging population of hot rocky worlds.",
+      "authors": [
+        "Jacob Lustig-Yaeger",
+        "Claire Marie Guimond",
+        "Hannah Diamond-Lowe",
+        "Avi M. Mandell",
+        "Paul K. Byrne",
+        "Diogo L. Lourenço",
+        "Svetlana Berdyugina",
+        "Tilman Spohn",
+        "Renyu Hu",
+        "Francesca Miozzi",
+        "Elsa Ducrot",
+        "Tim Lichtenberg",
+        "Brice-Olivier Demory"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.23114v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.23114v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 60,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=800&q=80"
+    },
+    {
+      "id": "2612.23232v1",
+      "title": "Dynamical Stability and Habitability in the GJ 3293 System",
+      "abstract": "Orbital stability is an important factor in determining planetary habitability, as it plays a major role in terrestrial planet climate evolution and their overall survival within the system. GJ 3293 is a nearby M-dwarf hosting four known companions. Radial velocity measurements provide minimum planetary mass estimates, where the true mass is a function of the orbital inclination. In this work, we perform a stability analysis of the system, identifying stable inclinations, viable masses, and regions where additional terrestrial planets may persist. Our analysis uncovers two dynamically stable configurations at inclinations of 81 degrees and 88 degrees, corresponding to true masses of 7.695 M_⊕ and 7.605 M_⊕ for habitable zone (HZ) planet GJ 3293 d, respectively. Applying multiple independent mass-radius relationships to these masses results in radius estimates ranging from 1.710 R_⊕ to 2.676 R_⊕, consistent with a terrestrial composition, though a volatile-rich composition cannot be ruled out. Injection-recovery simulations, performed using both minimum mass architecture and simulated true mass configurations, largely exclude the presence of additional Earth-mass planets in the HZ of the system. However, stable regions emerge beyond 0.8 au. As a Habitable Worlds Observatory Preliminary Input Catalog (HPIC) system, GJ 3293 illustrates the importance of dynamical vetting for potential Habitable Worlds Observatory targets. Finally, we encourage the use of dynamical vetting procedures such as ours to aid in the identification of exoplanetary systems that may host stable orbits for potentially habitable worlds.",
+      "authors": [
+        "Skylar D'Angiolillo",
+        "Stephen R. Kane"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.23232v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.23232v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 40,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.23232v1/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": "2612.23327v1",
+      "title": "A Representative Transiting Exoplanet Census of the Milky Way Disk with the Vera C. Rubin Observatory: A Staged Post-LSST Survey for Rubin2036 and Astro2030",
+      "abstract": "The Vera C. Rubin Observatory can build a census of tens of thousands of transiting planets across the Milky Way disk, along lines of sight that Kepler never observed. We propose a dedicated, staged survey that does this, beginning when the ten-year LSST ends in 2036. Phase 1 observes 184 of 360 candidate Galactic-plane fields (3,600 deg²) in five seasons, each in one 30-night campaign at a 6-minute cadence, with 90% of the telescope time. Phase 2, a later decision, completes all 360 fields in about five more seasons. Every planet is found in the survey data alone. We simulate the survey from star counts, Kepler-derived occurrence rates, transit geometry and the LSST photometric error model, and test the period search with injected planets. Of the 117,000 transiting planets in the 360 fields that pass a detectability gate, 39% are recovered at the correct period at a period-recovery false-discovery rate of 5% (wrong periods and statistical false alarms): about 27,000 planets in phase 1 for fields chosen to span the disk (23,000 for an average choice of fields) and about 46,000 in the full survey. The sample is dominated by giant and sub-Saturn planets around K and G dwarfs (98% of the reference set is at least 4 R_⊕) and by periods under 4 days; M dwarfs contribute a small sample of 1--4 R_⊕ planets, and Earth-size and habitable-zone planets are out of reach. All counts are conditional on Kepler occurrence rates and are upper bounds, because blends, stellar variability and red noise are not modelled. The catalogue is one of period-verified candidates: statistical validation and mass confirmation are follow-up steps that we do not claim. Rubin's post-2036 time is the opportunity to measure how planet occurrence varies with Galactic environment, which no existing sample can do, and a five-season first phase delivers a sample large enough to begin.",
+      "authors": [
+        "Suber Corley",
+        "Claudio Cáceres",
+        "Bolivia Cuevas-Otahola",
+        "Eric D. Feigelson",
+        "Matthew D. Garrod",
+        "Andjelka B. Kovačević",
+        "Nigel J. Mason",
+        "Nitya Pandey",
+        "Victor Vincent",
+        "Keivan G. Stassun"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.23327v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.23327v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 38,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.23327v1/2612.23327v1/fig9_recovered_per_cell.png"
+    },
+    {
+      "id": "2612.25031v1",
+      "title": "Sample Size Requirements for Detecting Age Evolution of the Planet Radius Distribution",
+      "abstract": "The radius distribution of small, close-in exoplanets is predicted to evolve with stellar age. Measuring this evolution requires comparing occurrence rates across age-selected stellar subsamples. Small sample sizes and imprecise stellar ages have historically prevented robust inference. We present a simulation-based inference framework for the planet radius distribution, coupling a forward model of transit survey observations, including per-star detection completeness and radius measurement noise, to an amortized neural posterior estimator. Once trained on simulated observations, the network returns full posteriors in milliseconds, making it feasible to marginalize over stellar age uncertainties by Monte Carlo. On simulated samples of 85,000 stars, the framework recovers all population parameters, passes simulation-based calibration at every credible level tested, and agrees with explicit-likelihood MCMC. We find that posterior precision is set by the number of detected planets for stellar sample sizes of 2,000--85,000 stars. We model a planet radius distribution as two lognormal distributions and find that the fraction of super-Earths and occurrence rate are well constrained with 40 detected planets; the peak locations requires 200; and the population widths require a sample comparable to the entire Kepler FGK catalog. Resolving changes in the radius distribution predicted by atmospheric evolution models requires of order 10³ detected planets around age-dated young stars, some forty times the current young Kepler sample but within reach of the combined surveys of TESS, PLATO, and Roman.",
+      "authors": [
+        "Anne Dattilo",
+        "Eric B. Ford"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "pdf_link": "https://arxiv.org/pdf/2612.25031v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.25031v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 24,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.25031v1/2612.25031v1/fig_min_shift_pair.png"
+    },
+    {
+      "id": "2612.23402v1",
+      "title": "Atmospheric Thermal Structure and Chemistry of the Auroral Ultracool Dwarf LSR J1835+3259 II: Time-Resolved Retrievals with JWST/NIRISS-SOSS",
+      "abstract": "We present a time-resolved atmospheric retrieval analysis of the auroral brown dwarf LSR J1835+3259 using JWST/NIRISS-SOSS spectroscopy. Extending previous studies that focused only on the extrema spectra, we perform time-resolved retrievals on the full time-series dataset with Tempawral to investigate the origin of rotational variability. Our results show that the variability is best explained by a combination of potentially auroral processes in the upper atmosphere and cloud dynamics at depth. We detect a 110 K temperature perturbation in the upper atmosphere (extending from 10⁻⁴ to 10⁻¹ bar) accompanied by co-evolving changes in H⁻ abundance of Δ(H⁻) = 1.98⁺⁰.⁰⁰⁵₋₀.₀₀₃ dex. The abundance H⁻ deviates significantly from the predictions of the grid-model, suggesting an additional origin beyond temperature variation alone. The in-phase relationship between temperature and H⁻ strongly suggests a common origin, consistent with the energy deposition of precipitating auroral electrons, while confirming this interpretation requires further coupled calculations of atmospheric heating and H⁻ chemistry. In a deeper atmosphere, the variability is driven by changes in the optical thickness and vertical structure of the cloud, while the cloud fraction remains nearly constant. These variations shift the vertical location of photosphere, producing correlated chemical signatures: TiO varies in phase with cloud opacity, whereas FeH varies in anti-phase. Other species show weaker variability, including alkalis at the 0.1 dex level and minimal variation in H₂O. This work demonstrates the phase relationships among atmospheric parameters revealed by time-resolved retrievals can help disentangle the thermal, chemical, and cloud processes shaping variability in ultracool dwarfs.",
+      "authors": [
+        "Fei Wang",
+        "Ben Burningham",
+        "Stuart Littlefair",
+        "Eleanor Pike",
+        "J. Sebastian Pineda"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.23402v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.23402v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 21,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.23402v1/2612.23402v1/eigen_T_spectra_v2.png"
+    },
+    {
+      "id": "2612.24871v1",
+      "title": "Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral",
+      "abstract": "The elevated Bond albedo and flat panchromatic transmission spectrum of the benchmark sub-Neptune GJ 1214 b present a challenge that aerosol models have struggled to simultaneously explain. Here, we study how microphysical clouds, hazes, and their interactions shape the reflected light of warm sub-Neptunes, using a grid of coupled cloud-haze CARMA simulations spanning a wide range of metallicities, haze production rates, vertical mixing strengths, and cloud-haze interaction strengths. Weak vertical mixing promotes haze coagulative growth to large particle sizes, producing higher single scattering albedos that elevate the near-infrared geometric albedo. We demonstrate that the phase integral q, which relates the geometric and spherical albedos and is often neglected, reaches q 1.5 across aerosol-rich sub-Neptune atmospheres in our grid; neglecting it systematically underestimates the Bond albedo. Accounting for q, we show that GJ 1214 b's observed Bond albedo of 0.45 is reproducible with standard Titan-like tholin optical properties, without invoking a \"maximally reflective\" haze, for 3000× solar metallicity atmospheres with moderately weak vertical mixing and haze production rates of 10⁻¹¹ to 10⁻¹⁰ g cm⁻² s⁻¹, though in general the Bond albedo does favor hazes that scatter efficiently near 1 μm, where the host star's emission peaks. For the same reason, cloud-haze interactions, which mainly elevate the optical geometric albedo, are sub-dominant for GJ 1214 b. The models simultaneously fit GJ 1214 b's panchromatic transmission spectrum, strengthening the case for an extremely metal-rich atmosphere and highlighting the importance of aerosol microphysics for interpreting sub-Neptune observations.",
+      "authors": [
+        "Vighnesh Nagpal",
+        "Maria E. Steinrueck",
+        "Diana Powell",
+        "Peter Gao",
+        "Caroline Piaulet-Ghorayeb",
+        "Natasha E. Batalha"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "pdf_link": "https://arxiv.org/pdf/2612.24871v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.24871v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 14,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.24871v1/2612.24871v1/fig2_clouds_vs_met_hazes_vs_hprod.png"
+    },
+    {
+      "id": "2612.24953v1",
+      "title": "Exomoon searches in stellar light curves within seconds using vernier coordinates",
+      "abstract": "The planets of the Solar System host hundreds of moons, but no moon around an extrasolar planet (exomoon) has been confirmed. In space-based stellar photometry, photodynamical transit searches compare the Bayesian evidence of planet-moon and planet-only models, but current software needs hours per planet, too slow for Kepler and soon PLATO. Moreover, because transits sample the moon's orbit only once per planetary revolution, its period posterior fractures into hundreds of narrow aliases, which nested sampling in period-phase space explores with 10⁹ likelihood evaluations, often without reproducible evidences. Our goal is to make photodynamical exomoon searches reproducible and fast enough to screen a thousand Kepler planets within a few hours on one CPU core, instead of CPU-months or years as previously with Pandora 1.3. We seek a parametrisation in which period aliases no longer trap the sampler and the evidence stays unchanged. We introduce vernier coordinates, which replace the moon's period and phase offset with its phase at a reference transit, its fractional phase advance per planetary orbit, and the integer number of moon orbits per planetary orbit. They line up the aliases as neighbouring likelihood plateaus, and a closed-form importance weight keeps the inference exact. We combine them with a faster photodynamical model and a compiled nested sampler. With Pandora 2.0, an exomoon search needs only 10⁶ likelihood evaluations to reach 99.9% recall at a false-alarm rate below 0.3%. This takes a few CPU-seconds per light curve, more than 10⁴ times faster than Pandora 1.3 fits. Full characterisation of a flagged candidate still requires 10⁹ evaluations, but converges to reproducible posteriors and evidences. The transformation applies wherever periodic signals are sampled stroboscopically and could accelerate other software in astronomy and beyond.",
+      "authors": [
+        "Michael Hippke",
+        "René Heller"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "pdf_link": "https://arxiv.org/pdf/2612.24953v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.24953v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 13,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.24953v1/2612.24953v1/fig_collapse.png"
+    },
+    {
+      "id": "2612.25120v1",
+      "title": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
+      "abstract": "Determining the prevalence of life in the Solar neighborhood requires the atmospheric characterization of a few dozen nearby temperate terrestrial exoplanets. This requirement drives the architecture selection for the LIFE space mission, which features a formation-flying nulling interferometer observing in the mid-infrared. To facilitate this selection process, we develop an end-to-end framework to estimate the exoplanet detection yield of an arbitrary instrument architecture while explicitly considering correlated instrumental errors and their treatment. We apply it to compare the performance of three architectures previously considered for LIFE: a dual Bracewell nuller in an X-configuration (DBW-X), a four-input kernel nuller in a kite configuration (K4-Kite), and a five-input kernel nuller in a pentagon configuration (K5-Pentagon). We find that within two years, the DBW-X detects ≈ 66 (50), the K4-Kite ≈ 73 (54), and the K5-Pentagon ≈ 57 (37) temperate terrestrial exoplanets under low (high) instrumental perturbations. These findings depend on several study-specific factors, such as the adopted stellar catalog or planet population, which can change their relative performance. The sensitivity of these results highlights the need to carefully consider such factors in ongoing systematic architecture trade studies for LIFE, for which our end-to-end framework provides a robust foundation.",
+      "authors": [
+        "Philipp A. Huber",
+        "Felix A. Dannert",
+        "Romain Laugier",
+        "Jonah T. Hansen",
+        "Adrian M. Glauser",
+        "Sascha P. Quanz",
+        "LIFE Collaboration"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "pdf_link": "https://arxiv.org/pdf/2612.25120v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.25120v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 12,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.25120v1/2612.25120v1/architecture_plot.png"
+    },
+    {
+      "id": "2612.23150v1",
+      "title": "The Search for the Planet Predicted by a Velocity Kink in the HD 97048 Protoplanetary Disk",
+      "abstract": "Localized kinks in protoplanetary disk gas kinematics offer a promising indirect route to discovering newborn planets, yet independent confirmation of these candidates remains elusive. We present the latest targeted direct-imaging test of the kink-planet paradigm using JWST/NIRCam observations of HD 97048, a benchmark system wherein a 2-3\\,M Juₚ planet has been predicted at a projected separation of 0.45′′. We perform coronagraphic imaging with the F200W and F444W filters using angular differential imaging (ADI) and reference star differential imaging (RDI). The F200W ADI results reveal a 5.3σ companion candidate offset by 34′ in position angle from the predicted planet location, with a clump at the same position in the F200W RDI data, but no corresponding detection in F444W with either method. The F200W flux of 4.5×10⁻⁴Jy indicates a planet mass of 9.2\\,M Juₚ for a 1 Myr planet under AMES-Cond evolutionary models and assuming no local disk extinction. The F444W upper limit is compatible with this photometric interpretation. Residual ADI systematics and structured scattered light from the disk prevent us from confirming the planetary nature of this source. At the outer edge of the scattered-light disk, our F200W data reach a detection limit of 1.7×10⁻⁶ Jy, corresponding to 0.4\\,M Juₚ under the same evolutionary model assumptions. The RDI analysis further resolves the disk rings in total intensity and reveals azimuth-dependent brightness asymmetries that may trace shadows or intrinsic nonaxisymmetric structure.",
+      "authors": [
+        "Camryn Mullin",
+        "Ruobing Dong",
+        "Jarron Leisenring",
+        "Doug Johnstone",
+        "Gabriele Cugno",
+        "Kellen Lawson",
+        "Yu-Chia Lin",
+        "Miles Lucas",
+        "Kevin Wagner",
+        "Schuyler G. Wolff",
+        "Michael R. Meyer",
+        "Marcia Rieke"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "pdf_link": "https://arxiv.org/pdf/2612.23150v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.23150v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 12,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.23150v1/2612.23150v1/ALMA_1x2_with_planet_loc.png"
+    },
+    {
+      "id": "2612.24344v1",
+      "title": "Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings",
+      "abstract": "Characterizing the physical and chemical structures of protoplanetary discs is fundamental to understanding the processes of planet formation. In particular, the gas surface density is a critical parameter, as it determines the quantitative potential for planet formation and the gas regulates physical and chemical processes within the disc. However, it has been challenging to observationally measure the gas surface densities with conventional methods. We aim to constrain the radial profile of the gas surface density in the nearby protoplanetary disc surrounding the 10 Myr-old Herbig Ae star HD 169142 and discuss its planet formation potential in terms of its gas content. We produced a deep image cube of the CO J=2-1 line at 0.15 arcsec resolution by concatenating all available archival Atacama Large Millimeter/submillimeter Array (ALMA) data. Our analysis focuses on the Lorentzian line wings resulting from pressure broadening, which is sensitive to the volume density of molecular hydrogen. We detect radially resolved pressure-broadened line wings and constrain the radial profile of the total gas surface density. The gas surface density shows a ring-like structure and peaks at r=64 au with a value of 13-51 g cm⁻². The gas ring is colocated with the outer ring of the dust continuum disc. The gas mass within the ring at r 64 au is substantial and is estimated to be 22-90\\ M Juₚ. The gas surface density is around the threshold for gravitational instability. We also detect tightly wound spirals in the CO disc, implying that the disc is in a gravitationally self-regulated state. The detection of a significant reservoir of gas in a 10 Myr-old disc is not fully consistent with standard disc evolution scenarios, in which the gas disc is typically assumed to dissipate within the first few Myr. This may also extend the planet formation window beyond previous expectations.",
+      "authors": [
+        "Tomohiro C. Yoshida",
+        "Hideko Nomura",
+        "Sean M. Andrews",
+        "Jaehan Bae",
+        "Marcelo Barraza-Alfaro",
+        "Myriam Benisty",
+        "Alice S. Booth",
+        "Gianni Cataldi",
+        "Pietro Curone",
+        "Ian Czekala",
+        "Stefano Facchini",
+        "Daniele Fasano",
+        "Kenji Furuya",
+        "Cassandra Hall",
+        "Iain Hammond",
+        "Andrés F. Izquierdo",
+        "Giuseppe Lodato",
+        "Cristiano Longarini",
+        "Munetake Momose",
+        "Giovanni Rosotti",
+        "Jochen Stadler",
+        "Richard Teague",
+        "Takashi Tsukagoshi",
+        "David J. Wilner",
+        "Andrew J. Winter"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "pdf_link": "https://arxiv.org/pdf/2612.24344v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.24344v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 10,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.24344v1/2612.24344v1/dust_and_co_revised.png"
+    }
+  ]
+}
