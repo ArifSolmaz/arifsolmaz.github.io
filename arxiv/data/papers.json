@@ -1,38 +1,27 @@
 {
-  "announcement_date": "2026-12-17",
-  "updated_at": "2026-12-17T07:59:49.807420+00:00",
+  "announcement_date": "2026-12-18",
+  "updated_at": "2026-12-18T07:39:37.324790+00:00",
   "category": "astro-ph.EP",
-  "paper_count": 10,
+  "paper_count": 14,
   "papers": [
     {
-      "id": "2612.25445v1",
-      "title": "Interpreting Kepler-12b's Asymmetric NIRSpec/PRISM Transmission Spectrum with 2-D Microphysical Cloud Modeling",
-      "abstract": "JWST transmission spectroscopy can resolve differences between the morning and evening limbs of tidally locked exoplanets, providing new constraints on three-dimensional atmospheric structure and cloud formation. Recent NIRSpec/PRISM observations of the hot Jupiter Kepler-12b by Holmberg et al. revealed a strongly muted morning-limb spectrum, a clear evening limb, and a large retrieved temperature contrast. We investigate whether this asymmetry can be reproduced in forward models by post-processing temperature and wind outputs from a three-dimensional General Circulation Model with 2-D CARMApy microphysical cloud simulations and generating limb-resolved transmission spectra with PICASO. Motivated by previous work inferring low atmospheric metallicity, we explore atmospheric metallicities of 0.1, 0.3, and 1.0 Z_☉, as well as several strengths of vertical mixing. While our GCMs cannot match the magnitude of the temperature contrast inferred from the observations, our low-metallicity microphysics models can roughly match the spectra and reproduce the asymmetric cloud coverage, as long as Mg2SiO4 is the dominant cloud species. Including predicted Al2O3 opacity produces clouds on both limbs and over-mutes the evening limb spectra. Comparisons with one-dimensional calculations show that longitudinal advection substantially depletes evening limb Mg2SiO4. In contrast, 1-D models predict more clouds on the evening limb, strongly discrepant with the observations, demonstrating the importance of 2-D transport in the interpretation of these data. These results demonstrate the constraining power of limb-resolved measurements from JWST on cloud microphysics and atmospheric models.",
+      "id": "2612.28683v1",
+      "title": "Infrared atmospheric heating hampers the habitability of M star planets",
+      "abstract": "M stars host a majority of currently characterizable exoplanets, and these systems will feature among the first targets of the next observatories aimed at small temperate planets. Their climate dynamics warrant a thorough investigation in preparation for these upcoming capabilities. Here we present a suite of three-dimensional global climate model simulations exploring the impact of the spectral energy distribution of the host star on the climate of tidally locked exoplanets around M stars up to the onset of the runaway greenhouse effect. We supplement these with equivalent simulations with the stellar spectrum of a G star, to isolate the influence of the stellar spectrum on climate. The extra infrared contribution from an M star hampers habitability relative to a G star. Infrared absorption amplifies the static stability of the atmosphere and inhibits convective heat transport, resulting in a state of radiative-advective equilibrium around M stars. The dayside of G star planets, on the other hand, remains in advective-convective equilibrium with higher planetary albedo and cooler surface temperatures, yielding a runaway threshold higher by 230-300 Wm-2. We identify a dynamical transition which shuts off the global overturning circulation at instellations much lower than the runaway threshold for both stellar types explored. This prevents the circulation's descending branch from drying the nightside and allows clouds to accumulate. This increases surface temperatures and hampers habitability even though the planet is still in its theoretical habitable zone.",
       "authors": [
-        "Thomas D. Kennedy",
-        "Maria Steinrueck",
-        "Wolf Cukier",
-        "Dominic Samra",
-        "Emily Rauscher",
-        "Måns Holmberg",
-        "Duncan Christie",
-        "Jacob A. Weglarz",
-        "Arjun B. Savel",
-        "Matthew C. Nixon",
-        "Christopher P. Wirth",
-        "Yanbo Pan",
-        "Diana Powell",
-        "Néstor Espinoza"
+        "Ryan Boukrouche",
+        "Rodrigo Caballero",
+        "Neil T. Lewis"
       ],
       "categories": [
         "astro-ph.EP"
       ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "pdf_link": "https://arxiv.org/pdf/2612.25445v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.25445v1",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.28683v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.28683v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 40,
+      "tweetability_score": 48,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -41,39 +30,23 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.25445v1/2612.25445v1/fig_temperature.png"
+      "figure_url": "https://arxiv.org/html/2612.28683v1/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
     },
     {
-      "id": "2612.25669v1",
-      "title": "Support for sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST",
-      "abstract": "Warm sub-Neptunes are an interesting class of exoplanets whose atmospheric chemistry can be well-studied with the James Webb Space Telescope (JWST). Recent observations with JWST of such planets have clarified some issues, but have also raised new questions. GJ 3470 b is a prominent example of a warm sub-Neptune. In this paper, we report on the analysis of its emission spectrum, obtained with NIRSpec G395H on JWST. We do not detect an eclipse in our JWST data. After calculating orbital parameters based on new TESS data of the system and confirming that we did not miss the eclipse due to the timing of our JWST observations, we set a 2σ upper limit of 600 K on the blackbody temperature based on the null detection. We also analyze archival data at both 3.6 and 4.5 μm from the IRAC instrument on the Spitzer Space Telescope independently, and find that planetary emission may be weaker than previously reported. Based on these findings and comparisons to similar planets, we discuss the potential characteristics of GJ 3470 b's atmosphere, such as the presence of aerosols --- and what that may mean for the atmospheres of other warm sub-Neptunes.",
+      "id": "2612.27503v1",
+      "title": "First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets",
+      "abstract": "Terrestrial exoplanets are exciting cases of geophysical modeling, primarily for their aspects of being fringe cases and for habitability. A rocky planet's ability to hold the stellar wind away from its atmosphere depends partly on the size of its metallic core. Assuming an active dynamo, I tested how core size affects whether a rocky planet's magnetic field holds the stellar wind outside its atmosphere. I compared seven interior models for nine exoplanets using 20,000 paired Monte Carlo draws per planet, and I analyzed eight comparison cases and five Solar System bodies separately. These are first-order estimates, meant as a starting point for fuller modeling of planetary interiors and magnetospheres. Requiring dry iron-nickel mass balance lowered core mass fractions from 0.400-0.517 to 0.166-0.202, while all nine mantles were peridotite. The smaller cores weakened the modeled fields, so fewer draws cleared an atmospheric boundary at two planetary radii. For the two largest super-Earths in the sample, 55 Cancri e and LHS 1140 b, clearance fell from 66.1% to 26.4% and from 55.1% to 17.3%. Holding the thermodynamic shell factor fixed changed the dipole scaling with core radius from M Rc¹¹/³ to M Rc³. This lowered clearance further, to 16.9% and 11.3%, but raised it for planets with smaller cores, such as TRAPPIST-1e (0.4% to 2.3%). Stellar wind pressure contributed the most uncertainty among the baseline inputs. Cutting the dipole to one-tenth strength lowered clearance even for Kepler-442b, which had the largest nominal margin, from 99.5% to 34.1%. Clearing this modeling boundary really only shows what exoplanet to examine further, because this modeling does not show significant chance of atmospheric survival through geological time or planetary habitability, which also depend on many other factors, such as geology, escape velocity, and volatile supply.",
       "authors": [
-        "Laura Flagg",
-        "Jake D. Turner",
-        "Ray Jayawardhana",
-        "V. Abby Boehm",
-        "Ryan Challener",
-        "Louis-Philippe Coulombe",
-        "Guangwei Fu",
-        "David Lafrenière",
-        "Nikole Lewis",
-        "Loïc Albert",
-        "Lisa Dang",
-        "Doug Johnstone",
-        "Lisa Kaltenegger",
-        "Gillis Lowry",
-        "Stefan Pelletier",
-        "Caroline Piaulet-Ghorayeb",
-        "Michael Radica",
-        "Jared Splinter"
+        "Roger Hart"
       ],
       "categories": [
-        "astro-ph.EP"
+        "astro-ph.EP",
+        "physics.geo-ph"
       ],
       "published": "2026-12-16",
       "updated": "2026-12-16",
-      "pdf_link": "https://arxiv.org/pdf/2612.25669v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.25669v1",
+      "pdf_link": "https://arxiv.org/pdf/2612.27503v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27503v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 38,
       "summary": "",
@@ -84,108 +57,35 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.25669v1/2612.25669v1/figures/white_lcs_binned.png"
+      "figure_url": "https://arxiv.org/html/2612.27503v1/2612.27503v1/integrated_04_atmosphere.png"
     },
     {
-      "id": "2612.25319v1",
-      "title": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
-      "abstract": "The PLATO mission will monitor hundreds of thousands of stars, making quantitative yield estimates essential for optimizing observing strategies and constraining planet-formation models. We update the expected total exoplanet yield and the yield of small planets (Rₚ < 2 R_⊕) in the conservative habitable zone (HZ), and assess its dependence on observing strategy. We selected F-, G-, K-, and M-type targets in magnitude bins centered up to V = 16 mag from the PLATO Input Catalog in the nominal southern long-duration field. We assigned mass-matched New Generation Planet Population Synthesis populations for 0.3, 0.5, 0.7, and 1.0 M_☉ stars. Detectability includes geometric transit probability, at least two observed transits, target-dependent photometric noise, and a signal-to-noise ratio ≥ 6. HZ boundaries were computed for each target. The 3+1-year strategy maximizes the total yield, with 72,420 ± 270 expected detections, compared with 33,870 ± 180 for 2+2-year and 19,090 ± 140 for continuous 4-year pointing. The yield is dominated by short-period Neptunes, super-Earths, and Earth-sized planets. For small HZ planets, the 2+2-year strategy gives the highest nominal yield, 102 ± 10, compared with 85.2 ± 9.2 and 84.8 ± 9.2 for the 3+1-year and 4-year strategies. M dwarfs provide most Earth-sized and sub-Earth HZ detections. For G-type hosts and planets with 0.75 ≤ Rₚ < 2 R_⊕, continuous 4-year pointing gives the largest yield, 21.0 ± 4.6. The strategies favor complementary objectives: 3+1 years maximizes total yield, 2+2 years broadens sky coverage while preserving multi-year monitoring and potentially facilitating follow-up from both hemispheres, and continuous 4-year pointing maximizes baseline and terrestrial HZ planet yield around G stars. These results inform PLATO observing strategy planning and follow-up prioritization.",
+      "id": "2612.27749v1",
+      "title": "JWST/MIRI Coronagraphy Reveals a Complex M-dwarf System: an Eccentric Warm Jupiter and Benchmark Binary Brown-Dwarf Pair Orbiting HIP 79431",
+      "abstract": "HIP 79431 is a nearby (14.58 pc), metal-rich ([Fe/H] = +0.4 dex) M3V dwarf hosting an eccentric (e≈0.27) warm Jupiter at 0.35 AU. Long-baseline Keck/HIRES radial velocities and Hipparcos--Gaia DR4 proper-motion measurements reveal radial and tangential accelerations indicative of a longer-period companion inducing reflex motion in the host star. We present the discovery of HIP 79431 Bab, a binary brown dwarf companion initially detected with JWST/MIRI (GO 9091) in the F1065C and F1550C filters at a projected separation of ≈2\" (≈30 AU). Follow-up Keck/NIRC2 imaging resolves the companion as a tight brown dwarf binary separated by ≈1 AU (≈0.07\"). Archival VLT/NACO adaptive optics imaging recovers the unresolved brown-dwarf pair a decade earlier, establishing common proper motion. The binary pair has implied effective temperatures of T ₑff≈900 and 800 K and a Ks-band flux ratio of F Bb/F Bₐ≈0.60 (Δm≈0.55±0.10 mag). The available photometry and preliminary atmospheric modeling are consistent with a pair of mid-to-late T dwarfs. HIP 79431 Bab provides a rare benchmark for substellar evolutionary models at low masses and super-solar metallicity, assuming a composition comparable to its metal-rich host star. The proximity of the brown-dwarf pair to the eccentric warm Jupiter raises the possibility that dynamical interactions contributed to the planet's present-day orbit. Continued monitoring of the three-dimensional orbit of HIP 79431 Bab will yield dynamical masses and resolved spectroscopy will determine bolometric luminosities and metallicities.",
       "authors": [
-        "M. G. Albanese",
-        "R. M. Ienco",
-        "G. Covone",
-        "D. Esposito",
-        "A. G. Gaudio",
-        "V. Nascimbeni",
-        "I. Pagano",
-        "G. Piotto",
-        "V. Saggese",
-        "A. Balbi"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "pdf_link": "https://arxiv.org/pdf/2612.25319v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.25319v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 35,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.25319v1/2612.25319v1/totalyield.png"
-    },
-    {
-      "id": "2612.26444v1",
-      "title": "Assessing Eclipse Occurrence and Timing Uncertainties for Ariel's Mission Candidate Sample: A Multi-Instrument Confirmation Strategy",
-      "abstract": "The Ariel Space Mission will characterise exoplanet atmospheres through transmission and emission spectroscopy for 1000 targets across four observational tiers. However, this strategy assumes eclipses occur and can be efficiently scheduled, raising two critical uncertainties: (1) geometric ambiguity questioning whether the occurrence of eclipses is guaranteed, and (2) eclipse timing uncertainties exceeding observation windows. We develop a Bayesian MCMC framework using Rayleigh-Exponential (RE) eccentricity priors tailored to the Ariel Mission Candidates (MCs, N=808) to quantify both uncertainties. Among them, we identify 439 systems with radial-velocity data and a catalogued circular orbit, whose timing uncertainties may be overestimated by the population prior, and flag these as lower-priority confirmation candidates. Our analysis identifies 104 geometrically ambiguous targets (12.9\\%) with uncertain eclipse occurrence and 510 timing-ambiguous targets (73.8\\% of high-confidence eclipsers) whose timing uncertainty exceeds eclipse duration. Among high-priority targets, defined as those requiring N iₙt ≤ 10 Ariel eclipse observations to reach an SNR of 5, 256 geometrically or timing-ambiguous candidates remain unconfirmed and warrant pre-mission follow-up. We evaluate TESS, CHEOPS, PLATO, and Pandora for their eclipse confirmation capability using instrument-specific response curves, noise models, and observing strategies. Of the 256, 154 (60\\%) are confirmable by at least one instrument: Pandora can address all 154, CHEOPS 20 bright targets through dedicated proposals, PLATO 10 targets in its first long-duration field (LOPS2), and TESS archival data 4. A multi-instrument strategy combining archival data, targeted follow-up and survey photometry therefore offers a practical path to de-risking Ariel's eclipse scheduling before its 2031 launch.",
-      "authors": [
-        "Zoutong Shen",
-        "Billy Edwards"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "pdf_link": "https://arxiv.org/pdf/2612.26444v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.26444v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 32,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.26444v1/2612.26444v1/Multi_Instrument_Sky_Map.png"
-    },
-    {
-      "id": "2612.27142v1",
-      "title": "Storms are Brewing in Orion: A Search for Additional Transiting Companions to Young Substellar Hosts in JWST Monitoring of the ONC",
-      "abstract": "Despite the large population of confirmed transiting exoplanets, currently there are no known transiting planets younger than 3 Myr. Moreover, no transiting companions to substellar hosts have been discovered. However, the discovery of the STORM 58 transiting exomoon candidates in the JWST NIRCam light curves of the Orion Nebula Cluster (ONC) suggests that transit searches can be extended to younger, lower-mass hosts than previously explored. Here we conduct a transit search of over one hundred substellar light curves obtained through GO 8155 to identify additional transit-like signals. We visually identify about a dozen plausible single transit-like events, though we find none nearly as compelling as the STORM 58 transits. We detect no signals consistent with eclipsing binary brown dwarfs or planets. We then conduct a statistical test on the visually-identified signals and find that only three are significant at the >5σ level. Extensive followup would be required to determine whether the transit-like events occur periodically, thereby distinguishing transiting companions from false positive scenarios. This search of the largest sample yet examined at these ages and host masses will work towards constraining the occurrence rate of short-period companions around low-mass 2-100 MₐthrmJuₚ hosts. While robust constraints of the occurrence rate of smaller companions requires follow-up to determine the false-positive rate, our nondetection of eclipsing substellar binaries within this sample already constrains the binary occurrence rate to <9% (95.45% confidence) for near-equal-mass binaries with orbital periods <3 days.",
-      "authors": [
-        "Brooke Kotten",
-        "Madyson G. Barber",
-        "Mary Anne Limbach",
-        "Yao Tang",
-        "Andrew Vanderburg",
-        "Matson Garza",
-        "Mikayla J. Wilson",
-        "Reza Ashtari",
-        "Andrew W. Mann",
-        "Kaylee Barbera",
-        "Aster G. Barry-Taylor",
-        "Matthew De Furio",
-        "Jonathan J. Fortney",
+        "Marvin Morgan",
+        "Brendan P. Bowler",
         "Kyle Franson",
-        "Maggie Ju",
-        "Allison M. McCarthy",
-        "Melinda Soares-Furtado",
-        "Andrew J. Skemer",
-        "Kevin B. Stevenson",
-        "Johanna M. Vos"
+        "Lillian Jiang",
+        "Jerry W. Xuan",
+        "Adina D. Feinstein",
+        "Darryl Znearby. Seligman",
+        "David R. Ciardi",
+        "Kimberly Ward-Duong",
+        "Claire Finley",
+        "Quang H. Tran"
       ],
       "categories": [
         "astro-ph.EP",
         "astro-ph.SR"
       ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "pdf_link": "https://arxiv.org/pdf/2612.27142v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.27142v1",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.27749v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27749v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 28,
+      "tweetability_score": 30,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -194,24 +94,31 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.27142v1/2612.27142v1/field.png"
+      "figure_url": "https://arxiv.org/html/2612.27749v1/2612.27749v1/HIP79431_Imaging_Astrometry_Cutout.png"
     },
     {
-      "id": "2612.26493v1",
-      "title": "Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves",
-      "abstract": "We present a catalog of 30 transiting-planet candidates around K and M dwarfs identified in an independent search of public light curves from the Transiting Exoplanet Survey Satellite (TESS). The search covered 10,334 stars with two-minute-cadence SPOC light curves and 55,080 stars with at least five sectors of TESS-SPOC full-frame-image light curves, using a box-least-squares period search, an automated light-curve and pixel-level triage, and an automated second-stage vetting with transit fits and statistical false-positive estimates. Every signal reported here was then vetted individually with light-curve tests across sectors, years and independent pipelines, difference-image analyses that test all resolved Gaia DR3 neighbors, archival imaging and spectroscopy, and the statistical-validation tool TRICERATOPS. None of the 30 signals is a TESS Object of Interest (TOI) or a community TOI. However, at least 28 of them had been reported before (two in refereed catalogs, four as SPOC threshold-crossing events, the others in online catalog tables and public data repositories); we list these reports; for these signals our work is an independent detection and vetting, not a discovery. For the other two we found no prior report in the sources we searched. The candidates have orbital periods of 0.34-18.7 d and radii of 0.98-3.38 R_Earth; five have periods shorter than one day, three receive less than 3.1 times the Earth's insolation, and 12 orbit M dwarfs. False-positive probabilities range from 0.0008 to 0.25; three candidates reach FPP < 0.015 only when archival adaptive-optics contrast curves are included, and we do not claim statistical validation for any of them, because unresolved bound companions cannot be excluded without new high-resolution imaging. We describe the pipeline, its recovery of known planets and injected signals, and observing opportunities for ground-based follow-up.",
+      "id": "2612.29439v1",
+      "title": "The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets",
+      "abstract": "Characterisations of sodium (Na) in exoplanets are nearly synonymous with transit spectroscopy of the 589\\,nm doublet. Meanwhile in thermal emission, the lower planet-to-star flux contrast in the optical makes the doublet challenging to probe. At higher temperatures, however, additional atomic transitions become accessible in the near-infrared where the flux contrast is more favourable. To investigate the feasibility of detecting Na in exoplanetary atmospheres via emission spectroscopy in the near-infrared. We analyse previously published IGRINS dayside observations of the hot giant exoplanets WASP-77\\,A\\,b, WASP-121\\,b and WASP-189\\,b, and apply the cross-correlation method to search for Na signals in the H and K-bands. In addition to H₂O and CO detected on all three planets, we find Na emission signals in the atmospheres of the ultra-hot Jupiters WASP-121\\,b and WASP-189\\,b, but not in the hot Jupiter WASP-77\\,A\\,b. While H₂O and CO are well-matched by forward models, the observed Na signals are both stronger than expected and redshifted. While the continuous wavelength coverage of IGRINS enables two prominent Na near-infrared doublets at 2.207 and 2.337\\,μm to be detected, similar observations with CRIRES+ in K2166 mode notably cannot reproduce the Na detection on WASP-121b due to key spectral features falling in wavelength gaps. Dayside observations of Na spectral features in the near-infrared provide an alternative avenue for probing Na in exoplanets beyond the 589\\,nm doublet. This novel characterisation of Na lines forming deeper in the atmosphere where ionisation and NLTE effects are less significant opens new possibilities for learning about planetary climate, composition, and chemistry.",
       "authors": [
-        "Marc Faschian"
+        "Stefan Pelletier",
+        "David Ehrenreich",
+        "Michael R. Line",
+        "Valentina Vaulato",
+        "Matteo Brogi",
+        "Krishna Kanumalla",
+        "Jorge A. Sànchez",
+        "Peter C. B. Smith"
       ],
       "categories": [
         "astro-ph.EP"
       ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "pdf_link": "https://arxiv.org/pdf/2612.26493v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.26493v1",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.29439v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.29439v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 17,
+      "tweetability_score": 26,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -220,27 +127,36 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.26493v1/2612.26493v1/rp_period.png"
+      "figure_url": "https://arxiv.org/html/2612.29439v1/2612.29439v1/CCF_maps.png"
     },
     {
-      "id": "2612.27197v1",
-      "title": "Close-in planets are more common around stars with Gaia DR4 giant planets",
-      "abstract": "Whether close-in planets are more common in systems with outer giant planets provides a test of how planetary systems form. We combine a uniform sample of close-in planet candidates (0.5-16 d, 2-20 R_⊕) detected in TESS with outer giant planets from the Gaia DR4 exoplanet candidate catalogue. These outer planets are selected using Gaia data alone and consist mostly of super-Jupiters at 2-3 au. We measure the enhancement factor, f = P(inner)/P(inner), starting with Gaia's outer giants, and calibrate TESS's sensitivity using control samples matched to each Gaia host. Based on 11 joint systems, weighted by the reliabilities of both planets, close-in planets are f = 3.10⁺¹.¹⁸₋₀.₉₄ times as common around stars with a Gaia giant planet as around similar field stars, with f>1 at 99.7 per cent probability; for sub-Neptunes (2-4 R_⊕), we find f = 3.79⁺¹.⁷⁵₋₁.₃₃. Combined with published TESS occurrence rates, this implies that 29⁺¹¹₋₉ per cent of stars with a Gaia giant planet host a close-in planet of 2-20 R_⊕. Our result is robust to different selection criteria, agrees with most previous findings. These results favour a picture in which the formation of inner and outer planets is mutually enhanced, rather than one in which outer giants suppress the formation of inner planets.",
+      "id": "2612.27513v1",
+      "title": "HAT-P-11b with NIRSpec/G395H: A Warm Neptune with CO2, Aerosols, and No Evidence for Sulphur Photochemistry",
+      "abstract": "We present two JWST NIRSpec/G395H transit observations of the 800K, 0.45RJ, 0.08MJ exo-Neptune HAT-P-11b, which was previously observed to have an anomalously low metallicity for its mass. We refine the orbital parameters of HAT-P-11b using TESS data to inform our JWST reductions, resulting in a 2.8-5.2um transmission spectrum with a median transit depth uncertainty of 50ppm across three independent reductions. Across both visits, we see increased absorption at 4.4um, corresponding to CO2, but not at 4.05 micron, which would correspond to SO2. We interpret our transmission spectrum with POSEIDON free chemistry retrievals and PICASO thermochemical equilibrium and PICASO+KINETICS disequilibrium forward models. With our NIRSpec/G395H data alone, we are unable to constrain the atmospheric composition, with variations in the retrieved CO2 abundance. Our forward models strongly favour cloudy <50xsolar atmospheres over cloud-free high-metallicity atmospheres, and rule out the presence of sulphur photochemistry in atmospheres >10xsolar. When we combine our JWST observations with archival HST STIS and WFC3 spectra, our retrievals, which include a stellar contamination component, find strong evidence for CO2 (ln(B) = 22.78) and H2O (ln(B) = 7.89), weak evidence for CH4 (ln(B) = 1.98) and no SO2. Though HAT-P-11A is currently in a quiescent phase, we retrieve on the 0.3-5.2um transmission spectrum with and without stellar contamination, as the HST observations were obtained during the earlier, more active period. A range of possible atmospheric metallicities are plausible depending on the retrieval set-up. Without the inclusion of stellar contamination, we find a sub-solar metallicity in agreement with previous analyses, but when considering stellar contamination, we find a more enhanced metallicity, consistent with expectations for exo-Neptunes based on the Solar System mass metallicity trend.",
       "authors": [
-        "Kaiming Cui",
-        "David J. Armstrong",
-        "Andreas Hadjigeorghiou",
-        "Marina Lafarga"
+        "Lili Alderson",
+        "Charlotte Fairman",
+        "Sarah E. Moran",
+        "Skylar S. Larsen",
+        "Eva-Maria Ahrer",
+        "Michael Radica",
+        "Julianne I. Moses",
+        "Hannah R. Wakeford",
+        "Nikole K. Lewis",
+        "Jayesh Goyal",
+        "Matt Lodge",
+        "Ryan J. MacDonald",
+        "Daniel Valentine"
       ],
       "categories": [
         "astro-ph.EP"
       ],
       "published": "2026-12-16",
       "updated": "2026-12-16",
-      "pdf_link": "https://arxiv.org/pdf/2612.27197v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.27197v1",
+      "pdf_link": "https://arxiv.org/pdf/2612.27513v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27513v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 11,
+      "tweetability_score": 26,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -249,22 +165,118 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.27197v1/2612.27197v1/sketch.png"
+      "figure_url": "https://arxiv.org/html/2612.27513v1/2612.27513v1/hp11_jedi_wlcs.png"
     },
     {
-      "id": "2612.26186v1",
-      "title": "Five new planets from revisiting the Keck/HIRES archives",
-      "abstract": "We present a search for planetary companions in the public Keck/HIRES radial-velocity (RV) archive. We selected targets outside the California Legacy Survey and excluded stars already known to host confirmed planets. From a final sample of 103 stars, we identify five planetary companions: HD 165109 b, HD 85488 b, HD 223869 b, HD 61995 b, and HD 25311 b. Their periods range from 337 to 939 d, their RV semi-amplitudes from 19 to 44 m s⁻¹, and their minimum masses from 0.91 to 2.05 M Juₚ. For three systems, HD 61995 b, HD 223869 b, and HD 25311 b, Doppler signals appeared in earlier analyses, but their planetary origin had not been established. The additional HIRES measurements allow us to refine their orbital solutions and confirm their planetary nature. We tested all five signals against sampling aliases, temporal incoherence, stellar activity, and alternative non-planetary interpretations. We also used the available photometric and astrometric information as additional constraints and compared the signals with earlier reductions of the same HIRES spectra. For HD 31423, the extended HIRES series reveals a reversal in the RV trend and rules out the previously proposed extreme eccentricity of e=0.990. A joint fit to the HIRES velocities and the Gaia Data Release 4 (DR4) astrometric orbit yields a companion mass of 0.226⁺⁰.⁰²⁰₋₀.₀₂₁\\,M_☉. These results show that even well-studied spectroscopic archives can contain previously overlooked planetary signals.",
+      "id": "2612.28984v1",
+      "title": "Dynamos Driven by Thermohaline Convection: Application to White Dwarfs and Terrestrial Planetary Cores",
+      "abstract": "Crystallisation of the carbon-oxygen core in cooling white dwarfs can drive compositional convection, offering a plausible mechanism for generating magnetic fields via a dynamo process analogous to those in the metallic cores of terrestrial planets. Throughout most of a white dwarf cooling history, core convection operates in the thermohaline (or fingering) regime. Using self-consistent dynamo simulations, we test the ability of fingering convection to generate magnetic fields across a wide parameter range spanning weak to strong stratification relative to rotation. We find that fingering convection sustains large-scale magnetic fields across all tested regimes, organising into either axial dipoles or multipolar configurations with periodic latitudinal migrations. The transition from dipolar to multipolar fields occurs when the kinetic energy exceeds approximately ten percent of the magnetic energy, suggesting that dipolar fields break down for relatively weak inertia even in the rotation-dominated regime. Applying our derived power-law scalings to white dwarfs, we predict core magnetic fields of 0.1-1 MG. Fingering-convection dynamos could thus explain weakly magnetised white dwarfs, although they cannot account for highly magnetised stars. For terrestrial planets, we find that, in the stratification-dominated regime, this mechanism could generate weak magnetic fields comparable with Mercury's observed field. By contrast, for the Earth, our results suggest that a similar dynamo operating in the stably-stratified layer at the top of the liquid core would contribute less than one percent of the geomagnetic field.",
       "authors": [
-        "Avraham Binnenfeld"
+        "Celine Guervilly",
+        "Graeme Sarson"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "physics.geo-ph"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.28984v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.28984v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 22,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.28984v1/2612.28984v1/E5Rac3e9_U.png"
+    },
+    {
+      "id": "2612.27952v1",
+      "title": "Exploring chemical inhomogeneities in the atmosphere of KELT-20 b with high-resolution spectroscopy",
+      "abstract": "Ultra-hot Jupiters (UHJs) are the hottest known exoplanets, with dayside temperatures approaching those of K-type stars. These extreme temperatures lead to dayside dissociation of molecules and ionization of transition metals, resulting in significant changes in the expected composition with longitude if thermochemical equilibrium is assumed. The dissociation of H₂O to OH on the dayside of UHJs is a particularly important example of this, as assumptions about dissociation will strongly impact inferences for C/O ratio and bulk composition. Previous works have reported kinematic offsets between H₂O, OH, and CO signals in ground-based high-resolution spectroscopy, providing evidence that these species have different spatial distributions in UHJ atmospheres. In this work, we present a joint analysis of pre- and post-eclipse K band observations of the UHJ \\ obtained with Keck II/KPIC. We examine the frame-by-frame detection of CO and H₂O to assess changes in the relative strength of the corresponding molecular features with phase. We find that the KPIC observations lack the required signal-to-noise to quantify differing spatial distributions of H₂O and CO, but simulations at sensitivities achievable with ELTs suggest future observatories will be able to easily measure the resulting spectral changes. ELT observations will therefore require analysis tools which can account for time-dependent changes in reference frame and relative strength of individual species.",
+      "authors": [
+        "Luke Finnerty",
+        "Emily Rauscher",
+        "Michael P. Fitzgerald",
+        "Marshall C. Johnson",
+        "Ji Wang"
       ],
       "categories": [
         "astro-ph.EP"
       ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "pdf_link": "https://arxiv.org/pdf/2612.26186v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.26186v1",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.27952v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27952v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 15,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.27952v1/2612.27952v1/KELT20_phase_coverage.png"
+    },
+    {
+      "id": "2612.27803v1",
+      "title": "Limb Darkening of 18 TESS Solar-like Oscillators with CHARA Interferometry",
+      "abstract": "Limb darkening (LD) describes the centre-to-limb variation of the intensity across a stellar disc. It is important when measuring stellar angular diameters and for exoplanet transits and is generally inferred from atmospheric models. However, there are several reports that model predictions disagree with observations. Using PAVO at the CHARA Array, we measure visibilities beyond the first null for 18 TESS solar-like oscillators, constraining the LD and angular diameters independently of atmospheric models. We find that 3D STAGGER models systematically predict stronger LD than observed in both the R and I bands, with the largest discrepancy occurring for red giants around T ₑff 5000 K. Adopting the model LD coefficients would increase the inferred angular diameters by 1.10±0.15 per cent on average. We propose an empirical correction to the modelled LD coefficients using results from our analysis and previous transit studies. Applying this correction brings the interferometric radius of the benchmark K dwarf HD 219134 into agreement with published asteroseismic estimates. We also combine our interferometric angular diameters with broadband photometry to determine bolometric fluxes and effective temperatures, finding agreement with spectroscopic values to within 1σ. We use ν mₐₓ from TESS light curves to obtain precise g for all 18 stars, agreeing with spectroscopic values to within 0.25 dex. For eight stars with measurable Δν, the interferometric and asteroseismic scaling radii agree to within 3 per cent. Finally, we roughly quadruple the sample of giant stars with interferometric measurements to validate the V-K colour-temperature scale used in APOKASC-3 and calibrate a V-K surface-brightness--colour relation from the interferometric angular diameters.",
+      "authors": [
+        "Arnab Chowhan",
+        "Timothy R. Bedding",
+        "Daniel Huber",
+        "Narsireddy Anugu",
+        "Timothy R. White",
+        "J. M. Joel Ong"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.27803v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27803v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 15,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.27803v1/2612.27803v1/hr_diagram.png"
+    },
+    {
+      "id": "2612.27699v1",
+      "title": "Local Radiation Magnetohydrodynamic Simulations of the Innermost Protoplanetary Disk with Resistivity and Ambipolar Diffusion",
+      "abstract": "Protoplanetary disk (PPD) evolution in the innermost region (about 1 AU or less) is governed by a nonlinear feedback loop between temperature, ionization, and magnetohydrodynamic (MHD) activity. The thermal ionization threshold of alkali metals creates a bistable disk: a hot branch, where the magnetorotational instability (MRI) is active and drives vigorous turbulent heating, and a cold, MRI-suppressed branch where accretion is driven by magnetized wind. This bistability defines the dead zone inner boundary. We present local shearing-box simulations that simultaneously incorporate self-consistent thermodynamic evolution via M1 radiative transfer and non-ideal MHD effects (Ohmic resistivity and ambipolar diffusion), capturing this feedback. We demonstrate that at a given radius and magnetic field strength, the MRI can be sustained only above a threshold surface density, which scales approximately as R′(1/2). In the cold branch, the disk is laminar and angular momentum transport is dominated by magnetized wind, consistent with previous studies. In the hot branch, MRI turbulence dominates, and we identify a novel vertical \"sandwich\" structure near the threshold, characterized by strong turbulence in the midplane and weak turbulence in the disk surfaces. These results provide a self-consistent characterization of the thermal instability S-curve for the inner PPD and map the parameter space of the dead zone inner boundary. In particular, we find that sustaining the MRI turbulence around a solar-mass star requires accretion rates to exceed 10⁻⁸ Msun yr⁻¹. We also expect that the transition from the cold to the hot branch likely requires gravitational instability as a trigger.",
+      "authors": [
+        "Shengtang Wang",
+        "Tianhao Li",
+        "Xue-Ning Bai",
+        "Shoji Mori",
+        "Xinyu Zheng"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.27699v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27699v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 8,
       "summary": "",
@@ -275,28 +287,31 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.26186v1/2612.26186v1/final_plots/all_systems_rv_periodograms.png"
+      "figure_url": "https://arxiv.org/html/2612.27699v1/2612.27699v1/fig01.png"
     },
     {
-      "id": "2612.25416v1",
-      "title": "When Do Star Clusters Become the Field?",
-      "abstract": "Star clusters and associations provide precise stellar ages, which anchor our understanding of how young stars and planets evolve. However, these groups disperse, and the fraction of stars that remain in clusters at a given age has not been measured directly. Existing estimates rely on counts of clusters, because a star-by-star measurement requires ages for stars with no known group, which membership cannot provide. Here, we measure the fraction of stars in bound clusters and known associations as a function of age, using empirical color-magnitude diagram and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey. We find that about 20% of stars lie inside bound open clusters at 5-10 Myr, 6% at 15-150 Myr, and about 1% by 500-900 Myr. Membership in cataloged associations lasts longer but also declines: nearly all stars belong to an association at 10 Myr, about half at 30 Myr, and 20-30% at 100 Myr. Stars outside bound clusters spread out quickly, and by about 100 Myr their positions and velocities are similar to those of field stars. The field is therefore built early, with four in five stars already outside a bound cluster at 10 Myr. Beyond a few tens of megayears, most stars cannot be connected to their birth association, so studies limited to spatiokinematic members, including searches for young planets, miss most stars of those ages. We release our empirical age code, our selection corrections, and ages for every star in the catalog.",
+      "id": "2612.27324v1",
+      "title": "Wrong Period Detections in Gaia DR4 Astrometric Time Series: Anticipating Scanning-Law Aliases in Periodogram Searches for Astrometric Companions",
+      "abstract": "Gaia DR4 epoch astrometry enables the discovery of unseen companions from planets to stellar-mass black holes, and has already yielded thousands of exoplanet candidates. Given the data volume, inspecting each time series individually is mostly unfeasible, meaning we must rely on period-search pipelines normally consisting of a periodogram. However, wrong period detections could bias planet and unseen-companion demographics. We explore how the unevenly spaced observations, along with Gaia's scanning law, produce aliases in astrometric periodograms. We define the spectral window of the astrometric time series and identify its most significant frequencies as a function of sky position, which are the most likely to produce wrong period detections. Using mock DR4 catalogs, we test our criterion to flag alias peaks in the periodogram, and find that aliases explain 83\\% of the wrong periods in the simulated data. We also show that the wrong 76 and 96 days orbital solutions for Gaia-5\\,b reported in the DR4 exoplanet candidate catalog are caused by an alias of its true 359 day orbit with a scanning-law frequency and by a spectral window artifact. A two-harmonic periodogram recovers the true period in both Gaia-5\\,b and several of the wrong-period systems in the mock catalog. We recommend careful examination of astrometric periodograms to vet any wrong periods caused by aliases. Although the focus of this work is on planetary companions, these aliases depend only on the sampling and scan angles, which can affect any period search in DR4 astrometry.",
       "authors": [
-        "Andrew W. Boyle",
-        "Luke G. Bouma",
-        "Andrew W. Mann"
+        "Victor Ramirez Delgado",
+        "Megan Bedell",
+        "Andrew R. Casey",
+        "Daniel A. Yahalomi",
+        "Adrian M. Price-Whelan",
+        "Berry Holl"
       ],
       "categories": [
-        "astro-ph.SR",
         "astro-ph.EP",
-        "astro-ph.GA"
+        "astro-ph.IM",
+        "astro-ph.SR"
       ],
-      "published": "2026-12-15",
-      "updated": "2026-12-15",
-      "pdf_link": "https://arxiv.org/pdf/2612.25416v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.25416v1",
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "pdf_link": "https://arxiv.org/pdf/2612.27324v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27324v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 5,
+      "tweetability_score": 8,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -305,105 +320,49 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.25416v1/2612.25416v1/age_precision_map_gaussian_overlap_posteriors.png"
+      "figure_url": "https://arxiv.org/html/2612.27324v1/2612.27324v1/kepmodel_windows_examples.png"
     },
     {
-      "id": "2612.26391v1",
-      "title": "The PLATO Multiple Star Working Group (MSWG)",
-      "abstract": "PLATO (PLAnetary Transits and Oscillations) is an upcoming space mission to identify rocky planets by detecting transits in the light curves of solar-type host stars. It is scheduled for launch by ESA in April 2027, will travel to the second Lagrangian point in the Sun-Earth system, and will initially observe a single large field in the southern hemisphere for at least two years. The high-precision time-series photometry obtained by PLATO will be transformative for many other areas of astrophysics, in particular the study of binary and multiple star systems. The PLATO Multiple Star Working Group (MSWG) is the substantiation of Work Package 161,000, part of the Complementary Science set of work packages. The MSWG will co-ordinate work on all types of binary and multiple star systems, covering a wide range of evolutionary phases and addressing a large number of distinct science goals. In this work we introduce the MSWG, explain its relation to the wider PLATO mission and consortium, discuss the observable effects of multiplicity, and comprehensively outline the science goals that may be addressed using observations from PLATO.",
+      "id": "2612.27726v1",
+      "title": "An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey",
+      "abstract": "The Nancy Grace Roman Space Telescope's upcoming Galactic Bulge Time Domain Survey (RGBTDS) is expected to detect >1,000 new exoplanets and possibly hundreds of black holes and neutron stars throughout the Milky Way via gravitational microlensing. This deep, high-resolution infrared survey will probe different parts of the Galaxy than the long-running, optical microlensing surveys from the ground. In Paper I, we presented an updated Galactic model implementation via SynthPop, optimized for optical and infrared survey simulation toward the Galactic bulge. Here, we provide estimates of microlensing event rates and total yields for the RGBTDS. We predict a total of 88,000 detectable microlensing events assuming only stars and remnants as lenses, and only single-source, single-lens events. This yield estimate is higher than that of some prior simulations (60\\% more events than M. T. Penny et al. 2019) due to changes in the survey fields and the underlying Galactic model, as well as their methodology of scaling yields to match observed event rates from optical surveys. Our simulations provide reasonable priors on microlensing parameters such as source distance for individual event analyses. Still, significant uncertainties exist in the structure of the inner Galaxy, and measuring infrared star counts and event rates in and below the Galactic plane with Roman will enable further refinement of our models.",
       "authors": [
-        "J. Southworth",
-        "V. Bakış",
-        "Ö. Baştürk",
-        "P. G. Beck",
-        "D. M. Bowman",
-        "D. Brito de Freitas",
-        "K. Brogaard",
-        "L. Bugnet",
-        "J. A. Caballero",
-        "Ö. Çakırlı",
-        "S. L. Casewell",
-        "A. S. Chaturvedi",
-        "E. -P. Christopoulou",
-        "P. C. Clark",
-        "N. Cuello",
-        "M. S. Cunha",
-        "D. R. Czavalinga",
-        "H. J. Deeg",
-        "D. de Martino",
-        "A. Derekas",
-        "A. Escorza",
-        "M. Emilio",
-        "C. I. Eze",
-        "A. Gallenne",
-        "M. C. Gálvez Ortiz",
-        "R. A. García",
-        "A. García Hernández",
-        "K. Gazeas",
-        "K. G. Hełminiak",
-        "B. Hoyman",
-        "S. Hubrig",
-        "V. D. Ivanov",
-        "S. P. Järvinen",
-        "V. M. Kalari",
-        "B. Kalomeni",
-        "K. Kaplan",
-        "V. Kostov",
-        "A. C. Kutluay",
-        "G. Li",
-        "A. Liakos",
-        "L. Mahy",
-        "L. Mancini",
-        "F. Marcadon",
-        "P. F. L. Maxted",
-        "J. Merc",
-        "T. Merle",
-        "N. J. Miller",
-        "G. M. Mirouh",
-        "A. Miszuda",
-        "T. Mitnyan",
-        "A. Moharana",
-        "S. J. Murphy",
-        "Y. Nazé",
-        "S. Ok",
-        "S. P. Overall",
-        "O. Özdarcan",
-        "G. N. Pawar",
-        "I. Pelisoli",
-        "K. Penev",
-        "K. Poppenhaeger",
-        "B. P. Powell",
-        "A. Rebassa-Mansergas",
-        "D. F. Rocha",
-        "S. Rosu",
-        "G. Rojas García",
-        "N. Z. Rui",
-        "V. Schaffenroth",
-        "B. Smalley",
-        "K. G. Stassun",
-        "D. J. Stevens",
-        "J. C. Suárez",
-        "M. I. Swayne",
-        "L. Szabados",
-        "R. Szabó",
-        "J. S. Thomsen",
-        "G. Traven",
-        "M. Uzundag",
-        "M. Veresvarska",
-        "M. Yardımcı",
-        "K. Yakut",
-        "M. Yıldız"
+        "Mace J. Huston",
+        "Alison L. Crisp",
+        "Matthew T. Penny",
+        "Sean K. Terry",
+        "Marz Newman",
+        "Riley Patlak",
+        "Natasha S. Abrams",
+        "David P. Bennett",
+        "Aparna Bhattacharya",
+        "Tabetha S. Boyajian",
+        "Valerio Bozza",
+        "B. Scott Gaudi",
+        "Jon Hulberg",
+        "Stela Ishitani Silva",
+        "Casey Y. Lam",
+        "Jessica R. Lu",
+        "Amber Malpas",
+        "Arjun Murlidhar",
+        "Sebastiano Calchi Novati",
+        "Greg Olmschenk",
+        "Keivan G. Stassun",
+        "Takahiro Sumi",
+        "Emelly D. Tiburcio",
+        "Aikaterini Vandorou",
+        "Farzaneh Zohrabi"
       ],
       "categories": [
-        "astro-ph.SR",
-        "astro-ph.EP",
         "astro-ph.GA",
-        "astro-ph.IM"
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR"
       ],
-      "published": "2026-12-16",
-      "updated": "2026-12-16",
-      "pdf_link": "https://arxiv.org/pdf/2612.26391v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.26391v1",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.27726v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27726v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 0,
       "summary": "",
@@ -414,7 +373,137 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.26391v1/2612.26391v1/compare-Kepler6-KIC4544587.png"
+      "figure_url": "https://arxiv.org/html/2612.27726v1/2612.27726v1/eventrate_area_3deg.png"
+    },
+    {
+      "id": "2612.28484v1",
+      "title": "Gaia DR4 Giant-Planet Candidates Preferentially Orbit in the Same Sense as Their Wide Stellar Companions",
+      "abstract": "Wide stellar companions are common around planet hosts, but whether giant-planet orbits keep any memory of the companion's orbit is poorly constrained. Gaia DR4 provides astrometric orbits for companions at 0.6-3 au, and many of these hosts also have a resolved comoving companion. For each such hierarchical triple we ask whether the inner and outer orbits turn in the same sense on the sky, and summarize a sample by the sense correlation C= s iₙ s ₒut, which vanishes for isotropic orientations. Of 48 giant-planet candidates (<13\\,M Juₚ) with companions at projected separations of up to 20000 au, 38 orbit in the same sense, giving C=0.58±0.12; isotropic orientations are rejected with p=6×10⁻⁵. Corrected for the preference of the sample for face-on orbits, this corresponds to a mean mutual inclination of 51⁺¹⁴₋₁₂ degrees. Brown dwarfs give C=0.22±0.13 and stellar inner binaries C=0.12±0.02. Relative to stellar triples matched in separation, host mass, period, distance, and the detection significance of the inner orbit, the observed planet-candidate excess is ΔC=+0.50 (95% interval +0.23 to +0.77); after the selection correction, the difference is 0.33⁺⁰.¹²₋₀.₁₆. Much of the signal comes from candidates with periods near the DR4 baseline, whose masses may exceed 13\\,M Juₚ; without them, C=0.41±0.16. Secular torques from a wide companion act in the same way on prograde and retrograde orbits and cannot produce C>0 from isotropic orientations, so the alignment most likely reflects angular momentum that the planet-forming disk and the wide orbit shared at birth.",
+      "authors": [
+        "Dwaipayan Dubey",
+        "Karan Molaverdikhani",
+        "Barbara Ercolano",
+        "Fabian Grübel"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.28484v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.28484v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.28484v1/2612.28484v1/figA1_sample.png"
+    },
+    {
+      "id": "2612.27590v1",
+      "title": "Sensitivity of single-line NIR activity indices in cool stars using HARPS and NIRPS simultaneous observations",
+      "abstract": "The increased use of high-resolution NIR spectrographs and exoplanet searches around very low-mass stars creates a need for reliable NIR stellar activity indicators. We compiled 23 NIR spectral lines previously studied as stellar activity tracers, along with one new line. We then reassessed their diagnostic capability, comparing our results with the literature. We analyzed simultaneous HARPS and NIRPS observations of 20 late K- and early to late M-dwarf stars. Activity indices were computed for optical lines (Ha and Na I) and for several NIR lines compiled from the literature using ACTIN, adopting the optical indices and the FWHM of the NIRPS CCF as reference activity indicators. We investigated correlations with these reference indicators and tried to retrieve the stellar rotation period, exploring the impact of different bandpass definitions, including fixed and central bandpasses optimized star-by-star. Using fixed bandpasses, no NIR index showed strong correlations with the reference indicators in more than 35% of the stars (7/20), nor recovered the rotation period in more than 26% (5/9). Optimizing the central bandpass star by star raises these maxima to 55% (Fe I 11693 A) and 37% (Mn I 12903 A), with K I 12526 A also performing well. The performance of individual indices is found to depend on stellar parameters, activity level, and data quality. Most importantly, no single NIR index traced activity in more than 55% of the sample. Using the knowledge acquired, we built AMATERASU, a new tool to compute activity indices. This work demonstrates that NIR activity indices can provide valuable information on stellar activity when appropriately optimized, but their applicability is strongly context-dependent. The results emphasize the importance of tailored bandpass definitions and provide some guidelines for the use of NIR activity indicators from an observational point of view.",
+      "authors": [
+        "Telmo Monteiro",
+        "João Gomes da Silva",
+        "Elisa Delgado-Mena",
+        "Nuno C. Santos",
+        "Pierre Larue",
+        "Lucile Mignon",
+        "Xavier Delfosse",
+        "Yolanda G. C. Frensch",
+        "Nicola Nari",
+        "Neil J. Cook",
+        "Ana Soldevilla",
+        "Khaled Al Moulla",
+        "Charles Cadieux",
+        "Alejandro Suárez Mascareño",
+        "Atanas K. Stefanov",
+        "Thierry Forveille",
+        "Ares Osborn",
+        "Nicole Gromek",
+        "Bennett Neil Skinner",
+        "Étienne Artigau",
+        "Susana C. C. Barros",
+        "François Bouchy",
+        "Bruno L. Canto Martins",
+        "Ryan Cloutier",
+        "Eduardo Cristo",
+        "Jose Renan De Medeiros",
+        "René Doyon",
+        "Xavier Dumusque",
+        "Jonay I. González Hernández",
+        "Francesco Pepe",
+        "Gregg Wade",
+        "Pedro Branco",
+        "Romain Allart",
+        "Roseane de Lima Gomes",
+        "Dasaev O. Fontinele",
+        "Melissa J. Hobson",
+        "Gaspare Lo Curto",
+        "Lison Malo",
+        "Léna Parc",
+        "Avidaan Srivastava",
+        "Sergio Turrado",
+        "Joost P. Wardenier",
+        "Drew Weisserman"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "pdf_link": "https://arxiv.org/pdf/2612.27590v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.27590v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.27590v1/2612.27590v1/correlations_nir_teff_12_2.png"
+    },
+    {
+      "id": "2612.28291v1",
+      "title": "Building Artificial Neural Networks to determine family membership of dark inner Main Belt families",
+      "abstract": "Identification of Main Belt asteroid families is challenged by the increasing volume and diversity of available data that traditional clustering algorithms such as the Hierarchical Clustering Method (HCM) are not optimised to exploit. We introduce a set of Multi-Layer Perceptron Artificial Neural networks (ANNs) as alternatives to the HCM in tackling the asteroid classification problem. We compile a unified set of orbital and non-orbital information to train our ANNs. We further introduce measures such as repeated independent network realisations aggregated by plurality voting aimed at promoting algorithmic stability. The trained ANNs are then applied to a set of seven low-albedo asteroid families with semi-major axes 2.1<a<2.5 au. ANNs trained on orbital data alone fail to recover most or all labelled (i.e. core) family asteroids. When training is augmented by at least one physical/compositional feature set, ANNs recover >85% of core family asteroids for all but one family, underlining the importance of non-orbital data in the asteroid classification problem. ANNs additionally identify numerous \"halo\" candidate asteroids, amounting to 5-50% of family core size. Albedos and taxa of these halo candidates are consistently more similar to those of family core asteroids and differ from those of collocated background asteroids. Using albedo data in ANN training maximises Recall for families with >100 members, while smaller families benefit the most from colour information. Artificial Neural Networks capable of recognising asteroid families can successfully expand the family catalogues obtained by Hierarchical Clustering with candidate members. Future ANN-enabled searches for family halos will benefit from observational surveys that extend our knowledge of asteroid physical features.",
+      "authors": [
+        "Andrew Marshall-Lee",
+        "Alexander Sivitilli",
+        "Apostolos Christou",
+        "Alice Humpage"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "pdf_link": "https://arxiv.org/pdf/2612.28291v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.28291v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 0,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.28291v1/2612.28291v1/inner_belt_pre_results_family_cores_two_panel_a_e_and_sin_i.png"
     }
   ]
 }
