@@ -1,6 +1,6 @@
 {
   "announcement_date": "2026-12-21",
-  "updated_at": "2026-12-21T08:17:43.115129+00:00",
+  "updated_at": "2026-12-22T08:21:23.246745+00:00",
   "category": "astro-ph.EP",
   "paper_count": 7,
   "papers": [
@@ -36,6 +36,7 @@
       "abs_link": "https://arxiv.org/abs/2612.29930v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 36,
+      "figure_url": "https://arxiv.org/html/2612.29930v1/2612.29930v1/fig1_Period_vs_Radius.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -43,8 +44,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.29930v1/2612.29930v1/fig1_Period_vs_Radius.png"
+      }
     },
     {
       "id": "2612.29605v1",
@@ -76,6 +76,7 @@
       "abs_link": "https://arxiv.org/abs/2612.29605v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 35,
+      "figure_url": "https://arxiv.org/html/2612.29605v1/2612.29605v1/wlc.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -83,8 +84,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.29605v1/2612.29605v1/wlc.png"
+      }
     },
     {
       "id": "2612.31088v1",
@@ -140,6 +140,7 @@
       "abs_link": "https://arxiv.org/abs/2612.31088v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 32,
+      "figure_url": "https://arxiv.org/html/2612.31088v1/2612.31088v1/nrs1_wlc.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -147,8 +148,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.31088v1/2612.31088v1/nrs1_wlc.png"
+      }
     },
     {
       "id": "2612.29777v1",
@@ -167,6 +167,7 @@
       "abs_link": "https://arxiv.org/abs/2612.29777v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 25,
+      "figure_url": "https://arxiv.org/html/2612.29777v1/2612.29777v1/Figures/Intro/T193-APOD.jpg",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -174,8 +175,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.29777v1/2612.29777v1/Figures/Intro/T193-APOD.jpg"
+      }
     },
     {
       "id": "2612.29542v1",
@@ -197,6 +197,7 @@
       "abs_link": "https://arxiv.org/abs/2612.29542v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 21,
+      "figure_url": "https://arxiv.org/html/2612.29542v1/2612.29542v1/figure1.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -204,8 +205,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.29542v1/2612.29542v1/figure1.png"
+      }
     },
     {
       "id": "2612.30785v1",
@@ -224,6 +224,7 @@
       "abs_link": "https://arxiv.org/abs/2612.30785v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 11,
+      "figure_url": "https://arxiv.org/html/2612.30785v1/2612.30785v1/figures/flow_field_surface.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -231,8 +232,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.30785v1/2612.30785v1/figures/flow_field_surface.png"
+      }
     },
     {
       "id": "2612.30673v1",
@@ -256,6 +256,7 @@
       "abs_link": "https://arxiv.org/abs/2612.30673v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 0,
+      "figure_url": "https://arxiv.org/html/2612.30673v1/2612.30673v1/activity_correlation_matrix_het.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -263,8 +264,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.30673v1/2612.30673v1/activity_correlation_matrix_het.png"
+      }
     }
   ]
 }
