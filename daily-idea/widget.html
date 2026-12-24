@@ -3,60 +3,61 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Idea of the day &mdash; Stellar Surface Contamination Mapping via Multi-Epoch JWST Transmission Spectra of TRAPPIST-1 Planets</title>
+<title>Idea of the day &mdash; Tidal Inflation as a Misalignment Fossil — A Radius Anomaly Census of Spin-Orbit-Measured Warm Neptunes</title>
 <link rel="stylesheet" href="widget.css"/>
 </head>
 <body>
 <section class="exo-daily" aria-label="Exoplanet idea of the day">
   <header class="exo-daily__head">
     <span class="exo-daily__eyebrow">Exoplanet idea of the day</span>
-    <time class="exo-daily__date" datetime="2026-12-23">2026-12-23</time>
+    <time class="exo-daily__date" datetime="2026-12-24">2026-12-24</time>
   </header>
-  <h2 class="exo-daily__title">Stellar Surface Contamination Mapping via Multi-Epoch JWST Transmission Spectra of TRAPPIST-1 Planets</h2>
+  <h2 class="exo-daily__title">Tidal Inflation as a Misalignment Fossil — A Radius Anomaly Census of Spin-Orbit-Measured Warm Neptunes</h2>
   <div class="exo-daily__premise">
-    <p>JWST transmission spectroscopy of the TRAPPIST-1 system — the highest-priority target for rocky-planet atmosphere detection — has been repeatedly complicated by stellar contamination. Active regions (spots, faculae) on the host M dwarf imprint spectral features into the transit spectrum that can mimic or mask planetary atmospheric signatures. Recent analyses of TRAPPIST-1d and TRAPPIST-1e have found that stellar contamination is present in essentially all observations, and the data do not yet clearly distinguish between "no atmosphere" and "atmosphere hidden by stellar noise."</p>
-<p>Rather than treating stellar contamination as a nuisance to be marginalized, this project proposes to invert the problem: use the multi-epoch, multi-planet TRAPPIST-1 transmission spectra to reconstruct a time-variable map of the stellar surface itself, then subtract it to recover the planetary signal — or, at minimum, derive the tightest possible joint constraints on both the stellar heterogeneity and any planetary atmosphere.</p>
+    <p>Hot Jupiters on misaligned orbits are thought to have arrived at short periods via high-eccentricity migration (Kozai-Lidov cycles, planet-planet scattering) rather than smooth disk migration. A natural but under-tested prediction is that misaligned planets should have experienced stronger tidal dissipation during orbital circularization, which would deposit energy into the planet interior and inflate its radius. Recent work has begun to confirm this for Neptune-sized planets specifically — suggesting tidal inflation is stronger for misaligned Neptunes than aligned ones. But the sample remains small and the confounders (age, irradiation, composition) are not yet well-controlled.</p>
+<p>The proposal here is to build the definitive sample of warm Neptunes and sub-Saturns (R = 3–8 R⊕, P = 3–30 days) with both measured spin-orbit angles (from Rossiter-McLaughlin or Doppler shadow observations) and precise radii (from Kepler/TESS + Gaia), and to test whether the radius anomaly (observed radius minus the radius predicted by standard thermal evolution models at the system's age and irradiation) correlates with obliquity after controlling for all known confounders.</p>
   </div>
   <details class="exo-daily__more">
     <summary>Read the full proposal</summary>
     <div class="exo-daily__full">
       <h3>Scientific Premise</h3>
-<p>JWST transmission spectroscopy of the TRAPPIST-1 system — the highest-priority target for rocky-planet atmosphere detection — has been repeatedly complicated by stellar contamination. Active regions (spots, faculae) on the host M dwarf imprint spectral features into the transit spectrum that can mimic or mask planetary atmospheric signatures. Recent analyses of TRAPPIST-1d and TRAPPIST-1e have found that stellar contamination is present in essentially all observations, and the data do not yet clearly distinguish between "no atmosphere" and "atmosphere hidden by stellar noise."</p>
-<p>Rather than treating stellar contamination as a nuisance to be marginalized, this project proposes to invert the problem: use the multi-epoch, multi-planet TRAPPIST-1 transmission spectra to reconstruct a time-variable map of the stellar surface itself, then subtract it to recover the planetary signal — or, at minimum, derive the tightest possible joint constraints on both the stellar heterogeneity and any planetary atmosphere.</p>
+<p>Hot Jupiters on misaligned orbits are thought to have arrived at short periods via high-eccentricity migration (Kozai-Lidov cycles, planet-planet scattering) rather than smooth disk migration. A natural but under-tested prediction is that misaligned planets should have experienced stronger tidal dissipation during orbital circularization, which would deposit energy into the planet interior and inflate its radius. Recent work has begun to confirm this for Neptune-sized planets specifically — suggesting tidal inflation is stronger for misaligned Neptunes than aligned ones. But the sample remains small and the confounders (age, irradiation, composition) are not yet well-controlled.</p>
+<p>The proposal here is to build the definitive sample of warm Neptunes and sub-Saturns (R = 3–8 R⊕, P = 3–30 days) with both measured spin-orbit angles (from Rossiter-McLaughlin or Doppler shadow observations) and precise radii (from Kepler/TESS + Gaia), and to test whether the radius anomaly (observed radius minus the radius predicted by standard thermal evolution models at the system's age and irradiation) correlates with obliquity after controlling for all known confounders.</p>
 <h3>Target Datasets</h3>
 <ul>
-<li><strong>JWST GO and GTO program data</strong> for TRAPPIST-1b, c, d, e, f, and g across Cycles 1–4 (NIRSpec G395H, NIRISS SOSS, NIRSpec PRISM). Multiple epochs per planet are now available or scheduled.</li>
-<li><strong>Spitzer/IRAC archival phase curves and transits</strong> of TRAPPIST-1 planets (3.6 and 4.5 μm) for long-baseline stellar variability characterization.</li>
-<li><strong>TESS Sector 85+ data</strong> (2-minute cadence) for contemporaneous optical monitoring of stellar rotation and flare activity.</li>
-<li><strong>Ground-based photometric monitoring</strong> from SPECULOOS and TRAPPIST-South/North, publicly archived.</li>
+<li><strong>Obliquity measurements</strong>: TEPCat obliquity catalog (as of 2026, ~250+ systems with projected obliquity λ). Filter for R_p = 3–8 R⊕.</li>
+<li><strong>Precise radii</strong>: Kepler/TESS transit photometry combined with Gaia DR3 stellar radii.</li>
+<li><strong>Stellar ages</strong>: Isochrone fitting using spectroscopic Teff, log g, [Fe/H] from literature, plus gyrochronology where rotation periods are available.</li>
+<li><strong>Mass measurements</strong>: Radial velocity mass determinations from HARPS, HARPS-N, ESPRESSO, NEID archives.</li>
 </ul>
 <h3>Novelty</h3>
-<p>Current approaches fit each planet's transmission spectrum independently and include a parametric stellar contamination model (e.g., a two-temperature photosphere model) as a nuisance component. The underexplored angle is to fit all planets jointly across all epochs simultaneously, exploiting the fact that each planet transits a different chord of the stellar disk at a different time, thereby sampling the stellar surface at different latitudes and rotational phases. This multi-chord, multi-epoch tomographic approach can break degeneracies that are intractable with single-planet fits. The concept is analogous to Doppler imaging of rapidly rotating stars, but applied to transmission spectroscopy for the first time.</p>
+<p>While the tidal-inflation–misalignment connection has been noted for hot Jupiters, extending this to the Neptune/sub-Saturn regime is scientifically distinct because these planets have fundamentally different interior structures (potentially large ice/rock fractions) and different tidal quality factors (Q'). A 2025 study found early evidence that misaligned Neptunes are more inflated, but did not control for age or metallicity in a Bayesian hierarchical framework. This project would do so, and would additionally search for a "memory" timescale — how long after circularization the tidal inflation signature persists — by looking for correlations between radius anomaly, obliquity, and system age.</p>
 <h3>Concrete Workflow</h3>
 <ol>
-<li><strong>Data compilation.</strong> Gather all publicly released JWST transmission spectra of TRAPPIST-1 planets (reduced spectra from the MAST JWST archive and community reductions). Compile contemporaneous ground-based and TESS photometry to constrain the stellar rotational phase at each transit epoch.</li>
-<li><strong>Stellar surface model.</strong> Parameterize the TRAPPIST-1 surface as a grid of tiles (e.g., HEALPix with N_side = 4, giving 192 tiles). Each tile has a temperature drawn from a prior informed by M-dwarf spot/faculae contrast measurements. The stellar spectrum at each tile is interpolated from PHOENIX model grids.</li>
-<li><strong>Transit geometry engine.</strong> For each observed transit, compute the stellar disk region occulted by the planet as a function of time using the known orbital parameters and impact parameters. This defines which tiles contribute to the transmission spectrum at each epoch.</li>
-<li><strong>Joint retrieval.</strong> Implement a hierarchical Bayesian retrieval where: (a) the stellar surface map is shared across all transits and evolves slowly (with a Gaussian-process prior on temporal evolution tied to the ~3.3-day rotation period); (b) each planet has its own atmospheric model (flat line, or parameterized absorbers). Use nested sampling (e.g., MultiNest or dynesty) to explore the joint posterior.</li>
-<li><strong>Atmosphere detectability.</strong> Compute the Bayesian evidence for "atmosphere + stellar contamination" versus "stellar contamination only" for each planet. Report detection significances and upper limits on atmospheric column densities.</li>
-<li><strong>Validation.</strong> Apply the framework to synthetic JWST spectra generated from known stellar maps and known atmospheric models to verify that the tomographic inversion recovers both correctly.</li>
+<li><strong>Sample construction</strong>: Query TEPCat for all planets with measured λ; cross-match with NASA Exoplanet Archive for R_p, M_p, P, a/R*, and host star parameters. Restrict to 3 &lt; R_p/R⊕ &lt; 8 and P &lt; 30 days. Expected sample: ~40–60 planets.</li>
+<li><strong>Radius anomaly computation</strong>: For each planet, run a grid of thermal evolution models (using MESA or the Lopez &amp; Fortney 2014 framework) over a range of core mass fractions and atmospheric hydrogen/helium envelopes. Compute the predicted radius at the system's estimated age and current irradiation level. Define Δ R = R_obs − R_pred.</li>
+<li><strong>Hierarchical Bayesian model</strong>: Fit a population-level model where Δ R depends on (a) projected obliquity |λ|, (b) irradiation flux, (c) system age, (d) host star metallicity, and (e) planet mass. Use a latent-variable approach for the true 3D obliquity ψ, marginalizing over the unknown stellar inclination using v sin i and P_rot.</li>
+<li><strong>Circularization timescale analysis</strong>: For the subset of systems with well-constrained ages, test whether the obliquity–inflation correlation weakens with age, revealing the Kelvin-Helmholtz "cooling" timescale of tidally deposited energy.</li>
+<li><strong>Sensitivity analysis</strong>: Perform injection-recovery to determine the minimum detectable tidal energy deposit given current radius uncertainties.</li>
 </ol>
 <h3>Expected Signal / Observable</h3>
-<p>The stellar contamination signal in TRAPPIST-1 transmission spectra is on the order of 50–200 ppm across the NIR, comparable to or larger than expected planetary atmospheric features (~20–100 ppm for a thin secondary atmosphere). By fitting 6 planets × 3–5 epochs × 2–3 instrument modes jointly, the framework leverages ~50+ independent spectral datasets to constrain a single stellar map, dramatically reducing per-planet contamination uncertainty. Simulations suggest a factor of 3–5 improvement in atmospheric upper limits compared to single-epoch, single-planet analyses.</p>
+<ul>
+<li>Misaligned warm Neptunes (|λ| &gt; 30°) should show Δ R ~ 0.3–1.0 R⊕ larger than aligned counterparts, if tidal inflation is significant.</li>
+<li>A declining Δ R with system age among misaligned planets would indicate a characteristic tidal energy dissipation timescale of ~1–5 Gyr.</li>
+<li>A null result (no correlation) would also be significant: it would imply that Neptune-class interiors respond differently to tidal heating than gas giants, placing constraints on their tidal Q' values.</li>
+</ul>
 <h3>Possible False Positives</h3>
 <ul>
-<li><strong>Degeneracy between stellar spots and planetary hazes.</strong> Both produce wavelength-dependent slopes. Mitigation: the multi-chord tomography constrains the spatial distribution of stellar features independently of the planetary spectrum, partially breaking this degeneracy.</li>
-<li><strong>Stellar surface evolution faster than assumed.</strong> If flares or rapid spot emergence alter the surface between transits within the same rotation, the GP prior may smooth over real changes. Mitigation: allow the GP lengthscale to be inferred from the data; flag epochs with contemporaneous flare detections for separate treatment.</li>
-<li><strong>Systematic offsets between JWST instrument modes.</strong> NIRSpec and NIRISS may have different absolute flux calibrations. Mitigation: include instrument-specific offset parameters in the retrieval.</li>
+<li><strong>Compositional diversity</strong>: A planet with a thicker H/He envelope will naturally appear inflated relative to a rocky-rich planet of the same mass. Mitigation: include mass and bulk density as covariates; restrict analysis to planets with measured masses (not just upper limits).</li>
+<li><strong>Age uncertainties</strong>: Stellar ages from isochrone fitting carry ~30–50% uncertainties. Mitigation: use a hierarchical model that propagates age uncertainties; perform analysis both with and without age as a covariate.</li>
+<li><strong>Selection bias in obliquity measurements</strong>: Obliquities are preferentially measured for planets around bright, slowly-rotating stars. Mitigation: model the selection function explicitly.</li>
 </ul>
-<h3>Why It Could Matter</h3>
-<p>TRAPPIST-1 is the cornerstone system for rocky exoplanet atmospheric characterization, and stellar contamination is the single biggest obstacle. A framework that turns the contamination into a jointly solved component — rather than a marginalized nuisance — could be the key to unlocking atmospheric detections (or definitive non-detections) for habitable-zone rocky worlds with existing JWST data. The tomographic stellar map itself would also be a novel data product, providing the first spatially resolved view of an ultracool dwarf's surface derived from exoplanet transits.</p>
-<hr/>
-<p><em>Generated March 9, 2026. All proposed datasets are publicly available through MAST, the NASA Exoplanet Archive, ESA archives, and community data releases.</em></p>
+<h3>Why This Could Matter</h3>
+<p>This would directly test whether the orbital migration history of a planet leaves a detectable imprint on its present-day radius — a kind of "tidal fossil record." For the Neptune/sub-Saturn population, which is the most common type of planet found by Kepler yet the least understood structurally, this could provide the first empirical calibration of tidal Q' and constrain whether these planets have rocky cores, icy mantles, or something else entirely.</p>
     </div>
   </details>
   <footer class="exo-daily__foot">
-    <span class="exo-daily__meta">Source brief: 2026-03-09</span>
+    <span class="exo-daily__meta">Source brief: 2026-03-25</span>
     <span class="exo-daily__meta">Rotates daily &middot; 66 ideas in the pool</span>
   </footer>
 </section>
