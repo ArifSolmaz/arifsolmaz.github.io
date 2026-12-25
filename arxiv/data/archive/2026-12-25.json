@@ -1,0 +1,129 @@
+{
+  "announcement_date": "2026-12-25",
+  "updated_at": "2026-12-25T08:26:52.087348+00:00",
+  "category": "astro-ph.EP",
+  "paper_count": 3,
+  "papers": [
+    {
+      "id": "2612.39870v1",
+      "title": "Magnetic field, accretion, and planet of the youngest known transiting-planet host",
+      "abstract": "We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over one season and including a transit of the close-in planet. Following a detailed spectral modeling with ZeeTurbo, we investigated the longitudinal field probing the large-scale magnetic field of IRAS04125+2902 and the differential temperature sensitive to surface spots, and characterized how their rotational modulation evolved over our 524-d campaign. With ZDI, we reconstructed the large-scale magnetic field of IRAS04125+2902 from LSD unpolarized and circularly-polarized profiles derived from the SPIRou spectra, and found it to be mostly consisting of a 1.2 kG dipole inclined at 10deg to the rotation axis, while the small-scale field reached 1.5 kG. RVs inferred from a LBL analysis of the SPIRou spectra mostly reflected stellar activity, causing the planet signature to remain undetected with a mass upper limit of 0.11 Mjup. The planet transit observation indicated a planet radius of 1.37±0.11 Rjup and thus an upper limit on the planet bulk density of 0.043±0.010 g/cm³, suggesting that IRAS04125+2902 b is likely a young inflated Neptune rather than a hot Saturn. During the transit, we detected HeI λ1083.3 nm excess red-shifted absorption following ingress, but the stellar variability and limited baseline prevented us from unambiguously attributing it to the planet atmosphere. We also found that IRAS04125+2902 is in propeller mode with a mass-accretion rate lower than 10⁻¹¹.³ Msun/yr and a magnetospheric radius larger that the corotation radius at which the Keplerian period in the disk equals the stellar rotation period. This propeller mode may account for the observed variability in the blue wing of HeI probing the conical disk wind, but not for the unusually slow rotation rate of IRAS04125+2902.",
+      "authors": [
+        "J. -F. Donati",
+        "E. Gaidos",
+        "P. I. Cristofari",
+        "L. Arnold",
+        "S. H. P. Alencar",
+        "J. Bouvier",
+        "Á. Kóspál",
+        "M. Audard",
+        "the SPIRou science team"
+      ],
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "pdf_link": "https://arxiv.org/pdf/2612.39870v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.39870v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 16,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.39870v1/2612.39870v1/iras04new-gpb.png"
+    },
+    {
+      "id": "2612.40497v1",
+      "title": "Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b",
+      "abstract": "Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping). For TOI-1518\\,b (T ₑq ≈ 2500\\,K), the most refractory elements, key to assessing cold trapping, have not been measured. Using dayside high-resolution emission spectroscopy with IGRINS-2 on Gemini North, we detect H₂O, CO, OH, and neutral Mg, Al, Si, Ti, and Fe, and tentatively Ca, Cr, and Co. Relative to Si, the most refractory Al, Ca, and Ti are depleted by 0.5\\,dex, whereas the less refractory Fe and Mg are not, suggestive of partial cold trapping. A retrieval incorporating equilibrium condensation favors cold trapping (Δ Z = 2.5) and places the cold trap below the dayside temperature--pressure profile, indicating that it lies on the nightside. Independently of cold trapping, C and O are depleted relative to R ([C/R] = -0.64⁺⁰.¹³₋₀.₁₂ and [O/R] = -0.67⁺⁰.⁰⁹₋₀.₀₈), whereas C/O (0.59⁺⁰.⁰⁸₋₀.₀₈) is near-solar. Because the major rock-forming elements Mg, Si, and Fe are little affected by cold trapping, these ratios are insensitive to its correction (0.05\\,dex). The rock-like O/R ratio can be explained by accretion of dry, carbon-bearing solids and C- and O-depleted gas inside the H₂O snow line after the pebble flux declined. Together with other ultra-hot Jupiters, this suggests that formation inside the H₂O snow line may be common.",
+      "authors": [
+        "Yuya Hayashi",
+        "Stevanus Kristianto Nugroho",
+        "Kazumasa Ohno",
+        "Yui Kawashima",
+        "Hajime Kawahara",
+        "Quentin Changeat",
+        "Shota Notsu",
+        "Peter C. Smith",
+        "Krishna Kanumalla",
+        "Yeon-Ho Choi",
+        "Changwoo Kye",
+        "Michael R. Line",
+        "Adam B. Langeveld",
+        "Swaetha Ramkumar",
+        "Taiki Kagetani",
+        "Kiyoe Kawauchi",
+        "Akihiko Fukui",
+        "Norio Narita",
+        "Enric Palle"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "pdf_link": "https://arxiv.org/pdf/2612.40497v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.40497v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 10,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.40497v1/2612.40497v1/TOI-1518b_KpVsys_SNR.png"
+    },
+    {
+      "id": "2612.40685v1",
+      "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
+      "abstract": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has rapidly developed with the advancement of observational capabilities and data analysis techniques. Ground-based high-resolution spectroscopy with optical and NIR echelle spectrographs and space-based low-resolution spectrophotometry provide complementary information thanks to their sensitivity to different atmospheric depths. Atmospheric characterization requires multiple, separate, sophisticated numerical tools that rely on common frameworks such as spectral processing pipelines for handling telluric and stellar contamination on HR datasets, radiative transfer codes, and Bayesian inference methods. However, retrieval frameworks that account for the different spectral content and analysis steps of space- and ground-based observations are still scarce. Here we present and validate GUIBRUSHR (Graphic User Interface for Bayesian Retrieval Using Spectroscopy at High Resolution), a module-based tool aimed at unifying data analysis and atmospheric retrievals, including HR-specific steps such as telluric line removal and cross-correlation function analysis. GUIBRUSHR is designed with a modular architecture intended to facilitate extension to current and upcoming instruments such as ANDES@ELT and ARIEL.",
+      "authors": [
+        "Francesco Amadori",
+        "Paolo Giacobbe",
+        "Matteo Brogi",
+        "Patricio E. Cubillos",
+        "Alessia di Paola",
+        "Mario Basilicata",
+        "Federico Biassoni",
+        "Aldo Stefano Bonomo",
+        "Francesco Borsa",
+        "Mattia Claudio D'Arpa",
+        "Gloria Guilluy",
+        "Michael R. Line",
+        "Monica Rainer",
+        "Peter C. B. Smith",
+        "Alessandro Sozzetti",
+        "Tiziano Zingales"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "pdf_link": "https://arxiv.org/pdf/2612.40685v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.40685v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 9,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.40685v1/2612.40685v1/figures/screen_analysis.png"
+    }
+  ]
+}
