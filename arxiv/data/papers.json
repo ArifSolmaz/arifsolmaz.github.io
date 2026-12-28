@@ -1,6 +1,6 @@
 {
   "announcement_date": "2026-12-25",
-  "updated_at": "2026-12-25T08:26:52.087348+00:00",
+  "updated_at": "2026-12-28T09:10:58.297037+00:00",
   "category": "astro-ph.EP",
   "paper_count": 3,
   "papers": [
@@ -29,6 +29,7 @@
       "abs_link": "https://arxiv.org/abs/2612.39870v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 16,
+      "figure_url": "https://arxiv.org/html/2612.39870v1/2612.39870v1/iras04new-gpb.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -36,8 +37,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.39870v1/2612.39870v1/iras04new-gpb.png"
+      }
     },
     {
       "id": "2612.40497v1",
@@ -73,6 +73,7 @@
       "abs_link": "https://arxiv.org/abs/2612.40497v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 10,
+      "figure_url": "https://arxiv.org/html/2612.40497v1/2612.40497v1/TOI-1518b_KpVsys_SNR.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -80,8 +81,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.40497v1/2612.40497v1/TOI-1518b_KpVsys_SNR.png"
+      }
     },
     {
       "id": "2612.40685v1",
@@ -115,6 +115,7 @@
       "abs_link": "https://arxiv.org/abs/2612.40685v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 9,
+      "figure_url": "https://arxiv.org/html/2612.40685v1/2612.40685v1/figures/screen_analysis.png",
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -122,8 +123,7 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.40685v1/2612.40685v1/figures/screen_analysis.png"
+      }
     }
   ]
 }
