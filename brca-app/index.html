@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRCA olasılık hesabı</title>
+<meta name="claude:search" content="Meme ya da over kanseri tanısı almış bir hasta için BRCA1/2 testinin negatif ya da pozitif çıkma olasılığını hesaplayan, telefon ekranına göre tasarlanmış Türkçe bir hesaplayıcı. Yaş, tanı, tümör derecesi, üçlü negatiflik ve ailedeki kanserler girilir; sonuç yüzde olarak, test önceliği önerisiyle birlikte gösterilir. Araştırma prototipi, BRCA risk hesaplayıcı, taşıyıcılık olasılığı aracı.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BRCA hesabı">
+<meta name="theme-color" content="#0B5C8A">
+<style>
+/* Tasarım: sakin, klinik; tek vurgu rengi mavi, uyarı için turuncu. */
+:root{--zemin:#F4F6F8;--kart:#FFFFFF;--yazi:#14202B;--soluk:#4A5A68;--cizgi:#C3CCD4;--vurgu:#0B5C8A;--vurgu-yazi:#FFFFFF;--uyari-zemin:#FFF4E5;--uyari-cizgi:#E8A54B;--uyari-yazi:#5A3A05;--poz:#A35200;--not:#EEF2F5}
+@media (prefers-color-scheme:dark){:root{--zemin:#0F161C;--kart:#18222B;--yazi:#EAF0F5;--soluk:#A9B7C3;--cizgi:#3B4A57;--vurgu:#5BB3E6;--vurgu-yazi:#08202E;--uyari-zemin:#33240A;--uyari-cizgi:#B37A1F;--uyari-yazi:#FFDFA8;--poz:#F0A04B;--not:#1F2B35}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:480px;margin:0 auto;padding:24px 16px 32px;display:flex;flex-direction:column;gap:14px}
+h1{margin:0;font-size:24px;line-height:1.2}h2{margin:0;font-size:14px;color:var(--soluk)}p{margin:0}
+.kart{background:var(--kart);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.soluk{color:var(--soluk);font-size:14px}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--vurgu);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+<h1>BRCA olasılık hesabı</h1>
+<p class="soluk">Meme ya da over kanseri tanısı almış hasta için</p>
+</header>
+
+<style>
+.alan{display:flex;flex-direction:column;gap:6px;min-width:0}
+.alan>label,.alan>.etiket{font-size:13px;font-weight:600;color:var(--soluk)}
+.iki{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px}
+input[type=number],select{height:44px;width:100%;border:1px solid var(--cizgi);border-radius:10px;padding:0 12px;background:var(--kart)}
+.secim{display:flex;gap:6px}
+.secim label{flex:1 1 auto;position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;border:1px solid var(--cizgi);border-radius:10px;font-size:15px;text-align:center;cursor:pointer}
+.secim input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.secim label:has(input:checked){background:var(--vurgu);border-color:var(--vurgu);color:var(--vurgu-yazi);font-weight:600}
+.secim label:has(input:focus-visible){outline:3px solid var(--vurgu);outline-offset:2px}
+.secim label:has(input:disabled){opacity:.45;cursor:default}
+.sayi{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sayi label{font-size:14px}.sayi input{width:68px;flex-shrink:0;text-align:center;padding:0 4px}
+details summary{min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:600;color:var(--vurgu);cursor:pointer}
+details[open]{display:flex;flex-direction:column;gap:12px}
+.onay{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.onay label{font-size:14px;font-weight:600}.onay input{width:24px;height:24px;flex-shrink:0;accent-color:var(--vurgu)}
+.uyari{background:var(--uyari-zemin);border:1px solid var(--uyari-cizgi);color:var(--uyari-yazi);border-radius:14px;padding:12px 16px}
+.ana{min-height:52px;border:0;border-radius:12px;background:var(--vurgu);color:var(--vurgu-yazi);font-size:17px;font-weight:600;cursor:pointer}
+.ana:disabled{opacity:.5;cursor:default}
+.ikincil{min-height:48px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kart);font-weight:600;cursor:pointer}
+.hata{color:var(--poz);font-size:14px;font-weight:600}
+</style>
+<form id="form" novalidate>
+<div style="display:flex;flex-direction:column;gap:14px">
+
+<div class="kart">
+<div class="iki">
+<div class="alan"><label for="age">Tanı yaşı</label><input id="age" type="number" inputmode="numeric" min="18" max="95" placeholder="Örn. 42"></div>
+<div class="alan"><label for="dx">Tanı</label>
+<select id="dx">
+<option value="breast">Tek taraflı meme</option>
+<option value="bilateral">İki taraflı meme</option>
+<option value="breast_ovary">Meme ve over</option>
+<option value="ovarian">Yalnız over</option>
+<option value="male">Erkek meme</option>
+</select></div>
+</div>
+<p id="yasHata" class="hata" role="alert" hidden>Tanı yaşını 18 ile 95 arasında girin.</p>
+
+<div class="alan" role="group" aria-labelledby="gradeE"><span id="gradeE" class="etiket">Tümör derecesi</span>
+<div class="secim">
+<label><input type="radio" name="grade" id="grade1" value="g1">1</label>
+<label><input type="radio" name="grade" id="grade2" value="g2">2</label>
+<label><input type="radio" name="grade" id="grade3" value="g3">3</label>
+<label><input type="radio" name="grade" id="grade0" value="unknown" checked>Bilinmiyor</label>
+</div></div>
+
+<div class="alan" role="group" aria-labelledby="tnbcE"><span id="tnbcE" class="etiket">Üçlü negatif (ER, PR ve HER2 negatif)</span>
+<div class="secim">
+<label><input type="radio" name="tnbc" id="tnbc1" value="1">Evet</label>
+<label><input type="radio" name="tnbc" id="tnbc0" value="0">Hayır</label>
+<label><input type="radio" name="tnbc" id="tnbcx" value="unknown" checked>Bilinmiyor</label>
+</div></div>
+
+<div class="alan"><label for="region">Ailenin köken bölgesi (bugün yaşanan şehir değil)</label>
+<select id="region">
+<option value="unknown">Bilinmiyor</option>
+<option value="marmara">Marmara</option>
+<option value="balkans">Balkanlar</option>
+<option value="black_sea">Karadeniz</option>
+<option value="middle_anatolia">İç Anadolu</option>
+<option value="eastern_anatolia">Doğu Anadolu</option>
+<option value="southeastern_anatolia">Güneydoğu Anadolu</option>
+<option value="aegean">Ege</option>
+<option value="mediterranean">Akdeniz</option>
+</select></div>
+</div>
+
+<div class="kart">
+<h2>Ailede kanser (hasta dışındaki akrabalar, kişi sayısı)</h2>
+<p class="soluk">1. derece: anne, baba, kardeş, çocuk.</p>
+<div class="sayi"><label for="fdr_breast_lt40">1. derece akrabada meme kanseri, 40 yaşından önce</label><input id="fdr_breast_lt40" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+<div class="sayi"><label for="fdr_breast_ge40">1. derece akrabada meme kanseri, 40 yaş ve sonrası</label><input id="fdr_breast_ge40" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+<div class="sayi"><label for="fdr_ovary">1. derece akrabada over kanseri</label><input id="fdr_ovary" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+<details>
+<summary>Diğer akrabaları ekle</summary>
+<p class="soluk">2. derece: büyükanne, büyükbaba, teyze, hala, amca, dayı. 3. derece: kuzen.</p>
+<div class="sayi"><label for="sdr_breast_lt40">2. derece akrabada meme kanseri, 40 yaşından önce</label><input id="sdr_breast_lt40" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+<div class="sayi"><label for="sdr_breast_ge40">2. derece akrabada meme kanseri, 40 yaş ve sonrası</label><input id="sdr_breast_ge40" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+<div class="sayi"><label for="tdr_breast">3. ve 4. derece akrabada meme kanseri</label><input id="tdr_breast" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+<div class="sayi"><label for="sdr_ovary">2., 3. ve 4. derece akrabada over kanseri</label><input id="sdr_ovary" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+<div class="sayi"><label for="fdr_other">1. derece akrabada başka bir kanser</label><input id="fdr_other" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+</details>
+</div>
+
+<div class="uyari onay"><label for="urg_dec">Ameliyat ya da tedavi kararı bu sonucu bekliyor</label><input id="urg_dec" type="checkbox"></div>
+<div class="kart" style="padding:6px 16px"><div class="onay"><label for="urg_fam">Ailede belgelenmiş zararlı BRCA1/2 değişikliği var (belirsiz sonuç değil)</label><input id="urg_fam" type="checkbox"></div></div>
+
+<button class="ana" id="hesapla" type="submit">Hesapla</button>
+</div>
+</form>
+
+<style>
+.buyuk{font-size:56px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.cubuk{height:12px;border-radius:6px;background:var(--poz);overflow:hidden}
+.cubuk>div{height:100%;background:var(--vurgu)}
+.uclar{display:flex;justify-content:space-between;font-size:12px;font-weight:600}
+.oneri{font-size:17px;font-weight:600;line-height:1.35}
+#sonuc ul{margin:0;padding-left:18px;font-size:14px;display:flex;flex-direction:column;gap:4px}
+.not{background:var(--not);border-radius:14px;padding:12px 16px;font-size:13px}
+</style>
+<section id="sonuc" aria-live="polite" hidden>
+<div style="display:flex;flex-direction:column;gap:14px">
+<div id="acilBant" class="uyari" hidden><strong>Ameliyat ya da tedavi kararı bekliyor.</strong> Test hemen istenmeli.</div>
+
+<div class="kart" id="olasilikKart">
+<h2>Negatif çıkma olasılığı</h2>
+<div class="buyuk" id="negYuzde"></div>
+<div class="cubuk" id="cubuk" role="img"><div id="cubukIc"></div></div>
+<div class="uclar"><span style="color:var(--vurgu)" id="negUc"></span><span style="color:var(--poz)" id="pozUc"></span></div>
+<p id="birdeN"></p>
+<p class="soluk" id="aralik" hidden></p>
+</div>
+<div class="kart" id="aileKart" hidden>
+<h2>Ailede bilinen bir değişiklik var</h2>
+<p>Model bu bilgiyi içermediği için kişisel olasılık gösterilmiyor. Ailedeki değişikliğe yönelik hedefli test istenmelidir.</p>
+</div>
+
+<div class="kart" style="gap:8px">
+<h2>Öneri</h2>
+<p class="oneri" id="oneriBas"></p>
+<p class="soluk" id="oneriAlt"></p>
+</div>
+
+<div class="kart" style="gap:8px">
+<h2>Bu öneri neye dayanıyor</h2>
+<ul id="neden"></ul>
+</div>
+
+<div class="not" id="brca2" hidden>Model BRCA1 taşıyıcılarını iyi, BRCA2 taşıyıcılarını zayıf ayırır. Düşük olasılık ya da olağan sıra, testin gereksiz olduğu anlamına gelmez.</div>
+
+<button class="ikincil" id="duzelt" type="button">Bilgileri düzelt</button>
+<button class="ikincil" id="yeni" type="button">Yeni hasta</button>
+</div>
+</section>
+
+<footer class="soluk" style="font-size:12px;text-align:center;display:flex;flex-direction:column;gap:4px">
+<p>Araştırma amaçlıdır; tanı koymaz ve klinik kararın yerini tutmaz. Girilen bilgiler bu cihazdan çıkmaz ve kaydedilmez.</p>
+<p id="surum"></p>
+</footer>
+
+</main>
+<script src="model.js"></script>
+<script src="engine.js"></script>
+<script>
+// Arayüz: formu okur, motoru çağırır, sonucu yazar. Hesap engine.js içindedir.
+const $ = (id) => document.getElementById(id);
+const yuzde = (x) => "%" + (100 * x).toFixed(1).replace(".", ",");
+const SERIT = ["olağan sıra", "öncelikli", "acil"];
+const BOS_AD = { grade: "derece", tnbc: "üçlü negatiflik", region: "köken bölgesi", age: "yaş" };
+const ADIM0 = {
+  urg_dec: "Ameliyat ya da tedavi kararı bekliyor: acil",
+  urg_fam: "Ailede belgelenmiş zararlı değişiklik: en az öncelikli, hedefli test",
+  ovarian: "Over kanseri: olasılıktan bağımsız en az öncelikli",
+  male: "Erkek meme kanseri: olasılıktan bağımsız en az öncelikli",
+};
+const ONERI = [
+  ["Tam test olağan sırada istenir.", "Düşük olasılık, testin gereksiz olduğu anlamına gelmez. Ameliyat kararı bu sonuca bağlıysa test öne alınmalıdır."],
+  ["Tam test sıranın önüne alınır.", "BRCA1/2 dizileme ve büyük delesyon/duplikasyon analizi öncelikli istenir."],
+  ["Tam test hemen istenir.", "Hızlı ön test (BRCA1 MLPA ve c.5266dupC) aynı anda başlatılır. Ön testin negatif çıkması tam testi gereksiz kılmaz."],
+];
+
+function oku() {
+  const sec = (ad) => document.querySelector(`input[name=${ad}]:checked`).value;
+  const v = { age: $("age").value, dx: $("dx").value, grade: sec("grade"), tnbc: sec("tnbc"), region: $("region").value,
+    urg_dec: $("urg_dec").checked, urg_fam: $("urg_fam").checked };
+  for (const k of BRCA.FAMILY_KEYS) v[k] = $(k).value;
+  return v;
+}
+
+function goster(r) {
+  const p = r.pCal, neg = 1 - p;
+  $("acilBant").hidden = !r.inputs.urg_dec;
+  $("olasilikKart").hidden = r.suppressOneInN;
+  $("aileKart").hidden = !r.suppressOneInN;
+  $("negYuzde").textContent = yuzde(neg);
+  $("cubukIc").style.width = (100 * neg).toFixed(1) + "%";
+  $("cubuk").setAttribute("aria-label", `Negatif olasılığı ${yuzde(neg)}, pozitif olasılığı ${yuzde(p)}`);
+  $("negUc").textContent = "Negatif " + yuzde(neg);
+  $("pozUc").textContent = "Pozitif " + yuzde(p);
+  $("birdeN").textContent = r.oneInN <= 1
+    ? "Bu profildeki hastaların çoğu pozitif çıkıyor."
+    : `Bu profildeki yaklaşık ${r.oneInN} hastadan 1'i pozitif çıkıyor.`;
+  $("aralik").hidden = r.blank.length === 0;
+  if (r.blank.length) $("aralik").textContent =
+    `Girilmeyen bilgi (${r.blank.map((b) => BOS_AD[b]).join(", ")}) kohort ortalamasıyla hesaplandı. Pozitif olasılığı ${yuzde(r.pMin)} ile ${yuzde(r.pMax)} arasında olabilir.`;
+  $("oneriBas").textContent = ONERI[r.lane][0];
+  $("oneriAlt").textContent = ONERI[r.lane][1];
+  const satir = [];
+  if (!r.suppressOneInN) satir.push(`Model: pozitif olasılığı ${yuzde(p)} → ${SERIT[r.modelLane]}`);
+  const dokum = r.points.breakdown.map((b) => `${b.tr.split(" (")[0]}: ${b.subtotal}`).join("; ");
+  satir.push(`Puan kartı: ${r.points.total} puan → ${SERIT[r.points.lane]}` + (dokum ? ` (${dokum})` : ""));
+  for (const k of r.step0Reasons) satir.push(ADIM0[k]);
+  satir.push("Karar, bunların en yükseğidir.");
+  $("neden").replaceChildren(...satir.map((s) => Object.assign(document.createElement("li"), { textContent: s })));
+  $("brca2").hidden = !r.brca2Prominent;
+  $("form").hidden = true;
+  $("sonuc").hidden = false;
+  window.scrollTo(0, 0);
+}
+
+function tnbcKilidi() {            // yalnız over kanserinde üçlü negatiflik sorulmaz
+  const over = $("dx").value === "ovarian";
+  for (const id of ["tnbc1", "tnbc0", "tnbcx"]) $(id).disabled = over;
+}
+
+$("dx").addEventListener("change", tnbcKilidi);
+$("form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const yas = Number($("age").value);
+  const gecerli = $("age").value.trim() !== "" && yas >= 18 && yas <= 95;
+  $("yasHata").hidden = gecerli;
+  if (!gecerli) { $("age").focus(); return; }
+  goster(BRCA.decide(oku(), BRCA_MODEL));
+});
+$("duzelt").addEventListener("click", () => { $("sonuc").hidden = true; $("form").hidden = false; });
+$("yeni").addEventListener("click", () => { $("form").reset(); tnbcKilidi(); $("yasHata").hidden = true; $("sonuc").hidden = true; $("form").hidden = false; window.scrollTo(0, 0); });
+
+// Açılışta öz sınama: 47 sentetik profilin sonucu kayıtlı değerle aynı olmalı.
+const st = BRCA.selftest(BRCA_MODEL), M = BRCA_MODEL;
+$("surum").textContent = `Model ${M.version} · ${M.n.toLocaleString("tr-TR")} hasta, ${M.n_pos} taşıyıcı · öz sınama ${st.ok}/${st.n}`;
+if (st.ok !== st.n || st.n === 0) {
+  $("hesapla").disabled = true;
+  $("hesapla").textContent = "Öz sınama başarısız: hesap kapalı";
+}
+tnbcKilidi();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
