@@ -1,35 +1,63 @@
 {
-  "announcement_date": "2026-12-25",
-  "updated_at": "2026-12-29T09:00:12.746851+00:00",
+  "announcement_date": "2026-12-30",
+  "updated_at": "2026-12-30T08:54:06.646271+00:00",
   "category": "astro-ph.EP",
-  "paper_count": 3,
+  "paper_count": 4,
   "papers": [
     {
-      "id": "2612.39870v1",
-      "title": "Magnetic field, accretion, and planet of the youngest known transiting-planet host",
-      "abstract": "We present a new study of the planet-hosting T Tauri star IRAS04125+2902 from SPIRou spectra collected at the CFHT, extending our previous data over one season and including a transit of the close-in planet. Following a detailed spectral modeling with ZeeTurbo, we investigated the longitudinal field probing the large-scale magnetic field of IRAS04125+2902 and the differential temperature sensitive to surface spots, and characterized how their rotational modulation evolved over our 524-d campaign. With ZDI, we reconstructed the large-scale magnetic field of IRAS04125+2902 from LSD unpolarized and circularly-polarized profiles derived from the SPIRou spectra, and found it to be mostly consisting of a 1.2 kG dipole inclined at 10deg to the rotation axis, while the small-scale field reached 1.5 kG. RVs inferred from a LBL analysis of the SPIRou spectra mostly reflected stellar activity, causing the planet signature to remain undetected with a mass upper limit of 0.11 Mjup. The planet transit observation indicated a planet radius of 1.37±0.11 Rjup and thus an upper limit on the planet bulk density of 0.043±0.010 g/cm³, suggesting that IRAS04125+2902 b is likely a young inflated Neptune rather than a hot Saturn. During the transit, we detected HeI λ1083.3 nm excess red-shifted absorption following ingress, but the stellar variability and limited baseline prevented us from unambiguously attributing it to the planet atmosphere. We also found that IRAS04125+2902 is in propeller mode with a mass-accretion rate lower than 10⁻¹¹.³ Msun/yr and a magnetospheric radius larger that the corotation radius at which the Keplerian period in the disk equals the stellar rotation period. This propeller mode may account for the observed variability in the blue wing of HeI probing the conical disk wind, but not for the unusually slow rotation rate of IRAS04125+2902.",
+      "id": "2612.46212v1",
+      "title": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
+      "abstract": "We report the discovery of two super-Earths orbiting the Sun-like star TOI-4647 (TIC 303204165), which form the first planet pair near the 5:4 mean motion resonance (MMR) identified by the Transiting Exoplanet Survey Satellite (TESS). The orbital periods of two super-Earths are 8.83 and 11.07 days, respectively. Multi-sector photometry from TESS reveals significant and robustly anti-correlated transit timing variations (TTVs), providing strong evidence of mutual gravitational perturbations and enabling dynamical mass measurements of Mb = 2.53⁺⁰.⁵⁶₋₀.₅₂\\,M⊕ and Mc = 3.97⁺⁰.⁹²₋₀.₈₅\\,M⊕. Dynamical modeling further indicates small but significant non-zero free eccentricities of two super-Earths. Although the conventional resonant angles derived from the first fundamental model exhibit circulation, a composite resonant angle associated with the second fundamental model of MMR librates robustly about an off-origin center. Given the relative youth of the system ( 400 Myr), the remarkably low bulk densities of both planets suggest primordial hydrogen-dominated envelopes. These properties favor a formation scenario in which two planets formed beyond the snow line and subsequently migrated inward to their current positions. TOI-4647 therefore provides a rare opportunity to probe the dynamical evolution of compact planetary systems near MMR configuration and to shed light on their migration and atmospheric evolution history.",
       "authors": [
-        "J. -F. Donati",
-        "E. Gaidos",
-        "P. I. Cristofari",
-        "L. Arnold",
-        "S. H. P. Alencar",
-        "J. Bouvier",
-        "Á. Kóspál",
-        "M. Audard",
-        "the SPIRou science team"
+        "Jiaei Tian",
+        "Jiajun Zhu",
+        "Su Wang",
+        "Mu-Tian Wang",
+        "Yao Dong",
+        "Gang Bao",
+        "Douglas N. C. Lin",
+        "Jianghui Ji"
+      ],
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "pdf_link": "https://arxiv.org/pdf/2612.46212v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.46212v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 39,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.46212v1/2612.46212v1/lightcurve.png"
+    },
+    {
+      "id": "2612.47172v1",
+      "title": "TESS Eclipsing Binary Stars. II. 50,000+ Eclipsing Binaries in Full-Frame Images from Sectors 1--26",
+      "abstract": "We present a catalog of eclipsing binaries detected in the full-frame images (FFIs) of Sectors 1--26 of the Transiting Exoplanet Survey Satellite (TESS). Candidates from a quasi-periodic eclipse search of FFI light curves to a TESS magnitude T 15 were triaged and vetted, and we determine ephemerides for those with periods up to 13 days. For each object we estimate the probability that its eclipse comes from the named star using pixel level tests, with a probability below 1% or above 99% for nearly 90% of objects. The eclipse is more likely than not on the named star for more than 50,000 objects, 12,400 of them new as EBs. We provide eclipse parameters, heuristic errors calibrated on injected binaries and a morphology score, and describe the statistical properties of the catalog, its completeness, and its agreement with earlier catalogs. The catalog accompanies this paper, and the light curves and pixel products will be made available as a MAST High-Level Science Product and on the Villanova TESS EB website, https://tessEBs.villanova.edu or https://ffi.tessEBs.villanova.edu.",
+      "authors": [
+        "Tilak Pawar",
+        "Marcin Wrona",
+        "Veselin B. Kostov",
+        "Elisa V. Quintana",
+        "Andrej Prsa"
       ],
       "categories": [
         "astro-ph.SR",
         "astro-ph.EP"
       ],
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "pdf_link": "https://arxiv.org/pdf/2612.39870v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.39870v1",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "pdf_link": "https://arxiv.org/pdf/2612.47172v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.47172v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 16,
-      "figure_url": "https://arxiv.org/html/2612.39870v1/2612.39870v1/iras04new-gpb.png",
+      "tweetability_score": 11,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -37,43 +65,28 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      }
+      },
+      "figure_url": "https://arxiv.org/html/2612.47172v1/2612.47172v1/fig_coverage.png"
     },
     {
-      "id": "2612.40497v1",
-      "title": "Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b",
-      "abstract": "Ultra-hot Jupiters are hot enough for refractory elements (R) to remain gaseous on their daysides, enabling simultaneous measurements with volatile elements (C and O) that trace the materials accreted during formation. Refractory species can also condense and rain out on the cooler nightside (cold trapping). For TOI-1518\\,b (T ₑq ≈ 2500\\,K), the most refractory elements, key to assessing cold trapping, have not been measured. Using dayside high-resolution emission spectroscopy with IGRINS-2 on Gemini North, we detect H₂O, CO, OH, and neutral Mg, Al, Si, Ti, and Fe, and tentatively Ca, Cr, and Co. Relative to Si, the most refractory Al, Ca, and Ti are depleted by 0.5\\,dex, whereas the less refractory Fe and Mg are not, suggestive of partial cold trapping. A retrieval incorporating equilibrium condensation favors cold trapping (Δ Z = 2.5) and places the cold trap below the dayside temperature--pressure profile, indicating that it lies on the nightside. Independently of cold trapping, C and O are depleted relative to R ([C/R] = -0.64⁺⁰.¹³₋₀.₁₂ and [O/R] = -0.67⁺⁰.⁰⁹₋₀.₀₈), whereas C/O (0.59⁺⁰.⁰⁸₋₀.₀₈) is near-solar. Because the major rock-forming elements Mg, Si, and Fe are little affected by cold trapping, these ratios are insensitive to its correction (0.05\\,dex). The rock-like O/R ratio can be explained by accretion of dry, carbon-bearing solids and C- and O-depleted gas inside the H₂O snow line after the pebble flux declined. Together with other ultra-hot Jupiters, this suggests that formation inside the H₂O snow line may be common.",
+      "id": "2612.47088v1",
+      "title": "1.88-m Kottamia Telescope in Time-Domain Astronomy: Opportunities and Challenges",
+      "abstract": "The 1.88-m Kottamia Telescope has been upgraded with a Zerodur optical system, modern CCD detectors, and the Kottamia Faint Imaging Spectro-Polarimeter (KFISP) instrument, repositioning it for time-domain astrophysics. We critically assess its capabilities via two case studies: high-cadence asteroid photometry yielding robust rotation periods, and exoplanet monitoring of Kepler-76b demonstrating precise transit-timing measurements. The telescope offers substantial advantages, including a large collecting area, a strategic longitude bridging observational gaps across continents, and versatile focal-plane instrumentation. However, persistent pointing and tracking instability, limited observing nights, and insufficient rapid-response software hinder transient follow-up. Despite these challenges, our findings confirm Kottamia is a competitive asset, proving proficient in small-body characterization and exoplanet photometry. We outline a strategic roadmap to address these limitations, ensuring enhanced scientific output in the era of all-sky synoptic surveys.",
       "authors": [
-        "Yuya Hayashi",
-        "Stevanus Kristianto Nugroho",
-        "Kazumasa Ohno",
-        "Yui Kawashima",
-        "Hajime Kawahara",
-        "Quentin Changeat",
-        "Shota Notsu",
-        "Peter C. Smith",
-        "Krishna Kanumalla",
-        "Yeon-Ho Choi",
-        "Changwoo Kye",
-        "Michael R. Line",
-        "Adam B. Langeveld",
-        "Swaetha Ramkumar",
-        "Taiki Kagetani",
-        "Kiyoe Kawauchi",
-        "Akihiko Fukui",
-        "Norio Narita",
-        "Enric Palle"
+        "A. M. Abdelaziz",
+        "M. Ismail",
+        "Farag Elnagahy",
+        "Yosry A. Azzam"
       ],
       "categories": [
         "astro-ph.EP"
       ],
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "pdf_link": "https://arxiv.org/pdf/2612.40497v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.40497v1",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "pdf_link": "https://arxiv.org/pdf/2612.47088v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.47088v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 10,
-      "figure_url": "https://arxiv.org/html/2612.40497v1/2612.40497v1/TOI-1518b_KpVsys_SNR.png",
+      "tweetability_score": 5,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -81,41 +94,30 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      }
+      },
+      "figure_url": "https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=800&q=80"
     },
     {
-      "id": "2612.40685v1",
-      "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
-      "abstract": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has rapidly developed with the advancement of observational capabilities and data analysis techniques. Ground-based high-resolution spectroscopy with optical and NIR echelle spectrographs and space-based low-resolution spectrophotometry provide complementary information thanks to their sensitivity to different atmospheric depths. Atmospheric characterization requires multiple, separate, sophisticated numerical tools that rely on common frameworks such as spectral processing pipelines for handling telluric and stellar contamination on HR datasets, radiative transfer codes, and Bayesian inference methods. However, retrieval frameworks that account for the different spectral content and analysis steps of space- and ground-based observations are still scarce. Here we present and validate GUIBRUSHR (Graphic User Interface for Bayesian Retrieval Using Spectroscopy at High Resolution), a module-based tool aimed at unifying data analysis and atmospheric retrievals, including HR-specific steps such as telluric line removal and cross-correlation function analysis. GUIBRUSHR is designed with a modular architecture intended to facilitate extension to current and upcoming instruments such as ANDES@ELT and ARIEL.",
+      "id": "2612.46467v1",
+      "title": "Thorium Abundances in Planet-Hosting Stars",
+      "abstract": "To understand the formation and composition of planetary systems, it is essential to study the chemical abundance of heavy elements in their host stars, particularly thorium (Th), a long-lived radioactive actinides and a major source of radiogenic heating that goverens the long-term evolution of planets. In this study, we have estimated Th abundances for planet-hosting stars from the HARPS-GTO planet search program in FGK dwarf stars through comprehensive spectral synthesis of Th\\,II\\ (4019.129\\,Å) spectral line. We had performed continuum normalisation and radial velocity corrections to the high resolution spectra (R ≈ 115,000), and performed LTE spectral synthesis using TSFitPy and MARCS stellar atmosphere models. We find that with an increase in [Fe/H], [Th/Fe] decreases, which indicates that younger stars have lower [Th/Fe] compared to older stars. We also find that giant-planet-hosting stars have lower Th abundance. This behaviour is consistent with the evolution of α-elements, suggesting that thorium primarily traces Galactic chemical evolution rather than playing a significant role in rapid planetary core formation. This study provides new observational constraints on the evolution of r-process elements in the Galactic disk and highlights thorium as a complementary chemical tracer connecting stellar nucleosynthesis with planetary composition.",
       "authors": [
-        "Francesco Amadori",
-        "Paolo Giacobbe",
-        "Matteo Brogi",
-        "Patricio E. Cubillos",
-        "Alessia di Paola",
-        "Mario Basilicata",
-        "Federico Biassoni",
-        "Aldo Stefano Bonomo",
-        "Francesco Borsa",
-        "Mattia Claudio D'Arpa",
-        "Gloria Guilluy",
-        "Michael R. Line",
-        "Monica Rainer",
-        "Peter C. B. Smith",
-        "Alessandro Sozzetti",
-        "Tiziano Zingales"
+        "Anupma Choudhary",
+        "Pallavi Saraf",
+        "C. Swastik",
+        "B. S. Kushvah",
+        "Maheswar Gopinathan"
       ],
       "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
+        "astro-ph.SR",
+        "astro-ph.EP"
       ],
-      "published": "2026-12-24",
-      "updated": "2026-12-24",
-      "pdf_link": "https://arxiv.org/pdf/2612.40685v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.40685v1",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "pdf_link": "https://arxiv.org/pdf/2612.46467v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.46467v1",
       "is_exoplanet_focused": true,
-      "tweetability_score": 9,
-      "figure_url": "https://arxiv.org/html/2612.40685v1/2612.40685v1/figures/screen_analysis.png",
+      "tweetability_score": 5,
       "summary": "",
       "summary_html": "<p><em>Summary unavailable.</em></p>",
       "tweet_hook": {
@@ -123,7 +125,8 @@
         "claim": "",
         "evidence": "",
         "question": ""
-      }
+      },
+      "figure_url": "https://arxiv.org/html/2612.46467v1/2612.46467v1/HD16417_normalization.png"
     }
   ]
 }
