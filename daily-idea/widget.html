@@ -3,69 +3,61 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Idea of the day &mdash; Stellar Butterfly Diagrams from Multi-Epoch Transmission Spectra — Turning Stellar Contamination into Starspot Science</title>
+<title>Idea of the day &mdash; Starspot Latitude Mapping via Transit Chord Tomography Across Stellar Spectral Types</title>
 <link rel="stylesheet" href="widget.css"/>
 </head>
 <body>
 <section class="exo-daily" aria-label="Exoplanet idea of the day">
   <header class="exo-daily__head">
     <span class="exo-daily__eyebrow">Exoplanet idea of the day</span>
-    <time class="exo-daily__date" datetime="2026-12-29">2026-12-29</time>
+    <time class="exo-daily__date" datetime="2026-12-30">2026-12-30</time>
   </header>
-  <h2 class="exo-daily__title">Stellar Butterfly Diagrams from Multi-Epoch Transmission Spectra — Turning Stellar Contamination into Starspot Science</h2>
+  <h2 class="exo-daily__title">Starspot Latitude Mapping via Transit Chord Tomography Across Stellar Spectral Types</h2>
   <div class="exo-daily__premise">
-    <p>Stellar surface heterogeneity — starspots and faculae — is one of the dominant systematic errors in exoplanet transmission spectroscopy, particularly for planets transiting K and M dwarfs. An enormous amount of effort is being invested in removing or correcting this contamination signal. But the contamination itself encodes information about the host star's surface: as a planet transits, it occults a specific chord of the stellar disk, and the difference between the in-transit and out-of-transit spectrum reveals the spatially resolved properties of that chord relative to the disk-integrated star.</p>
-<p>The underexplored idea is to flip the problem: instead of treating stellar contamination as noise to subtract, use multi-epoch transit observations — where the starspot pattern evolves over months to years — to reconstruct the latitude-dependent spot coverage and its temporal migration. On the Sun, this produces the famous "butterfly diagram" showing how sunspot latitudes migrate toward the equator over the ~11-year solar cycle. No such diagram has ever been constructed for another star using transit-chord tomography, yet the data to attempt it may already exist in the JWST and HST archives for the most frequently observed exoplanet host stars.</p>
-<p>A January 2026 study in Astronomy &amp; Astrophysics showed that the simplified stellar contamination model can produce errors of 80–100 ppm in the optical for sub-Neptunes — comparable to the atmospheric features themselves. This means the stellar signal is strong and detectable, not buried in noise. The Pandora SmallSat mission, launched January 2026, is specifically designed to monitor stellar heterogeneity for 20 exoplanet host stars, providing an ideal complementary dataset.</p>
+    <p>When a transiting exoplanet crosses a starspot, the resulting photometric "bump" in the transit light curve encodes information about the spot's position, size, and contrast. The transit chord acts as a one-dimensional knife-edge scan of the stellar surface. By aggregating many such crossings for the same system over time, one can reconstruct the latitude distribution of spots along the transit chord — and because the planet's orbital inclination constrains the chord's geometry on the stellar disk, the spot latitudes are physically meaningful.</p>
+<p>The key insight is that the <em>ensemble</em> of spot-crossing events across many different host stars, binned by spectral type and rotation period, could reveal systematic latitude-dependent activity patterns analogous to the Sun's butterfly diagram — but for stars spanning K0 to M4. While individual spot-crossing detections are well-studied, a homogeneous population-level latitude census tied to stellar Rossby number remains potentially underexplored.</p>
   </div>
   <details class="exo-daily__more">
     <summary>Read the full proposal</summary>
     <div class="exo-daily__full">
       <h3>Scientific Premise</h3>
-<p>Stellar surface heterogeneity — starspots and faculae — is one of the dominant systematic errors in exoplanet transmission spectroscopy, particularly for planets transiting K and M dwarfs. An enormous amount of effort is being invested in removing or correcting this contamination signal. But the contamination itself encodes information about the host star's surface: as a planet transits, it occults a specific chord of the stellar disk, and the difference between the in-transit and out-of-transit spectrum reveals the spatially resolved properties of that chord relative to the disk-integrated star.</p>
-<p>The underexplored idea is to flip the problem: instead of treating stellar contamination as noise to subtract, use multi-epoch transit observations — where the starspot pattern evolves over months to years — to reconstruct the latitude-dependent spot coverage and its temporal migration. On the Sun, this produces the famous "butterfly diagram" showing how sunspot latitudes migrate toward the equator over the ~11-year solar cycle. No such diagram has ever been constructed for another star using transit-chord tomography, yet the data to attempt it may already exist in the JWST and HST archives for the most frequently observed exoplanet host stars.</p>
-<p>A January 2026 study in Astronomy &amp; Astrophysics showed that the simplified stellar contamination model can produce errors of 80–100 ppm in the optical for sub-Neptunes — comparable to the atmospheric features themselves. This means the stellar signal is strong and detectable, not buried in noise. The Pandora SmallSat mission, launched January 2026, is specifically designed to monitor stellar heterogeneity for 20 exoplanet host stars, providing an ideal complementary dataset.</p>
+<p>When a transiting exoplanet crosses a starspot, the resulting photometric "bump" in the transit light curve encodes information about the spot's position, size, and contrast. The transit chord acts as a one-dimensional knife-edge scan of the stellar surface. By aggregating many such crossings for the same system over time, one can reconstruct the latitude distribution of spots along the transit chord — and because the planet's orbital inclination constrains the chord's geometry on the stellar disk, the spot latitudes are physically meaningful.</p>
+<p>The key insight is that the <em>ensemble</em> of spot-crossing events across many different host stars, binned by spectral type and rotation period, could reveal systematic latitude-dependent activity patterns analogous to the Sun's butterfly diagram — but for stars spanning K0 to M4. While individual spot-crossing detections are well-studied, a homogeneous population-level latitude census tied to stellar Rossby number remains potentially underexplored.</p>
 <h3>Target Datasets</h3>
 <ul>
-<li><strong>HST/WFC3 and STIS transmission spectra archives</strong> for repeatedly observed systems: HD 189733b (~20+ transits over 15 years), WASP-107b, GJ 1214b, GJ 436b, HAT-P-11b.</li>
-<li><strong>JWST NIRSpec/NIRISS/G395H multi-epoch transit spectra</strong> from Cycles 1–4 (many GO programs observe multiple transits of the same target).</li>
-<li><strong>TESS continuous photometry</strong> for the same host stars to track rotational modulation and starspot evolution between transit epochs.</li>
-<li><strong>Pandora SmallSat monitoring data</strong> (beginning 2026) for simultaneous visible photometry and NIR spectroscopy of active host stars.</li>
-<li><strong>Ground-based photometric monitoring</strong> (e.g., MEarth, SPECULOOS) providing long-baseline spot modulation histories.</li>
+<li><strong>Kepler</strong> long-cadence and short-cadence light curves for all confirmed transiting planets around K and M dwarfs (~400+ systems).</li>
+<li><strong>TESS</strong> Sectors 1–83+ (through Extended Mission 2) for bright K/M host stars with known transiting planets.</li>
+<li><strong>Stellar parameters</strong>: Gaia DR3 effective temperatures, rotation periods from McQuillan et al. (Kepler) or TESS rotation catalogs, and spectroscopic metallicities from LAMOST or GALAH where available.</li>
 </ul>
 <h3>Novelty</h3>
-<p>Photometric butterfly diagrams have been constructed for a small number of stars — notably Kepler-63 via spot-crossing events in broadband Kepler photometry, and one Sun-like star via asteroseismology. However, these photometric approaches measure only spot position and approximate size. What has not been done is to use multi-epoch <em>spectroscopic</em> transit observations (transmission spectra from HST and JWST) to extract both the spatial distribution and the temperature/composition of spot regions as a function of time. Spectroscopic transit tomography adds a wavelength dimension that photometric spot mapping cannot access: the contamination spectrum's shape constrains the spot temperature, while its amplitude constrains the covering fraction, breaking the degeneracy that plagues broadband methods.</p>
-<p>This project bridges two communities (exoplanet atmospheres and stellar physics) in a way that benefits both: exoplanet scientists get physically motivated, time-evolving contamination corrections grounded in the actual spot cycle phase, and stellar physicists get temperature-resolved activity cycle maps for M/K dwarfs — a regime where photometric spot-crossing methods are most limited by the faintness of individual crossing events.</p>
+<p>Recent work (e.g., the 2025 homogeneous search for spot transits across K–M main-sequence stars in Kepler/TESS) has focused on detection frequency and spot property retrieval for individual events. However, a population-level reconstruction of spot latitude distributions as a function of stellar Rossby number — directly testing dynamo theory predictions for fully vs. partially convective stars — would go significantly beyond current analyses. Solar dynamo models predict spots migrate toward the equator over the activity cycle (the butterfly diagram), while fully convective M dwarfs may generate spots at all latitudes via a distributed dynamo. Transit chord tomography can test this.</p>
 <h3>Concrete Workflow</h3>
 <ol>
-<li>Identify the 5–10 K/M dwarf exoplanet hosts with the largest number of archival transit spectral observations spanning ≥2 years (HD 189733, GJ 1214, WASP-107, HAT-P-11, GJ 436 are strong candidates).</li>
-<li>For each epoch, fit the transmission spectrum jointly for the planetary atmosphere and the stellar contamination spectrum using a two-component (spot + photosphere) model, extracting the spot covering fraction and effective temperature of the occulted chord.</li>
-<li>Combine the transit geometry (known impact parameter, transit chord latitude on the stellar disk) with the epoch-dependent spot fraction to assign a spot coverage to a specific stellar latitude band at each observation epoch.</li>
-<li>Construct a time-latitude diagram of spot coverage — the stellar butterfly diagram — from the ensemble of transit epochs.</li>
-<li>Compare to predictions from mean-field dynamo models for K/M dwarfs and to photometric activity cycle periods measured from long-baseline monitoring.</li>
-<li>Quantify how the spot evolution propagates into time-variable biases on retrieved planetary atmospheric parameters (e.g., does the apparent H₂O abundance of HD 189733b correlate with the host star's activity cycle phase?).</li>
+<li><strong>Catalog assembly</strong>: Cross-match the NASA Exoplanet Archive with Kepler/TESS light curve catalogs. Select systems with ≥20 observed transits and host star Teff &lt; 5000 K.</li>
+<li><strong>Spot-crossing detection</strong>: Fit each transit with a standard limb-darkened model; identify residual bumps exceeding 3σ above photon noise using a matched-filter approach (Gaussian kernel bank of variable width).</li>
+<li><strong>Spot parameter extraction</strong>: For each detected event, sample the posterior over spot latitude (along the chord), spot-to-photosphere contrast ratio, and spot angular radius using an MCMC framework that marginalizes over stellar inclination (constrained by v sin i and rotation period).</li>
+<li><strong>Population binning</strong>: Aggregate spot latitude posteriors for all events in bins of Rossby number (Ro = P_rot / τ_conv). Construct latitude frequency histograms for each Ro bin.</li>
+<li><strong>Dynamo comparison</strong>: Compare observed latitude distributions against predictions from flux-transport dynamo models (for partially convective stars) and mean-field α² dynamo models (for fully convective stars).</li>
 </ol>
 <h3>Expected Signal / Observable</h3>
-<p>Spot covering fractions of 1–30% for active K/M dwarfs, producing wavelength-dependent contamination signals of 50–500 ppm in the optical and 10–100 ppm in the NIR. The temporal evolution of these signals over years should reveal systematic latitude migration if the star has a solar-like activity cycle. For HD 189733 (known ~12-year photometric cycle), the transit archive spans long enough to potentially capture a full spot migration cycle.</p>
+<ul>
+<li>For Sun-like and early-K stars (Ro ~ 0.5–2), expect a concentration of spots at low-to-mid latitudes (10°–30°), consistent with solar-type activity bands.</li>
+<li>For mid-to-late M dwarfs (Ro &lt; 0.1), expect a flatter latitude distribution extending to high latitudes (&gt;50°), reflecting a qualitatively different dynamo regime.</li>
+<li>The transition in latitude distribution shape as a function of Ro would be the primary observable — a "phase diagram" of stellar spot geography.</li>
+</ul>
 <h3>Possible False Positives</h3>
 <ul>
-<li>Spot evolution on timescales shorter than the transit cadence (days–weeks) could produce scatter that mimics latitude migration rather than reflecting a coherent cycle.</li>
-<li>Degeneracy between spot temperature and covering fraction: a few hot spots and many cool spots can produce similar contamination spectra.</li>
-<li>Impact parameter uncertainties propagate into stellar latitude assignments, blurring the butterfly diagram.</li>
-<li>If the stellar inclination is low (star viewed pole-on), different latitudes project onto similar disk positions, reducing spatial discrimination.</li>
-<li>Faculae (bright regions) can partially cancel spot signals, complicating the two-component model.</li>
+<li><strong>Spot–inclination degeneracy</strong>: A small equatorial spot and a larger high-latitude spot can produce similar bumps. Mitigation: marginalize over inclination using v sin i priors; require systems with well-constrained stellar obliquities.</li>
+<li><strong>Instrumental systematics</strong>: Kepler long-cadence data smears short-duration bumps. Mitigation: use short-cadence data where available; calibrate bump detectability with injection-recovery tests.</li>
+<li><strong>Faculae masquerading as spots</strong>: Bright regions crossed during transit produce dips rather than bumps, but could bias contrast estimates. Mitigation: model both spot and facular crossings simultaneously.</li>
+<li><strong>Planet-induced gravity darkening</strong>: For very close-in planets, tidal distortion of the star can mimic spot signatures. Mitigation: restrict to systems with a/R* &gt; 5.</li>
 </ul>
-<h3>Why This Matters</h3>
-<p>Understanding stellar magnetic activity cycles is a fundamental problem in stellar astrophysics, with direct implications for planetary habitability (stellar flares, UV environment). Spectroscopic transit-chord tomography would provide temperature-resolved spot maps that go beyond what photometric crossing events or asteroseismology can achieve, particularly for the M and K dwarfs that host the most observationally accessible rocky planets. If successful, this project would produce the first spectrally informed butterfly diagrams for cool dwarfs, while simultaneously delivering physically motivated, epoch-specific stellar contamination corrections for JWST transmission spectra — directly improving the reliability of atmospheric retrievals for potentially habitable worlds.</p>
-<hr/>
-<p>## Summary Table</p>
-<p>| # | Project | Primary Data | Key Output | Risk Level | |---|---------|-------------|------------|------------| | 1 | Lava World Atmosphere Demographics | JWST + TESS + Spitzer eclipses | Population-level test of magma-ocean atmosphere theory | Medium — requires sufficient JWST archival targets | | 2 | TTV-Derived Tidal Heating Census | Kepler TTVs + TESS baselines | Ranked catalog of "exo-Io" candidates | Medium-Low — well-constrained dynamical method | | 3 | Stellar Butterfly Diagrams via Transit Tomography | HST + JWST multi-epoch spectra + Pandora | First stellar activity cycle maps from transit data | High — novel technique, unclear signal strength |</p>
-<hr/>
-<p><em>Report generated April 1, 2026. All datasets referenced are publicly available through MAST, the NASA Exoplanet Archive, and mission-specific data portals.</em></p>
+<h3>Why This Could Matter</h3>
+<p>This would be one of the first empirical tests of dynamo theory at the level of spot-latitude geography for a statistically meaningful sample of stars other than the Sun. The fully convective boundary (~M3.5) is a critical divide in stellar physics — whether the spot distribution changes qualitatively at this boundary has implications for understanding magnetic braking, angular momentum evolution, and the activity environment experienced by habitable-zone planets around M dwarfs.</p>
     </div>
   </details>
   <footer class="exo-daily__foot">
-    <span class="exo-daily__meta">Source brief: 2026-04-01</span>
+    <span class="exo-daily__meta">Source brief: 2026-03-25</span>
     <span class="exo-daily__meta">Rotates daily &middot; 66 ideas in the pool</span>
   </footer>
 </section>
