@@ -1,0 +1,94 @@
+{
+  "announcement_date": "2027-01-01",
+  "updated_at": "2027-01-01T09:08:28.691130+00:00",
+  "category": "astro-ph.EP",
+  "paper_count": 2,
+  "papers": [
+    {
+      "id": "2612.49222v1",
+      "title": "Gaia DR4 Reveals the Retrograde Orbit and Kozai Libration of the Eccentric Giant Planet HD 4113 Ab",
+      "abstract": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles. However, testing this formation channel requires measurements of not only eccentricity but also the mutual inclination (ΔI) between the planet and perturber orbits, which cannot be constrained by radial velocities (RVs) alone. HD 4113 A hosts a highly eccentric giant planet discovered via RVs, HD 4113 Ab (a eq1.3 au, e eq0.90), and a directly imaged brown dwarf companion, HD 4113 C (a eq32 au, e eq0.54). We jointly fit the Gaia DR4 epoch astrometry, Hipparcos astrometry, and 22 years of RVs for HD 4113 A, along with the relative astrometry of C. This yields a true mass of 2.5⁺⁰.⁵₋₀.₆\\,M Juₚ for Ab and the three-dimensional orientations of both orbits. Although the sky-plane inclinations of Ab and C differ by only eq50′, we find that Ab orbits retrograde relative to the brown dwarf, with a mutual inclination of ΔI=113⁺¹⁰₋₇′. In most posterior draws, the argument of periastron of Ab relative to the invariable plane librates about 90′. HD 4113 Ab is therefore the first exoplanet known to librate in the Kozai resonance. The eccentricity of Ab oscillates between eq0.76 and eq0.92 and is near its maximum today. Even at peak eccentricity, however, the planet typically comes no closer than eq0.11 au to its host star, too far for efficient tidal migration. These results illustrate that even sustained ZLK cycles driving a giant planet to e eq0.9 need not lead to the formation of a hot Jupiter.",
+      "authors": [
+        "Marvin Morgan",
+        "Jerry W. Xuan",
+        "Darryl Z. Seligman"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "pdf_link": "https://arxiv.org/pdf/2612.49222v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.49222v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 28,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.49222v1/2612.49222v1/HD4113_Octofitter_Combined_Plot1.png"
+    },
+    {
+      "id": "2612.49162v1",
+      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+      "abstract": "PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptunes through deep time. A simulation begins in the magma ocean epoch of a young planet and ends with a solid mantle or permanently molten interior, beneath an atmosphere that is outgassed, altered, or lost. Interior structure, mantle energetics, volatile exchange, atmospheric energy balance, escape, the host star, tides, and accretion events are each modelled by a separate module. PROTEUS integrates these modules forward in time, so that each responds to the current state of the others, and derives synthetic spectra and phase curves from the evolved planet. Because the terrestrial planets of the Solar System passed through the same regime, the framework also serves to reconstruct the early Earth, Venus, Mars, and Mercury. PROTEUS is written in Python and configured through a single TOML file.",
+      "authors": [
+        "Tim Lichtenberg",
+        "Harrison Nicholls",
+        "Mara Attia",
+        "Laurent Soucasse",
+        "Patrick Bos",
+        "Mariana Sastre",
+        "Dan J. Bower",
+        "Robb Calder",
+        "Lorenzo Cesario",
+        "Emeline Decocq",
+        "Marijn R. van Dijk",
+        "Mohammad Farhat",
+        "Mark Hammond",
+        "Leoni Janssen",
+        "Tadahiro Kimura",
+        "Imre Kisvárdai",
+        "Yamila Miguel",
+        "Ioannis Panagiotou",
+        "Flavia C. Pascal",
+        "Raymond T. Pierrehumbert",
+        "Emma Postolec",
+        "Ben Riegler",
+        "Sara Seager",
+        "Oliver Shorttle",
+        "Stef Smeets",
+        "Hanno Spreeuw",
+        "Karen Stuitje",
+        "Shang-Min Tsai",
+        "Anna Grace Ulses"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.EP",
+        "physics.ao-ph",
+        "physics.geo-ph"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "pdf_link": "https://arxiv.org/pdf/2612.49162v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.49162v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 15,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.49162v1/2612.49162v1/proteus_modules_schematic.png"
+    }
+  ]
+}

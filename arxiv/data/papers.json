@@ -1,226 +1,83 @@
 {
-  "announcement_date": "2026-12-31",
-  "updated_at": "2026-12-31T08:54:09.416829+00:00",
+  "announcement_date": "2027-01-01",
+  "updated_at": "2027-01-01T09:08:28.691130+00:00",
   "category": "astro-ph.EP",
-  "paper_count": 10,
+  "paper_count": 2,
   "papers": [
     {
-      "id": "2612.48967v1",
-      "title": "Testing False Positive Biosignature Scenarios with the Habitable Worlds Observatory",
-      "abstract": "The search for life is one of the primary science cases for the Habitable Worlds Observatory. Important potential biosignatures include molecular oxygen (O₂) and its photochemical proxy ozone (O₃), which could signify the presence of a global biosphere powered by oxygenic photosynthesis, as is the case for Earth. However, some proposed planetary processes---such as a runaway greenhouse coupled with massive hydrogen escape---could lead to the abiotic accumulation of substantial free O₂. It is unknown how common these processes are. We propose collecting a valuable control sample for interpreting oxygen-based biosignatures on temperate and potentially habitable planets by searching for O₂ and/or O₃ on non-habitable planets. These non-habitable planets will include those that receive too much radiation (i.e., located in the \"Venus Zone\") and those for which habitable conditions can be excluded through spectral characterization, such as a lack of water vapor. We identify near-UV sensitivity (0.25-0.40 μm) as a key capability for detecting O₃ on hypothetical O₂-enriched Venus Zone planets, where shorter wavelengths confer advantages for inner-working-angle (IWA) and thus implied yield. If we find abiotic O₂ is uncommon on non-habitable planets, we can be more confident in our interpretation of O₂ as a biosignature on habitable worlds. On the other hand, the detection of substantial O₂ and/or O₃ on non-habitable planets would validate some predictions for planetary atmospheric evolution and demand stricter contextual standards of evidence for potential biosignatures that may be detected in the main HWO sample of candidate ExoEarths.",
+      "id": "2612.49222v1",
+      "title": "Gaia DR4 Reveals the Retrograde Orbit and Kozai Libration of the Eccentric Giant Planet HD 4113 Ab",
+      "abstract": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles. However, testing this formation channel requires measurements of not only eccentricity but also the mutual inclination (ΔI) between the planet and perturber orbits, which cannot be constrained by radial velocities (RVs) alone. HD 4113 A hosts a highly eccentric giant planet discovered via RVs, HD 4113 Ab (a eq1.3 au, e eq0.90), and a directly imaged brown dwarf companion, HD 4113 C (a eq32 au, e eq0.54). We jointly fit the Gaia DR4 epoch astrometry, Hipparcos astrometry, and 22 years of RVs for HD 4113 A, along with the relative astrometry of C. This yields a true mass of 2.5⁺⁰.⁵₋₀.₆\\,M Juₚ for Ab and the three-dimensional orientations of both orbits. Although the sky-plane inclinations of Ab and C differ by only eq50′, we find that Ab orbits retrograde relative to the brown dwarf, with a mutual inclination of ΔI=113⁺¹⁰₋₇′. In most posterior draws, the argument of periastron of Ab relative to the invariable plane librates about 90′. HD 4113 Ab is therefore the first exoplanet known to librate in the Kozai resonance. The eccentricity of Ab oscillates between eq0.76 and eq0.92 and is near its maximum today. Even at peak eccentricity, however, the planet typically comes no closer than eq0.11 au to its host star, too far for efficient tidal migration. These results illustrate that even sustained ZLK cycles driving a giant planet to e eq0.9 need not lead to the formation of a hot Jupiter.",
       "authors": [
-        "Edward W. Schwieterman",
-        "Joshua Krissansen-Totton",
-        "Jacob Lustig-Yaeger",
-        "Sukrit Ranjan",
-        "Natalie Hinkel",
-        "Eric Mamajek",
-        "Giada Arney",
-        "Ravi Kopparapu",
-        "Victoria Meadows",
-        "Stephanie Olson",
-        "Niki Parenteau"
-      ],
-      "categories": [
-        "astro-ph.IM",
-        "astro-ph.EP"
-      ],
-      "published": "2026-12-30",
-      "updated": "2026-12-30",
-      "pdf_link": "https://arxiv.org/pdf/2612.48967v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.48967v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 86,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.48967v1/2612.48967v1/Figure1.png"
-    },
-    {
-      "id": "2612.48964v1",
-      "title": "LightCurve-aware Atmospheric Retrieval (LiCAR) I. Test on JWST NIRSpec observations of WASP-39b",
-      "abstract": "Usually, exoplanet atmospheric retrievals fit a transmission spectrum, which is reduced from the lightcurves channel by channel, with independent depth uncertainties. Such a reduction hides the effect of systematics shared between channels in James Webb Space Telescope data. We present LightCurve-aware Atmospheric Retrieval (LiCAR), which fits an atmospheric model directly to the spectroscopic lightcurves. LiCAR samples the atmosphere together with the transit times, depth offsets, and instrumental trends, along with a suitable model of the shared noise. We tested the retrieved uncertainties on simulated Near Infrared Spectrograph (NIRSpec) G395H lightcurves with known shared noise, and applied LiCAR and a traditional two-step analysis to NIRSpec G395H, PRISM, and G140H transits of WASP-39b. When the noise covariance is known, traditional fitting of the spectrum or of the lightcurves with LiCAR constrains the atmosphere equally well. When shared noise is treated as independent, both approaches underestimate their uncertainties, but the two-step analysis more severely, and this cannot be discerned from the fit to the spectrum. A common-mode template or a Gaussian process with the same amplitude in every channel does not correct for this shared noise, but one whose amplitude is learned for each channel brings the uncertainties close to the correct values. From the G395H data alone, LiCAR finds the same atmosphere for every noise treatment, whereas the two-step analysis also allows a second solution, looking almost the same in the spectrum, with about a hundred times less water. Adding the G140H and PRISM data removes the second solution, and both analyses agree. LiCAR helps to show that fitting the lightcurves directly matters most when the noise is shared between channels and the spectrum alone allows more than one solution of the atmosphere.",
-      "authors": [
-        "D. Srivastava",
-        "A. Niedzielski",
-        "Q. Changeat"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "published": "2026-12-30",
-      "updated": "2026-12-30",
-      "pdf_link": "https://arxiv.org/pdf/2612.48964v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.48964v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 41,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.48964v1/2612.48964v1/fig_noise_models_inferno.png"
-    },
-    {
-      "id": "2612.49142v1",
-      "title": "Predictions and Constraints for the First Roman Coronagraph Target Planets in Reflected-Light: Implications for Detections and Non-Detections",
-      "abstract": "The Nancy Grace Roman Space Telescope Coronagraph Instrument aims to image the first mature giant exoplanets in reflected light. First semester operations include observations of the planets ε Eri b, And d, and 14 Her b, which have been confirmed with radial velocity but whose atmospheric compositions are unknown. We model their reflected-light spectra with the radiative transfer code PICASO for a range of intrinsic temperatures, sedimentation efficiencies, and masses. We compare the predicted Roman Coronagraph Band 1 (0.575 μm) planet--star flux contrasts with conservative and optimistic performance predictions of the instrument. We find water clouds substantially improve detectability, and models with water clouds are 2-4× brighter than clear models. ε Eri b is the most favorable target: several cloudy scenarios exceed the predicted conservative contrast limit, and even a cloud-free scenario exceeds the predicted optimistic contrast limit. No modeled scenario for And d or 14 Her b exceeds the conservative limit, and only a subset of cloudy scenarios exceed the optimistic limits. Regardless of planet brightness, detection is not guaranteed because the planets may fall outside the Coronagraph's field of view, and the true on-sky performance of the instrument is still unknown. At the optimistic contrast limit, a non-detection of ε Eri b would suggest a high intrinsic temperature, an absence of water clouds, or deep compact clouds, whereas for the other two planets it would disfavor some water cloud scenarios, with no constraint on their modeled atmospheres at the conservative limit.",
-      "authors": [
-        "Isabela G. Huckabee",
-        "Dmitry Savransky",
-        "Nikole K. Lewis",
-        "Sarah E. Moran",
-        "Mark S. Marley",
-        "Samantha N. Hasler",
-        "Aneesh Baburaj",
-        "Bruce Macintosh",
-        "Brianna Lacy",
-        "Óscar Carrión-González",
-        "Jorge Llop-Sayson",
-        "Vanessa P. Bailey",
-        "Ellis Bogat",
-        "Wolfgang Brandner",
-        "Julien H. Girard",
-        "Justin Hom",
-        "Clarissa Do Ó",
-        "Laurent Pueyo",
-        "Jason J. Wang",
-        "Schuyler Wolff"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "published": "2026-12-30",
-      "updated": "2026-12-30",
-      "pdf_link": "https://arxiv.org/pdf/2612.49142v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.49142v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 36,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.49142v1/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
-    },
-    {
-      "id": "2612.47732v1",
-      "title": "Trans-Neptunian Objects in Crowded Galactic Bulge Images: a Shift-and-Stack Search of Archival DECam Time-Domain Data",
-      "abstract": "We report a blind shift-and-stack search for trans-Neptunian objects (TNOs) in archival Dark Energy Camera images of a crowded Galactic bulge field at Galactic latitude -7.9 deg and ecliptic latitude -5 deg. The images, from the MISHAPS program, include about 80 r-band exposures of 150 s per night on eight nights in 2021 July and six nights in 2021 August. The pipeline subtracts templates built from other nights, stacks each night's difference images along about 940 trial motions for objects at 20 to 150 au, links nightly detections into orbits, and sets each chip's threshold from null searches along motions that no TNO follows. Planted objects give a median 50% completeness magnitude of r = 25.3 per chip in 2021 July. A first search of 28 of the 62 CCDs finds ten objects at r = 22.6 to 25.2; seven of them, at 31 to 47 au, are detected in both months. An extended search of 61 CCDs in 2021 July and 61 CCDs in 2023 adds 17 objects, six of them confirmed. A second search of 58 of the July CCDs, with a finer star subtraction that reaches a median 0.22 mag deeper, adds nine objects. One of these, found by hand below the automatic threshold, is recovered on four August nights. In total, 14 objects are confirmed with positions in two observing runs, and 22 remain candidates from a single run. Positions of 35 numbered asteroids measured the same way agree with JPL ephemerides to 0.091 arcsec rms. All arcs are one month or shorter, so the orbits remain open. The search of one CCD takes about 30 minutes on one consumer GPU. Archival bulge time-domain surveys can yield faint TNOs, and this search tests on the ground the TNO science planned for the Roman Galactic Bulge Time Domain Survey.",
-      "authors": [
-        "S. Zahabi",
-        "Z. Potvin",
-        "M. Potvin"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "published": "2026-12-30",
-      "updated": "2026-12-30",
-      "pdf_link": "https://arxiv.org/pdf/2612.47732v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.47732v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 24,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.47732v1/2612.47732v1/fig_footprint_light.png"
-    },
-    {
-      "id": "2612.49139v1",
-      "title": "From Orbits to Observations: Predicting Planet Positions for Roman Coronagraph Reflected Light Imaging Using Gaia DR4 Astrometry",
-      "abstract": "Planning reflected light imaging with the Coronagraph Instrument aboard the Nancy Grace Roman Space Telescope requires predicting when exoplanets will be bright enough to detect and within the instrument's working angles. Here we forecast Band 1 (575 nm, 10% bandwidth) observing opportunities for 14 radial velocity (RV) planets over 18 months using reflected light atmospheric models and the Roman Coronagraph exposure time calculator. These forecasts helped the Roman Coronagraph Community Participation Program identify ε Eridani b, Andromedae d, and 14 Herculis b as first semester targets. We compare the original RV-only fits with joint fits incorporating Gaia Data Release 4 astrometry, which constrains orbital inclinations and longitudes of the ascending nodes for the targets. The joint fits yield inclinations of 31±3′, 102⁺⁷₋₈′, and 137.7±0.4′, respectively. On 2027 January 1, the addition of Gaia DR4 data reduces the 95% credible sky areas by factors of approximately 31, 8.5, and 960 relative to the RV-only fits. For ε Eridani b, the median projected separation of 1.011⁺⁰.⁰⁵⁰₋₀.₀₄₉ arcsec lies just beyond the adopted wide-field outer working angle of 0.994 arcsec, with 36% of the posterior draws within the working angles. The median separations of Andromedae d and 14 Herculis b are 160 and 163 mas, just 4 and 8 mas beyond the narrow-field inner working angle of 155.6 mas. Both medians fall inside that limit by February 11, favoring early observations of these targets. A second observation opportunity opens for Andromedae d in January 2028, when its median separation reaches 169 mas.",
-      "authors": [
-        "Clarissa R. Do Ó",
-        "Amanda Chavez",
-        "Ellis Bogat",
-        "Óscar Carrión-González",
-        "Sarah Blunt",
-        "Alexander Venner",
-        "Jingwen Zhang",
-        "Vanessa P. Bailey",
-        "Schuyler G. Wolff",
-        "William Thompson",
-        "William O. Balmer",
-        "Beth A. Biller",
-        "Wolfgang Brandner",
-        "Steven Giacalone",
-        "Julien H. Girard",
-        "Caleb K. Harada",
-        "Samantha N. Hasler",
-        "Justin Hom",
-        "Isabela G. Huckabee",
-        "Brianna Lacy",
-        "Zhexing Li",
-        "Jorge Llop-Sayson",
-        "Bruce Macintosh",
-        "Mark S. Marley",
-        "Dimitri Mawet",
-        "Maxwell A. Millar-Blanchaer",
-        "Laurent Pueyo",
-        "Susan Redmond",
-        "Dmitry Savransky",
-        "Nicholas Schragal",
-        "Karl R. Stapelfeldt",
-        "Arthur Vigan",
-        "Jason J. Wang",
-        "Marie Ygouf"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "published": "2026-12-30",
-      "updated": "2026-12-30",
-      "pdf_link": "https://arxiv.org/pdf/2612.49139v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.49139v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 18,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.49139v1/2612.49139v1/roman_shortlist_18_months.png"
-    },
-    {
-      "id": "2612.47295v1",
-      "title": "Habitable-zone Giant-planet Candidates with Astrometric Masses from Gaia DR4: Targets for Exomoon and Trojan Searches",
-      "abstract": "Giant planets in the habitable zone (HZ) could host habitable moons and Trojan planets, but most known ones have only minimum masses. Gaia DR4 provides astrometric orbits for thousands of nearby companions, and hence true masses if they are dark. We find about 440 giant-planet candidates (400-468 for luminosity shifts of ±0.025 dex) that are more likely than not to have masses below 13 M J and orbits in the optimistic HZ. Of these, 414 are in systems with no known planet, 190 have the most reliable DR4 solutions, and 90 lie within 100 pc. The Gaia consortium's exoplanet probabilities sum to only about 271 among the 386 candidates that have one. A refit of the epoch astrometry of the 133 candidates with DR4 periods above 1400 d, assuming a log-flat period prior and substellar companions, leaves 56-57 likely in the HZ. For 377 candidates, a moon could be dynamically stable and, on average, below the runaway-greenhouse flux; for 182 of them it would exceed that flux near pericenter. Trojans survive 10⁴ orbits in 81 systems at the DR4 eccentricities, and in about 45 (16-82) for a plausible eccentricity distribution. At periods of 800-2000 d we find 2.1 (1.7-2.6) HZ giants of 1-13 M J per 100 stars per unit P for the RV mass function (1.7-3.3 for others). RV surveys predict 1.7-2.2. Without previously known planets, our rate has a lower limit of 1.4. We give RV predictions and a machine-readable list.",
-      "authors": [
-        "Sehaj Hitesh Chawla",
-        "Dwaipayan Dubey"
+        "Marvin Morgan",
+        "Jerry W. Xuan",
+        "Darryl Z. Seligman"
       ],
       "categories": [
         "astro-ph.EP",
         "astro-ph.SR"
       ],
-      "published": "2026-12-29",
-      "updated": "2026-12-29",
-      "pdf_link": "https://arxiv.org/pdf/2612.47295v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.47295v1",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "pdf_link": "https://arxiv.org/pdf/2612.49222v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.49222v1",
+      "is_exoplanet_focused": true,
+      "tweetability_score": 28,
+      "summary": "",
+      "summary_html": "<p><em>Summary unavailable.</em></p>",
+      "tweet_hook": {
+        "hook": "",
+        "claim": "",
+        "evidence": "",
+        "question": ""
+      },
+      "figure_url": "https://arxiv.org/html/2612.49222v1/2612.49222v1/HD4113_Octofitter_Combined_Plot1.png"
+    },
+    {
+      "id": "2612.49162v1",
+      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+      "abstract": "PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptunes through deep time. A simulation begins in the magma ocean epoch of a young planet and ends with a solid mantle or permanently molten interior, beneath an atmosphere that is outgassed, altered, or lost. Interior structure, mantle energetics, volatile exchange, atmospheric energy balance, escape, the host star, tides, and accretion events are each modelled by a separate module. PROTEUS integrates these modules forward in time, so that each responds to the current state of the others, and derives synthetic spectra and phase curves from the evolved planet. Because the terrestrial planets of the Solar System passed through the same regime, the framework also serves to reconstruct the early Earth, Venus, Mars, and Mercury. PROTEUS is written in Python and configured through a single TOML file.",
+      "authors": [
+        "Tim Lichtenberg",
+        "Harrison Nicholls",
+        "Mara Attia",
+        "Laurent Soucasse",
+        "Patrick Bos",
+        "Mariana Sastre",
+        "Dan J. Bower",
+        "Robb Calder",
+        "Lorenzo Cesario",
+        "Emeline Decocq",
+        "Marijn R. van Dijk",
+        "Mohammad Farhat",
+        "Mark Hammond",
+        "Leoni Janssen",
+        "Tadahiro Kimura",
+        "Imre Kisvárdai",
+        "Yamila Miguel",
+        "Ioannis Panagiotou",
+        "Flavia C. Pascal",
+        "Raymond T. Pierrehumbert",
+        "Emma Postolec",
+        "Ben Riegler",
+        "Sara Seager",
+        "Oliver Shorttle",
+        "Stef Smeets",
+        "Hanno Spreeuw",
+        "Karen Stuitje",
+        "Shang-Min Tsai",
+        "Anna Grace Ulses"
+      ],
+      "categories": [
+        "astro-ph.IM",
+        "astro-ph.EP",
+        "physics.ao-ph",
+        "physics.geo-ph"
+      ],
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "pdf_link": "https://arxiv.org/pdf/2612.49162v1.pdf",
+      "abs_link": "https://arxiv.org/abs/2612.49162v1",
       "is_exoplanet_focused": true,
       "tweetability_score": 15,
       "summary": "",
@@ -231,163 +88,7 @@
         "evidence": "",
         "question": ""
       },
-      "figure_url": "https://arxiv.org/html/2612.47295v1/data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9wKExQZLWTEaOUAAAAddEVYdENvbW1lbnQAQ3JlYXRlZCB3aXRoIFRoZSBHSU1Q72QlbgAAAdpJREFUKM9tkL+L2nAARz9fPZNCKFapUn8kyI0e4iRHSR1Kb8ng0lJw6FYHFwv2LwhOpcWxTjeUunYqOmqd6hEoRDhtDWdA8ApRYsSUCDHNt5ul13vz4w0vWCgUnnEc975arX6ORqN3VqtVZbfbTQC4uEHANM3jSqXymFI6yWazP2KxWAXAL9zCUa1Wy2tXVxheKA9YNoR8Pt+aTqe4FVVVvz05O6MBhqUIBGk8Hn8HAOVy+T+XLJfLS4ZhTiRJgqIoVBRFIoric47jPnmeB1mW/9rr9ZpSSn3Lsmir1fJZlqWlUonKsvwWwD8ymc/nXwVBeLjf7xEKhdBut9Hr9WgmkyGEkJwsy5eHG5vN5g0AKIoCAEgkEkin0wQAfN9/cXPdheu6P33fBwB4ngcAcByHJpPJl+fn54mD3Gg0NrquXxeLRQAAwzAYj8cwTZPwPH9/sVg8PXweDAauqqr2cDjEer1GJBLBZDJBs9mE4zjwfZ85lAGg2+06hmGgXq+j3+/DsixYlgVN03a9Xu8jgCNCyIegIAgx13Vfd7vdu+FweG8YRkjXdWy329+dTgeSJD3ieZ7RNO0VAXAPwDEAO5VKndi2fWrb9jWl9Esul6PZbDY9Go1OZ7PZ9z/lyuD3OozU2wAAAABJRU5ErkJggg=="
-    },
-    {
-      "id": "2612.47886v1",
-      "title": "GLEAM: A Fast Gaia-oriented C-based Software Package for Multi-observable Keplerian Orbit Fitting",
-      "abstract": "We present GLEAM, a C-based software package for Gaia-oriented Keplerian orbit fitting that combines radial velocities (RV), direct-imaging relative astrometry (IMG), two-dimensional absolute astrometry (AST), and one-dimensional Gaia-like along-scan astrometry (AL) within a unified orbital and likelihood framework. These observables are treated as different projections of a common Keplerian state, enabling joint orbital characterization of single- and multi-companion systems. The AL module directly models along-scan measurements using scan angles and parallax factors, with analytical marginalization over linear astrometric parameters to reduce the sampling dimensionality. The sampling engine employs the Nii-C automatic parallel-tempering Markov Chain Monte Carlo algorithm to efficiently explore high-dimensional and potentially multimodal orbital posteriors. We also develop Gaia-like astrometric simulators for generating synthetic two-dimensional and one-dimensional astrometric data to validate orbit-fitting methods. We demonstrate the package using five planetary systems: Gaia-4, HD 164604, HD 206893, β Pictoris, and GJ 3512, covering various combinations of astrometric, RV, and imaging observations. GLEAM provides a fast and flexible first-stage tool for characterizing Gaia exoplanet candidates and generating initial orbital solutions for subsequent dynamical analyses.",
-      "authors": [
-        "Yutan Lv",
-        "Chunhui Bao",
-        "Kai Sun",
-        "Sheng Jin",
-        "Jianghui Ji"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.GA",
-        "astro-ph.IM",
-        "astro-ph.SR"
-      ],
-      "published": "2026-12-30",
-      "updated": "2026-12-30",
-      "pdf_link": "https://arxiv.org/pdf/2612.47886v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.47886v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 15,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.47886v1/2612.47886v1/AST_gaia4.png"
-    },
-    {
-      "id": "2612.47433v1",
-      "title": "An Open-Source Transit Search of 6,667 M and K Dwarfs in TESS Sectors 85--86 and the Sub-Neptune Candidate TIC 65575657",
-      "abstract": "We searched 200-s TESS-SPOC light curves of 6,667 M and K dwarfs (T ₑff 5200 K, R_ 0.80 R_☉, T 13.5) from Sectors 85 and 86 with an open-source pipeline; 6,657 were processed. A Box Least Squares search with analytic vetoes and a single-event detector produced 35 periodic and 19 single-transit crossings on 53 stars. Scripted rules (including a combined SNR 7.1) and three manual overrides classify them as 28 false alarms, 4 eclipsing binaries, 2 nearby eclipsing binaries, 11 gap-edge events, 5 noise events, 2 asteroid crossings (one confirmed in pixel data), 1 background artifact, and 1 planet candidate. With all sectors included, two of the 28 false alarms exceed 7.1: one is a nearby eclipsing binary and one ( SNR = 8.9) is unresolved. Injections on 323 stars show that 41.3% of 1,292 periodic signals pass the search, the vetoes, and an injected-depth stand-in for the SNR cut, and 27.0% of 619 single transits pass detection, vetoes, and the gap-edge rule. Multi-day data gaps lower the BLS recovery of strong signals with only two or three transits to 40.2%. The candidate, TIC 65575657, is a T = 10.69 K dwarf at 102 pc with six transits in Sectors 18 and 86: P = 5.1878696 ± 0.0000096 d, depth 2141⁺¹⁰⁹₋₁₀₁ ppm, and Rₚ = 3.67⁺⁰.⁴¹₋₀.₃₉ R_⊕. Pixel-response-function fits to difference images prefer the target over the 10.7'' neighbor TIC 65575661 by a nominal Δχ² = 18.6. TRICERATOPS gives FPP = 0.028 ± 0.003 and NFPP = 0.0088 ± 0.0006; both exceed the validation limits, so the signal remains a candidate. Validation needs ground photometry of TIC 65575661 and a contrast curve. The signal had been publicly listed in 2026 October (eumemic 2026; Molina 2026); our detection is an independent blind recovery.",
-      "authors": [
-        "Cemre Metin Karademir"
-      ],
-      "categories": [
-        "astro-ph.EP",
-        "astro-ph.IM"
-      ],
-      "published": "2026-12-23",
-      "updated": "2026-12-23",
-      "pdf_link": "https://arxiv.org/pdf/2612.47433v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.47433v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 13,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.47433v1/2612.47433v1/flti_completeness_v4.png"
-    },
-    {
-      "id": "2612.47604v1",
-      "title": "Revisiting the protoplanet candidates in MWC 758: A panchromatic view of the system with high-contrast imaging from LBT",
-      "abstract": "Structures in protoplanetary discs can be the result of interactions between one or more forming planets and the disc. The Herbig Ae star MWC 758 in the Taurus star-forming region hosts a protoplanetary disc with a double-spiral structure that has been hypothesised to have been induced by one or more companions. With this work, we aim to confirm two companion candidates in the MWC 758 system reported in the literature. By comparing our detection limits with those from both previous detections and non-detections, we sought to reconcile the conflicting evidence and provide constraints on the masses and accretion rates of these protoplanet candidates. We present high-contrast imaging observations obtained with three instruments at the Large Binocular Telescope, SHARK-VIS (Hα, 0.6563 μm), SHARK-NIR (H band, 1.65 μm), and LMIRCam (L' band, 3.8 μm), in order to search for accretion signatures and thermal emission from potential companions. Our observations resolved the disc's spiral arms and substructures, but we did not detect any point-like sources at the locations of previously detected planetary companion candidates. Our Hα observations provide the deepest accretion luminosity limits to date for this system, and we show that a 5 MJuₚ protoplanet outside the spiral arms would only be detectable if accreting at M≥10⁻⁸ MJuₚ yr⁻¹, assuming that the levels of extinction and variability are negligible. Using evolutionary models, we found that a planetary-mass companion cannot produce the observed L'-band magnitude of the point-like source previously detected within the spiral arms. Our results disfavour the previously proposed protoplanet candidate MWC 758 b within the spiral arms, and our non-detection is consistent with MWC 758 c being a planetary-mass object outside the spiral arms.",
-      "authors": [
-        "M. C. Vega-Pallauta",
-        "D. Mesa",
-        "S. Antoniucci",
-        "C. Desgrange",
-        "G. Li Causi",
-        "V. D'Orazi",
-        "G. Chauvin",
-        "F. Pedichini",
-        "R. M. Anche",
-        "D. Barbato",
-        "M. Bergomi",
-        "E. Carolo",
-        "J. Carlson",
-        "S. Di Filippo",
-        "M. Dima",
-        "S. Ertel",
-        "F. D'Alessio",
-        "D. Fasano",
-        "J. Farinato",
-        "T. Gomes Machado",
-        "D. Greggio",
-        "Th. Henning",
-        "J. Hom",
-        "F. Laudisio",
-        "C. Lazzoni",
-        "J. Leisenring",
-        "L. Lessio",
-        "A. Lorenzetto",
-        "L. Marafatto",
-        "E. Marini",
-        "L. Merli",
-        "L. Mohr",
-        "M. Montoya",
-        "J. Patience",
-        "R. Piazzesi",
-        "J. Power",
-        "D. Ricci",
-        "V. Testa",
-        "G. Umbriaco",
-        "P. Vaccari",
-        "D. Vassallo",
-        "V. Viotto",
-        "K. Wagner"
-      ],
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "published": "2026-12-30",
-      "updated": "2026-12-30",
-      "pdf_link": "https://arxiv.org/pdf/2612.47604v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.47604v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 6,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.47604v1/2612.47604v1/SV_disk_img_r2_corrected_labels.png"
-    },
-    {
-      "id": "2612.48796v1",
-      "title": "A Computational Free Lunch: Profiling Linear Nuisance Terms in Transit Fits",
-      "abstract": "The astrophysical model of one or more exoplanet transits can be typically handled with a modest set of parameters ( O[10]), and thus its dimensionality rarely represents a major computational concern in Bayesian inference. However, instrumental and stellar signals are often mixed with that of the transit, potentially leading to significant bloat in dimensionality. Pre-whitening of the data is common, but it fails to propagate the uncertainties and covariances of the nuisance parameters into the final transit posteriors, risking bias and inaccurate marginalized uncertainties. On the other hand, full sampling of the entire parameter volume is often computationally prohibitive. In this work, we demonstrate mathematically how profile likelihoods yields nearly exact transit posteriors and Bayesian evidences for linear nuisance models with fixed, homoscedastic noise and diffuse priors on the nuisance terms. In a test case of twenty Kepler transits of HAT-P-7b with polynomial trends, we verify this claim and show it reduces the computational cost by nearly three orders-of-magnitude, as well as being unbiased unlike pre-whitening. We also show profiling linear terms can be extended to Gaussian process likelihoods at almost no additional expense. Although profiling has already been enacted in numerous past transit studies, our work formalizes its accuracy and conditions for reliable use.",
-      "authors": [
-        "David Kipping",
-        "John Moynihan",
-        "Daniel A. Yahalomi"
-      ],
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "published": "2026-12-30",
-      "updated": "2026-12-30",
-      "pdf_link": "https://arxiv.org/pdf/2612.48796v1.pdf",
-      "abs_link": "https://arxiv.org/abs/2612.48796v1",
-      "is_exoplanet_focused": true,
-      "tweetability_score": 5,
-      "summary": "",
-      "summary_html": "<p><em>Summary unavailable.</em></p>",
-      "tweet_hook": {
-        "hook": "",
-        "claim": "",
-        "evidence": "",
-        "question": ""
-      },
-      "figure_url": "https://arxiv.org/html/2612.48796v1/2612.48796v1/corner_N20x.png"
+      "figure_url": "https://arxiv.org/html/2612.49162v1/2612.49162v1/proteus_modules_schematic.png"
     }
   ]
 }
