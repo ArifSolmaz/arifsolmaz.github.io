@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BRCA olasılık hesabı</title>
-<meta name="claude:search" content="Meme ya da over kanseri tanısı almış bir hasta için BRCA1/2 testinin negatif ya da pozitif çıkma olasılığını hesaplayan, telefon ekranına göre tasarlanmış Türkçe bir hesaplayıcı. Yaş, tanı, tümör derecesi, üçlü negatiflik ve ailedeki kanserler girilir; sonuç yüzde olarak, test önceliği önerisiyle birlikte gösterilir. Ayrı bir ekranda önceki çalışmanın bildirilen ve yeniden ölçülen başarısı karşılaştırılır. Araştırma prototipi, BRCA risk hesaplayıcı, taşıyıcılık olasılığı aracı.">
+<meta name="claude:search" content="Meme ya da over kanseri tanısı almış bir hasta için BRCA1/2 testinin negatif ya da pozitif çıkma olasılığını hesaplayan, telefon ekranına göre tasarlanmış Türkçe bir hesaplayıcı. Yaş, tanı, tümör derecesi ve üçlü negatiflik girilir, kanserli akrabalar tek tek eklenir; sonuç yüzde olarak, test önceliği önerisiyle birlikte gösterilir. Ayrı bir ekranda önceki çalışmanın bildirilen ve yeniden ölçülen başarısı karşılaştırılır. Araştırma prototipi, BRCA risk hesaplayıcı, taşıyıcılık olasılığı aracı.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="BRCA hesabı">
@@ -55,6 +55,11 @@ details[open]{display:flex;flex-direction:column;gap:12px}
 .ana:disabled{opacity:.5;cursor:default}
 .ikincil{min-height:48px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kart);font-weight:600;cursor:pointer}
 .hata{color:var(--poz);font-size:14px;font-weight:600}
+.akrabalar{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.akrabalar:empty{display:none}
+.akrabalar li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 8px 8px 12px;border:1px solid var(--cizgi);border-radius:10px;font-size:14px}
+.akrabalar li span{min-width:0}.akrabalar small{display:block;color:var(--soluk)}
+.akrabalar button{flex-shrink:0;min-width:44px;min-height:44px;border:0;border-radius:8px;background:var(--not);font-weight:600;cursor:pointer}
 </style>
 <form id="form" novalidate>
 <div style="display:flex;flex-direction:column;gap:14px">
@@ -103,20 +108,36 @@ details[open]{display:flex;flex-direction:column;gap:12px}
 </div>
 
 <div class="kart">
-<h2>Ailede kanser (hasta dışındaki akrabalar, kişi sayısı)</h2>
-<p class="soluk">1. derece: anne, baba, kardeş, çocuk.</p>
-<div class="sayi"><label for="fdr_breast_lt40">1. derece akrabada meme kanseri, 40 yaşından önce</label><input id="fdr_breast_lt40" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
-<div class="sayi"><label for="fdr_breast_ge40">1. derece akrabada meme kanseri, 40 yaş ve sonrası</label><input id="fdr_breast_ge40" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
-<div class="sayi"><label for="fdr_ovary">1. derece akrabada over kanseri</label><input id="fdr_ovary" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
-<details>
-<summary>Diğer akrabaları ekle</summary>
-<p class="soluk">2. derece: büyükanne, büyükbaba, teyze, hala, amca, dayı. 3. derece: kuzen.</p>
-<div class="sayi"><label for="sdr_breast_lt40">2. derece akrabada meme kanseri, 40 yaşından önce</label><input id="sdr_breast_lt40" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
-<div class="sayi"><label for="sdr_breast_ge40">2. derece akrabada meme kanseri, 40 yaş ve sonrası</label><input id="sdr_breast_ge40" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
-<div class="sayi"><label for="tdr_breast">3. ve 4. derece akrabada meme kanseri</label><input id="tdr_breast" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
-<div class="sayi"><label for="sdr_ovary">2., 3. ve 4. derece akrabada over kanseri</label><input id="sdr_ovary" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
-<div class="sayi"><label for="fdr_other">1. derece akrabada başka bir kanser</label><input id="fdr_other" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
-</details>
+<h2>Ailede kanser</h2>
+<p class="soluk">Kanser tanısı almış her akrabayı tek tek ekleyin. Derecesini uygulama bulur.</p>
+<ul id="akrabaListe" class="akrabalar" aria-live="polite"></ul>
+<p id="akrabaYok" class="soluk">Henüz akraba eklenmedi. Ailede kanser yoksa boş bırakın.</p>
+<div class="alan"><label for="yakinlik">Yakınlık</label>
+<select id="yakinlik">
+<optgroup label="1. derece">
+<option value="1|Anne">Anne</option><option value="1|Baba">Baba</option><option value="1|Kız kardeş">Kız kardeş</option>
+<option value="1|Erkek kardeş">Erkek kardeş</option><option value="1|Kızı">Kızı</option><option value="1|Oğlu">Oğlu</option>
+</optgroup>
+<optgroup label="2. derece">
+<option value="2|Anneanne">Anneanne</option><option value="2|Babaanne">Babaanne</option><option value="2|Dede">Dede</option>
+<option value="2|Teyze">Teyze</option><option value="2|Hala">Hala</option><option value="2|Dayı">Dayı</option><option value="2|Amca">Amca</option>
+<option value="2|Yeğen">Yeğen</option><option value="2|Torun">Torun</option><option value="2|Üvey kardeş (tek ebeveyn ortak)">Üvey kardeş (tek ebeveyn ortak)</option>
+</optgroup>
+<optgroup label="3. derece">
+<option value="3|Kuzen">Kuzen</option><option value="3|Büyük teyze, hala, dayı ya da amca">Büyük teyze, hala, dayı ya da amca</option>
+<option value="3|Büyük büyükanne ya da büyük dede">Büyük büyükanne ya da büyük dede</option>
+</optgroup>
+<optgroup label="4. derece">
+<option value="4|Kuzenin çocuğu">Kuzenin çocuğu</option><option value="4|Diğer uzak akraba">Diğer uzak akraba</option>
+</optgroup>
+</select></div>
+<div class="iki">
+<div class="alan"><label for="akrabaKanser">Kanser</label>
+<select id="akrabaKanser"><option value="meme">Meme</option><option value="over">Over</option><option value="diger">Başka bir kanser</option></select></div>
+<div class="alan"><label for="akrabaYas">Tanı yaşı</label><input id="akrabaYas" type="number" inputmode="numeric" min="1" max="110" placeholder="Bilinmiyorsa boş"></div>
+</div>
+<button class="ikincil" id="akrabaEkle" type="button">Akrabayı ekle</button>
+<input type="hidden" id="akrabalar" value="[]">
 </div>
 
 <div class="uyari onay"><label for="urg_dec">Ameliyat ya da tedavi kararı bu sonucu bekliyor</label><input id="urg_dec" type="checkbox"></div>
@@ -154,7 +175,7 @@ details[open]{display:flex;flex-direction:column;gap:12px}
 </div>
 
 <div class="kart" style="gap:8px">
-<h2>Öneri</h2>
+<h2>Test sonucu önerisi</h2>
 <p class="oneri" id="oneriBas"></p>
 <p class="soluk" id="oneriAlt"></p>
 </div>
@@ -259,18 +280,59 @@ const ADIM0 = {
   male: "Erkek meme kanseri: olasılıktan bağımsız en az öncelikli",
 };
 const ONERI = [
-  ["Tam test olağan sırada istenir.", "Düşük olasılık, testin gereksiz olduğu anlamına gelmez. Ameliyat kararı bu sonuca bağlıysa test öne alınmalıdır."],
-  ["Tam test sıranın önüne alınır.", "BRCA1/2 dizileme ve büyük delesyon/duplikasyon analizi öncelikli istenir."],
-  ["Tam test hemen istenir.", "Hızlı ön test (BRCA1 MLPA ve c.5266dupC) aynı anda başlatılır. Ön testin negatif çıkması tam testi gereksiz kılmaz."],
+  ["BRCA1/2 testi önerilir: olağan sırada.", "Düşük olasılık, testin gereksiz olduğu anlamına gelmez. Ameliyat kararı bu sonuca bağlıysa test öne alınmalıdır."],
+  ["BRCA1/2 testi önerilir: öncelikli.", "BRCA1/2 dizileme ve büyük delesyon/duplikasyon analizi öncelikli istenir."],
+  ["BRCA1/2 testi önerilir: hemen.", "Hızlı ön test (BRCA1 MLPA ve c.5266dupC) aynı anda başlatılır. Ön testin negatif çıkması tam testi gereksiz kılmaz."],
 ];
 
 function oku() {
   const sec = (ad) => document.querySelector(`input[name=${ad}]:checked`).value;
   const v = { age: $("age").value, dx: $("dx").value, grade: sec("grade"), tnbc: sec("tnbc"), region: $("region").value,
     urg_dec: $("urg_dec").checked, urg_fam: $("urg_fam").checked };
-  for (const k of BRCA.FAMILY_KEYS) v[k] = $(k).value;
+  Object.assign(v, akrabaSay(akrabaOku()));
   return v;
 }
+
+// Akraba listesi: [{d: derece 1-4, ad: yakınlık, k: "meme"|"over"|"diger", y: tanı yaşı ya da null}]
+function akrabaOku() { try { const a = JSON.parse($("akrabalar").value); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+function akrabaAnahtar(a) {            // modelin hangi sayacına gider; gitmiyorsa null
+  const genc = a.y !== null && a.y < 40;
+  if (a.k === "meme") return a.d === 1 ? (genc ? "fdr_breast_lt40" : "fdr_breast_ge40") : a.d === 2 ? (genc ? "sdr_breast_lt40" : "sdr_breast_ge40") : "tdr_breast";
+  if (a.k === "over") return a.d === 1 ? "fdr_ovary" : "sdr_ovary";
+  return a.d === 1 ? "fdr_other" : null;
+}
+function akrabaSay(liste) {
+  const say = {};
+  for (const k of BRCA.FAMILY_KEYS) say[k] = 0;
+  for (const a of liste) { const k = akrabaAnahtar(a); if (k) say[k] += 1; }
+  return say;
+}
+const KANSER_AD = { meme: "meme kanseri", over: "over kanseri", diger: "başka bir kanser" };
+function akrabaCiz() {
+  const liste = akrabaOku();
+  $("akrabaYok").hidden = liste.length > 0;
+  $("akrabaListe").replaceChildren(...liste.map((a, i) => {
+    const li = document.createElement("li"), sp = document.createElement("span"), kucuk = document.createElement("small"), sil = document.createElement("button");
+    sp.textContent = `${a.ad}: ${KANSER_AD[a.k]}` + (a.y !== null ? `, ${a.y} yaş` : "");
+    kucuk.textContent = `${a.d}. derece` + (akrabaAnahtar(a) === null ? " · hesaba katılmıyor (model yalnız 1. derecedeki başka kanserleri kullanır)"
+      : (a.k === "meme" && a.d <= 2 && a.y === null ? " · yaş bilinmediği için 40 ve üstü sayıldı" : ""));
+    sp.append(kucuk);
+    sil.type = "button"; sil.textContent = "Sil"; sil.setAttribute("aria-label", `${a.ad} kaydını sil`);
+    sil.addEventListener("click", () => akrabaYaz(akrabaOku().filter((_, j) => j !== i)));
+    li.append(sp, sil); return li;
+  }));
+}
+function akrabaYaz(liste) {
+  $("akrabalar").value = JSON.stringify(liste);
+  $("akrabalar").dispatchEvent(new Event("input", { bubbles: true }));   // yeniden çizer; sayfa yenilenince geri gelsin diye de gerekli
+}
+$("akrabalar").addEventListener("input", akrabaCiz);
+$("akrabaEkle").addEventListener("click", () => {
+  const [d, ad] = $("yakinlik").value.split("|"), ham = $("akrabaYas").value.trim(), y = ham === "" ? null : Math.round(Number(ham));
+  if (y !== null && !(y >= 1 && y <= 110)) { $("akrabaYas").focus(); return; }
+  akrabaYaz([...akrabaOku(), { d: Number(d), ad, k: $("akrabaKanser").value, y }]);
+  $("akrabaYas").value = "";
+});
 
 function goster(r) {
   const p = r.pCal, neg = 1 - p;
@@ -318,7 +380,7 @@ $("form").addEventListener("submit", (e) => {
   goster(BRCA.decide(oku(), BRCA_MODEL));
 });
 $("duzelt").addEventListener("click", () => { $("sonuc").hidden = true; $("form").hidden = false; });
-$("yeni").addEventListener("click", () => { $("form").reset(); tnbcKilidi(); $("yasHata").hidden = true; $("sonuc").hidden = true; $("form").hidden = false; window.scrollTo(0, 0); });
+$("yeni").addEventListener("click", () => { $("form").reset(); akrabaYaz([]); tnbcKilidi(); $("yasHata").hidden = true; $("sonuc").hidden = true; $("form").hidden = false; window.scrollTo(0, 0); });
 
 let onceki = "form";
 $("eskiAc").addEventListener("click", () => { onceki = "form"; $("form").hidden = true; $("sonuc").hidden = true; $("eski").hidden = false; window.scrollTo(0, 0); });
@@ -332,6 +394,7 @@ if (st.ok !== st.n || st.n === 0) {
   $("hesapla").textContent = "Öz sınama başarısız: hesap kapalı";
 }
 tnbcKilidi();
+akrabaCiz();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
