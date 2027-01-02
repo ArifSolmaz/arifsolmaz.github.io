@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BRCA olasılık hesabı</title>
-<meta name="claude:search" content="Meme ya da over kanseri tanısı almış bir hasta için BRCA1/2 testinin negatif ya da pozitif çıkma olasılığını hesaplayan, telefon ekranına göre tasarlanmış Türkçe bir hesaplayıcı. Yaş, tanı, tümör derecesi, üçlü negatiflik ve ailedeki kanserler girilir; sonuç yüzde olarak, test önceliği önerisiyle birlikte gösterilir. Araştırma prototipi, BRCA risk hesaplayıcı, taşıyıcılık olasılığı aracı.">
+<meta name="claude:search" content="Meme ya da over kanseri tanısı almış bir hasta için BRCA1/2 testinin negatif ya da pozitif çıkma olasılığını hesaplayan, telefon ekranına göre tasarlanmış Türkçe bir hesaplayıcı. Yaş, tanı, tümör derecesi, üçlü negatiflik ve ailedeki kanserler girilir; sonuç yüzde olarak, test önceliği önerisiyle birlikte gösterilir. Ayrı bir ekranda önceki çalışmanın bildirilen ve yeniden ölçülen başarısı karşılaştırılır. Araştırma prototipi, BRCA risk hesaplayıcı, taşıyıcılık olasılığı aracı.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="BRCA hesabı">
@@ -123,6 +123,7 @@ details[open]{display:flex;flex-direction:column;gap:12px}
 <div class="kart" style="padding:6px 16px"><div class="onay"><label for="urg_fam">Ailede belgelenmiş zararlı BRCA1/2 değişikliği var (belirsiz sonuç değil)</label><input id="urg_fam" type="checkbox"></div></div>
 
 <button class="ana" id="hesapla" type="submit">Hesapla</button>
+<button class="ikincil" id="eskiAc" type="button">Önceki çalışmayla karşılaştırma</button>
 </div>
 </form>
 
@@ -167,6 +168,73 @@ details[open]{display:flex;flex-direction:column;gap:12px}
 
 <button class="ikincil" id="duzelt" type="button">Bilgileri düzelt</button>
 <button class="ikincil" id="yeni" type="button">Yeni hasta</button>
+</div>
+</section>
+
+
+<style>
+.olcum{display:flex;flex-direction:column;gap:4px}
+.olcum .ust{display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.olcum .ust b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.serit{position:relative;height:10px;border-radius:5px;background:var(--not);overflow:hidden}
+.serit>div{height:100%;border-radius:5px;background:var(--vurgu)}
+.serit.gri>div{background:var(--soluk)}.serit.tur>div{background:var(--poz)}
+#eski h3{margin:0;font-size:17px;line-height:1.3}
+#eski table{width:100%;border-collapse:collapse;font-size:14px}
+#eski td,#eski th{padding:6px 0;border-bottom:1px solid var(--cizgi);text-align:left;vertical-align:top}
+#eski td:last-child,#eski th:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px}
+</style>
+<section id="eski" hidden>
+<div style="display:flex;flex-direction:column;gap:14px">
+<div class="kart" style="gap:8px">
+<h3>Önceki çalışma ne yapmıştı, yeniden ölçünce ne çıktı</h3>
+<p class="soluk">2020 makalesi (Yazıcı ve ark., Disease Markers) 1.532 hastada bir karar ağacıyla BRCA1/2 negatifliğini %92,88 doğrulukla öngördüğünü bildirdi. Aynı veriyle aynı yöntemi yeniden kurduk ve iki ayrı biçimde ölçtük.</p>
+</div>
+
+<div class="kart">
+<h2>Aynı karar ağacı, 1.532 hasta, doğruluk</h2>
+<div class="olcum"><div class="ust"><span>Makalede bildirilen</span><b>%92,88</b></div><div class="serit tur"><div style="width:92.88%"></div></div></div>
+<div class="olcum"><div class="ust"><span>Yeniden ölçüm: model, sınandığı hastaları eğitimde de görmüşse</span><b>%92,69</b></div><div class="serit tur"><div style="width:92.69%"></div></div></div>
+<div class="olcum"><div class="ust"><span>Hiç model yok: herkese “negatif” denirse</span><b>%85,12</b></div><div class="serit gri"><div style="width:85.12%"></div></div></div>
+<div class="olcum"><div class="ust"><span>Yeniden ölçüm: model, hiç görmediği hastalarda sınanırsa</span><b>%81,03</b></div><div class="serit"><div style="width:81.03%"></div></div></div>
+<p class="soluk">Doğru ölçüm sonuncusudur. Hastaların yaklaşık %85'i zaten negatif olduğu için, hiçbir şey bilmeden “negatif” demek %85 tutar; model görmediği hastalarda bunun altında kalıyor.</p>
+</div>
+
+<div class="kart" style="gap:8px">
+<h2>Fark nereden geliyor</h2>
+<p>Bir öğrenciyi, çalıştığı kitapçıktaki sorularla sınarsanız ezberini ölçersiniz. Model de eğitimde gördüğü hastalarda sınanınca yüksek not alır; yeni hastada aynı başarıyı göstermez.</p>
+<p class="soluk">Görmediği 506 hastalık sınamada model 75 taşıyıcının ortalama 15'ini buldu, 60'ını kaçırdı. Orijinal kod elimizde olmadığı için makaledeki ölçümün tam olarak nasıl yapıldığını bilmiyoruz; yalnız, bildirilen sayıya ancak ilk yolla ulaşabildik.</p>
+</div>
+
+<div class="kart">
+<h2>Yeni veride aynı sınama (1.088 hasta, güncel sınıflama)</h2>
+<table>
+<tr><th>Ölçüm</th><th>Doğruluk</th></tr>
+<tr><td>Eski yöntem, model sınandığı hastaları görmüşse</td><td>%95,00</td></tr>
+<tr><td>Herkese “negatif” denirse</td><td>%87,78</td></tr>
+<tr><td>Eski yöntem, görmediği hastalarda</td><td>%84,17</td></tr>
+</table>
+</div>
+
+<div class="kart" style="gap:8px">
+<h2>“Negatif, test gerekmez” denebilir mi</h2>
+<p>Hayır. Olasılığı en düşük dörtte birlik gruba (272 hasta) “negatif” denseydi, içlerinden 15–21 hasta aslında taşıyıcı olurdu.</p>
+<p class="soluk">Eldeki bilgiler BRCA1 taşıyıcısını iyi, BRCA2 taşıyıcısını zayıf ayırıyor. Bu, yöntemden değil bilginin kendisinden kaynaklanıyor.</p>
+</div>
+
+<div class="kart" style="gap:8px">
+<h2>Veri neyi destekliyor</h2>
+<p>Hastaları olasılığa göre sıraya dizmeyi. Bu uygulamanın yaptığı da budur: kimseye “test gerekmez” demez, bekleyenlerin sırasını önerir.</p>
+<table>
+<tr><th>Sıralama başarısı (AUC; 0,5 rastgele, 1 kusursuz)</th><th></th></tr>
+<tr><td>Bu uygulamadaki model türü, görmediği hastalarda</td><td>0,77</td></tr>
+<tr><td>Manchester puanı (yayımlanmış, hazır araç)</td><td>0,79</td></tr>
+<tr><td>Yalnız tanı yaşı</td><td>0,56</td></tr>
+</table>
+<p class="soluk">İkisi arasındaki fark istatistiksel olarak anlamlı değil. Manchester puanı eldeki veriyle yaklaşık hesaplandı.</p>
+</div>
+
+<button class="ikincil" id="eskiKapat" type="button">Hesaplayıcıya dön</button>
 </div>
 </section>
 
@@ -251,6 +319,10 @@ $("form").addEventListener("submit", (e) => {
 });
 $("duzelt").addEventListener("click", () => { $("sonuc").hidden = true; $("form").hidden = false; });
 $("yeni").addEventListener("click", () => { $("form").reset(); tnbcKilidi(); $("yasHata").hidden = true; $("sonuc").hidden = true; $("form").hidden = false; window.scrollTo(0, 0); });
+
+let onceki = "form";
+$("eskiAc").addEventListener("click", () => { onceki = "form"; $("form").hidden = true; $("sonuc").hidden = true; $("eski").hidden = false; window.scrollTo(0, 0); });
+$("eskiKapat").addEventListener("click", () => { $("eski").hidden = true; $("form").hidden = false; window.scrollTo(0, 0); });
 
 // Açılışta öz sınama: 47 sentetik profilin sonucu kayıtlı değerle aynı olmalı.
 const st = BRCA.selftest(BRCA_MODEL), M = BRCA_MODEL;
